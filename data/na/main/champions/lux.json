@@ -3,72 +3,231 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lux",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
-  "mainLane": "BOTTOM",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
+  "mainLane": "MID",
   "players": 2,
-  "mainLaneGames": 48,
+  "mainLaneGames": 50,
   "mainLaneNext": [
     {
-      "champion": "Ziggs",
+      "champion": "Leblanc",
+      "games": 9,
+      "rate": 18.0
+    },
+    {
+      "champion": "Aurora",
+      "games": 4,
+      "rate": 8.0
+    },
+    {
+      "champion": "Lissandra",
       "games": 2,
-      "rate": 4.2
+      "rate": 4.0
+    },
+    {
+      "champion": "Corki",
+      "games": 1,
+      "rate": 2.0
+    },
+    {
+      "champion": "Mel",
+      "games": 1,
+      "rate": 2.0
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 2,
+      "games": 4,
       "picks": [
         {
-          "champion": "Camille",
-          "games": 1,
-          "rate": 50.0
+          "champion": "Lux",
+          "games": 3,
+          "rate": 75.0
         },
         {
-          "champion": "Malphite",
+          "champion": "Corki",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
         }
       ]
     },
     "JUNGLE": {
-      "games": 0,
-      "picks": []
-    },
-    "MID": {
-      "games": 2,
+      "games": 1,
       "picks": [
         {
-          "champion": "Lux",
-          "games": 2,
+          "champion": "Diana",
+          "games": 1,
           "rate": 100.0
         }
       ]
     },
-    "UTILITY": {
-      "games": 27,
+    "BOTTOM": {
+      "games": 9,
       "picks": [
         {
           "champion": "Lux",
-          "games": 15,
-          "rate": 55.6
+          "games": 6,
+          "rate": 66.7
         },
         {
-          "champion": "Seraphine",
-          "games": 12,
-          "rate": 44.4
+          "champion": "Mel",
+          "games": 1,
+          "rate": 11.1
+        },
+        {
+          "champion": "MissFortune",
+          "games": 1,
+          "rate": 11.1
+        },
+        {
+          "champion": "Smolder",
+          "games": 1,
+          "rate": 11.1
+        }
+      ]
+    },
+    "UTILITY": {
+      "games": 14,
+      "picks": [
+        {
+          "champion": "Karma",
+          "games": 5,
+          "rate": 35.7
+        },
+        {
+          "champion": "Janna",
+          "games": 4,
+          "rate": 28.6
+        },
+        {
+          "champion": "Lux",
+          "games": 4,
+          "rate": 28.6
+        },
+        {
+          "champion": "Mel",
+          "games": 1,
+          "rate": 7.1
         }
       ]
     }
   },
   "byMainLane": {
+    "MID": {
+      "players": 2,
+      "mainLaneGames": 50,
+      "mainLaneNext": [
+        {
+          "champion": "Leblanc",
+          "games": 9,
+          "rate": 18.0
+        },
+        {
+          "champion": "Aurora",
+          "games": 4,
+          "rate": 8.0
+        },
+        {
+          "champion": "Lissandra",
+          "games": 2,
+          "rate": 4.0
+        },
+        {
+          "champion": "Corki",
+          "games": 1,
+          "rate": 2.0
+        },
+        {
+          "champion": "Mel",
+          "games": 1,
+          "rate": 2.0
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Lux",
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "Corki",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Diana",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "Lux",
+              "games": 6,
+              "rate": 66.7
+            },
+            {
+              "champion": "Mel",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "MissFortune",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Smolder",
+              "games": 1,
+              "rate": 11.1
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 14,
+          "picks": [
+            {
+              "champion": "Karma",
+              "games": 5,
+              "rate": 35.7
+            },
+            {
+              "champion": "Janna",
+              "games": 4,
+              "rate": 28.6
+            },
+            {
+              "champion": "Lux",
+              "games": 4,
+              "rate": 28.6
+            },
+            {
+              "champion": "Mel",
+              "games": 1,
+              "rate": 7.1
+            }
+          ]
+        }
+      }
+    },
     "BOTTOM": {
       "players": 2,
-      "mainLaneGames": 48,
+      "mainLaneGames": 47,
       "mainLaneNext": [
         {
           "champion": "Ziggs",
           "games": 2,
-          "rate": 4.2
+          "rate": 4.3
         }
       ],
       "offLanes": {
@@ -102,79 +261,17 @@
           ]
         },
         "UTILITY": {
-          "games": 27,
+          "games": 28,
           "picks": [
             {
               "champion": "Lux",
-              "games": 15,
-              "rate": 55.6
+              "games": 16,
+              "rate": 57.1
             },
             {
               "champion": "Seraphine",
               "games": 12,
-              "rate": 44.4
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 25,
-      "mainLaneNext": [],
-      "offLanes": {
-        "TOP": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "Lux",
-              "games": 3,
-              "rate": 75.0
-            },
-            {
-              "champion": "Corki",
-              "games": 1,
-              "rate": 25.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Diana",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 8,
-          "picks": [
-            {
-              "champion": "Lux",
-              "games": 6,
-              "rate": 75.0
-            },
-            {
-              "champion": "MissFortune",
-              "games": 1,
-              "rate": 12.5
-            },
-            {
-              "champion": "Smolder",
-              "games": 1,
-              "rate": 12.5
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Lux",
-              "games": 2,
-              "rate": 100.0
+              "rate": 42.9
             }
           ]
         }
@@ -182,17 +279,17 @@
     },
     "UTILITY": {
       "players": 1,
-      "mainLaneGames": 25,
+      "mainLaneGames": 24,
       "mainLaneNext": [
         {
           "champion": "Lulu",
           "games": 2,
-          "rate": 8.0
+          "rate": 8.3
         },
         {
           "champion": "Orianna",
           "games": 1,
-          "rate": 4.0
+          "rate": 4.2
         }
       ],
       "offLanes": {
@@ -205,12 +302,17 @@
           "picks": []
         },
         "MID": {
-          "games": 1,
+          "games": 2,
           "picks": [
+            {
+              "champion": "Lux",
+              "games": 1,
+              "rate": 50.0
+            },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
             }
           ]
         },

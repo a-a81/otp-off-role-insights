@@ -3,15 +3,15 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Chogath",
-  "updatedAt": "2026-11-20T21:26:58.653927+00:00",
+  "updatedAt": "2026-11-21T21:40:46.866342+00:00",
   "mainLane": "MID",
   "players": 5,
-  "mainLaneGames": 128,
+  "mainLaneGames": 122,
   "mainLaneNext": [
     {
       "champion": "Malzahar",
       "games": 3,
-      "rate": 2.3
+      "rate": 2.5
     },
     {
       "champion": "Sion",
@@ -21,37 +21,42 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 26,
+      "games": 29,
       "picks": [
         {
           "champion": "Chogath",
-          "games": 26,
+          "games": 29,
           "rate": 100.0
         }
       ]
     },
     "JUNGLE": {
-      "games": 14,
+      "games": 17,
       "picks": [
         {
           "champion": "Chogath",
           "games": 11,
-          "rate": 78.6
+          "rate": 64.7
+        },
+        {
+          "champion": "DrMundo",
+          "games": 2,
+          "rate": 11.8
+        },
+        {
+          "champion": "Shyvana",
+          "games": 2,
+          "rate": 11.8
         },
         {
           "champion": "Nocturne",
           "games": 1,
-          "rate": 7.1
+          "rate": 5.9
         },
         {
           "champion": "Sejuani",
           "games": 1,
-          "rate": 7.1
-        },
-        {
-          "champion": "Shyvana",
-          "games": 1,
-          "rate": 7.1
+          "rate": 5.9
         }
       ]
     },
@@ -104,12 +109,12 @@
   "byMainLane": {
     "MID": {
       "players": 5,
-      "mainLaneGames": 128,
+      "mainLaneGames": 122,
       "mainLaneNext": [
         {
           "champion": "Malzahar",
           "games": 3,
-          "rate": 2.3
+          "rate": 2.5
         },
         {
           "champion": "Sion",
@@ -119,37 +124,42 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 26,
+          "games": 29,
           "picks": [
             {
               "champion": "Chogath",
-              "games": 26,
+              "games": 29,
               "rate": 100.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 14,
+          "games": 17,
           "picks": [
             {
               "champion": "Chogath",
               "games": 11,
-              "rate": 78.6
+              "rate": 64.7
+            },
+            {
+              "champion": "DrMundo",
+              "games": 2,
+              "rate": 11.8
+            },
+            {
+              "champion": "Shyvana",
+              "games": 2,
+              "rate": 11.8
             },
             {
               "champion": "Nocturne",
               "games": 1,
-              "rate": 7.1
+              "rate": 5.9
             },
             {
               "champion": "Sejuani",
               "games": 1,
-              "rate": 7.1
-            },
-            {
-              "champion": "Shyvana",
-              "games": 1,
-              "rate": 7.1
+              "rate": 5.9
             }
           ]
         },
@@ -201,88 +211,68 @@
       }
     },
     "JUNGLE": {
-      "players": 4,
-      "mainLaneGames": 114,
+      "players": 3,
+      "mainLaneGames": 81,
       "mainLaneNext": [
         {
           "champion": "Shyvana",
-          "games": 10,
-          "rate": 8.8
-        },
-        {
-          "champion": "MonkeyKing",
-          "games": 4,
-          "rate": 3.5
+          "games": 8,
+          "rate": 9.9
         },
         {
           "champion": "LeeSin",
           "games": 2,
-          "rate": 1.8
+          "rate": 2.5
         },
         {
-          "champion": "Briar",
+          "champion": "MonkeyKing",
           "games": 1,
-          "rate": 0.9
-        },
-        {
-          "champion": "Zaahen",
-          "games": 1,
-          "rate": 0.9
+          "rate": 1.2
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 15,
-          "picks": [
-            {
-              "champion": "Chogath",
-              "games": 6,
-              "rate": 40.0
-            },
-            {
-              "champion": "Malphite",
-              "games": 5,
-              "rate": 33.3
-            },
-            {
-              "champion": "Nasus",
-              "games": 3,
-              "rate": 20.0
-            },
-            {
-              "champion": "Kayle",
-              "games": 1,
-              "rate": 6.7
-            }
-          ]
-        },
-        "MID": {
-          "games": 16,
+          "games": 11,
           "picks": [
             {
               "champion": "Chogath",
               "games": 8,
-              "rate": 50.0
+              "rate": 72.7
+            },
+            {
+              "champion": "Nasus",
+              "games": 3,
+              "rate": 27.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 22,
+          "picks": [
+            {
+              "champion": "Chogath",
+              "games": 14,
+              "rate": 63.6
             },
             {
               "champion": "Nasus",
               "games": 4,
-              "rate": 25.0
+              "rate": 18.2
             },
             {
               "champion": "Galio",
               "games": 2,
-              "rate": 12.5
+              "rate": 9.1
             },
             {
-              "champion": "Kayle",
+              "champion": "Naafiri",
               "games": 1,
-              "rate": 6.2
+              "rate": 4.5
             },
             {
               "champion": "Sion",
               "games": 1,
-              "rate": 6.2
+              "rate": 4.5
             }
           ]
         },
@@ -291,37 +281,22 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 7,
+          "games": 4,
           "picks": [
             {
               "champion": "Nautilus",
               "games": 2,
-              "rate": 28.6
+              "rate": 50.0
             },
             {
               "champion": "Alistar",
               "games": 1,
-              "rate": 14.3
-            },
-            {
-              "champion": "Braum",
-              "games": 1,
-              "rate": 14.3
-            },
-            {
-              "champion": "Lulu",
-              "games": 1,
-              "rate": 14.3
-            },
-            {
-              "champion": "Morgana",
-              "games": 1,
-              "rate": 14.3
+              "rate": 25.0
             },
             {
               "champion": "Sona",
               "games": 1,
-              "rate": 14.3
+              "rate": 25.0
             }
           ]
         }
@@ -344,31 +319,31 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 10,
+          "games": 11,
           "picks": [
             {
               "champion": "Chogath",
-              "games": 8,
-              "rate": 80.0
+              "games": 9,
+              "rate": 81.8
             },
             {
               "champion": "Graves",
               "games": 1,
-              "rate": 10.0
+              "rate": 9.1
             },
             {
               "champion": "Volibear",
               "games": 1,
-              "rate": 10.0
+              "rate": 9.1
             }
           ]
         },
         "MID": {
-          "games": 6,
+          "games": 5,
           "picks": [
             {
               "champion": "Chogath",
-              "games": 6,
+              "games": 5,
               "rate": 100.0
             }
           ]

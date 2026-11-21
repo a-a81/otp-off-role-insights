@@ -3,60 +3,75 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rengar",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
   "mainLane": "JUNGLE",
   "players": 3,
-  "mainLaneGames": 112,
+  "mainLaneGames": 107,
   "mainLaneNext": [
-    {
-      "champion": "Nocturne",
-      "games": 8,
-      "rate": 7.1
-    },
     {
       "champion": "Viego",
       "games": 5,
-      "rate": 4.5
+      "rate": 4.7
     },
     {
       "champion": "Graves",
       "games": 3,
-      "rate": 2.7
+      "rate": 2.8
+    },
+    {
+      "champion": "Khazix",
+      "games": 3,
+      "rate": 2.8
     },
     {
       "champion": "Talon",
       "games": 3,
-      "rate": 2.7
+      "rate": 2.8
+    },
+    {
+      "champion": "Nocturne",
+      "games": 2,
+      "rate": 1.9
     },
     {
       "champion": "Qiyana",
       "games": 2,
-      "rate": 1.8
+      "rate": 1.9
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 1,
-      "picks": [
-        {
-          "champion": "Malphite",
-          "games": 1,
-          "rate": 100.0
-        }
-      ]
-    },
-    "MID": {
       "games": 4,
       "picks": [
         {
-          "champion": "TwistedFate",
+          "champion": "Nasus",
           "games": 3,
           "rate": 75.0
         },
         {
-          "champion": "Yasuo",
+          "champion": "Malphite",
           "games": 1,
           "rate": 25.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 5,
+      "picks": [
+        {
+          "champion": "TwistedFate",
+          "games": 3,
+          "rate": 60.0
+        },
+        {
+          "champion": "Ekko",
+          "games": 1,
+          "rate": 20.0
+        },
+        {
+          "champion": "Yasuo",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     },
@@ -65,17 +80,22 @@
       "picks": []
     },
     "UTILITY": {
-      "games": 2,
+      "games": 3,
       "picks": [
         {
           "champion": "Nautilus",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
+        },
+        {
+          "champion": "Pyke",
+          "games": 1,
+          "rate": 33.3
         },
         {
           "champion": "Thresh",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
         }
       ]
     }
@@ -83,57 +103,72 @@
   "byMainLane": {
     "JUNGLE": {
       "players": 3,
-      "mainLaneGames": 112,
+      "mainLaneGames": 107,
       "mainLaneNext": [
-        {
-          "champion": "Nocturne",
-          "games": 8,
-          "rate": 7.1
-        },
         {
           "champion": "Viego",
           "games": 5,
-          "rate": 4.5
+          "rate": 4.7
         },
         {
           "champion": "Graves",
           "games": 3,
-          "rate": 2.7
+          "rate": 2.8
+        },
+        {
+          "champion": "Khazix",
+          "games": 3,
+          "rate": 2.8
         },
         {
           "champion": "Talon",
           "games": 3,
-          "rate": 2.7
+          "rate": 2.8
+        },
+        {
+          "champion": "Nocturne",
+          "games": 2,
+          "rate": 1.9
         },
         {
           "champion": "Qiyana",
           "games": 2,
-          "rate": 1.8
+          "rate": 1.9
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
           "games": 4,
           "picks": [
             {
-              "champion": "TwistedFate",
+              "champion": "Nasus",
               "games": 3,
               "rate": 75.0
             },
             {
-              "champion": "Yasuo",
+              "champion": "Malphite",
               "games": 1,
               "rate": 25.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "TwistedFate",
+              "games": 3,
+              "rate": 60.0
+            },
+            {
+              "champion": "Ekko",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Yasuo",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         },
@@ -142,17 +177,22 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 2,
+          "games": 3,
           "picks": [
             {
               "champion": "Nautilus",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
+            },
+            {
+              "champion": "Pyke",
+              "games": 1,
+              "rate": 33.3
             },
             {
               "champion": "Thresh",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             }
           ]
         }
@@ -160,27 +200,27 @@
     },
     "BOTTOM": {
       "players": 1,
-      "mainLaneGames": 24,
+      "mainLaneGames": 20,
       "mainLaneNext": [
         {
           "champion": "Jhin",
           "games": 1,
-          "rate": 4.2
+          "rate": 5.0
         },
         {
           "champion": "Kaisa",
           "games": 1,
-          "rate": 4.2
+          "rate": 5.0
         },
         {
           "champion": "Kalista",
           "games": 1,
-          "rate": 4.2
+          "rate": 5.0
         },
         {
           "champion": "Twitch",
           "games": 1,
-          "rate": 4.2
+          "rate": 5.0
         }
       ],
       "offLanes": {
@@ -215,21 +255,37 @@
           ]
         },
         "MID": {
-          "games": 0,
-          "picks": []
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Irelia",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "TwistedFate",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Zed",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
         },
         "UTILITY": {
-          "games": 12,
+          "games": 13,
           "picks": [
             {
               "champion": "Blitzcrank",
-              "games": 8,
-              "rate": 66.7
+              "games": 9,
+              "rate": 69.2
             },
             {
               "champion": "Alistar",
               "games": 4,
-              "rate": 33.3
+              "rate": 30.8
             }
           ]
         }

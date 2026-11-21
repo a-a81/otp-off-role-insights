@@ -3,18 +3,18 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Poppy",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
   "mainLane": "TOP",
   "players": 2,
-  "mainLaneGames": 75,
+  "mainLaneGames": 74,
   "mainLaneNext": [
     {
-      "champion": "Gragas",
-      "games": 2,
-      "rate": 2.7
+      "champion": "Yorick",
+      "games": 3,
+      "rate": 4.1
     },
     {
-      "champion": "Yorick",
+      "champion": "Gragas",
       "games": 2,
       "rate": 2.7
     }
@@ -51,22 +51,28 @@
       ]
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Poppy",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "TOP": {
       "players": 2,
-      "mainLaneGames": 75,
+      "mainLaneGames": 74,
       "mainLaneNext": [
         {
-          "champion": "Gragas",
-          "games": 2,
-          "rate": 2.7
+          "champion": "Yorick",
+          "games": 3,
+          "rate": 4.1
         },
         {
-          "champion": "Yorick",
+          "champion": "Gragas",
           "games": 2,
           "rate": 2.7
         }
@@ -103,54 +109,60 @@
           ]
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Poppy",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         }
       }
     },
     "UTILITY": {
       "players": 2,
-      "mainLaneGames": 60,
+      "mainLaneGames": 61,
       "mainLaneNext": [
         {
           "champion": "Yuumi",
           "games": 3,
-          "rate": 5.0
+          "rate": 4.9
+        },
+        {
+          "champion": "Maokai",
+          "games": 2,
+          "rate": 3.3
         },
         {
           "champion": "Brand",
           "games": 1,
-          "rate": 1.7
-        },
-        {
-          "champion": "Maokai",
-          "games": 1,
-          "rate": 1.7
+          "rate": 1.6
         },
         {
           "champion": "Senna",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.6
         },
         {
           "champion": "Seraphine",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.6
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 3,
+          "games": 2,
           "picks": [
-            {
-              "champion": "Poppy",
-              "games": 2,
-              "rate": 66.7
-            },
             {
               "champion": "Hwei",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
+            },
+            {
+              "champion": "Poppy",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         },
@@ -159,26 +171,21 @@
           "picks": []
         },
         "MID": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Poppy",
               "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Akali",
-              "games": 1,
-              "rate": 33.3
+              "rate": 100.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 14,
+          "games": 15,
           "picks": [
             {
               "champion": "Hwei",
-              "games": 14,
+              "games": 15,
               "rate": 100.0
             }
           ]

@@ -3,11 +3,16 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Xayah",
-  "updatedAt": "2026-11-20T20:46:43.159760+00:00",
+  "updatedAt": "2026-11-21T21:03:09.723322+00:00",
   "mainLane": "BOTTOM",
   "players": 3,
-  "mainLaneGames": 89,
+  "mainLaneGames": 93,
   "mainLaneNext": [
+    {
+      "champion": "Sivir",
+      "games": 3,
+      "rate": 3.2
+    },
     {
       "champion": "Jhin",
       "games": 2,
@@ -24,11 +29,6 @@
       "rate": 1.1
     },
     {
-      "champion": "Ezreal",
-      "games": 1,
-      "rate": 1.1
-    },
-    {
       "champion": "Kaisa",
       "games": 1,
       "rate": 1.1
@@ -41,22 +41,17 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 5,
+      "games": 4,
       "picks": [
         {
           "champion": "KSante",
           "games": 3,
-          "rate": 60.0
+          "rate": 75.0
         },
         {
           "champion": "Akali",
           "games": 1,
-          "rate": 20.0
-        },
-        {
-          "champion": "Irelia",
-          "games": 1,
-          "rate": 20.0
+          "rate": 25.0
         }
       ]
     },
@@ -81,62 +76,42 @@
       ]
     },
     "MID": {
-      "games": 7,
+      "games": 4,
       "picks": [
         {
           "champion": "Galio",
           "games": 3,
-          "rate": 42.9
-        },
-        {
-          "champion": "Cassiopeia",
-          "games": 1,
-          "rate": 14.3
-        },
-        {
-          "champion": "TwistedFate",
-          "games": 1,
-          "rate": 14.3
-        },
-        {
-          "champion": "Viktor",
-          "games": 1,
-          "rate": 14.3
+          "rate": 75.0
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 14.3
+          "rate": 25.0
         }
       ]
     },
     "UTILITY": {
-      "games": 6,
+      "games": 5,
       "picks": [
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 33.3
+          "rate": 40.0
         },
         {
           "champion": "Leona",
           "games": 1,
-          "rate": 16.7
-        },
-        {
-          "champion": "Seraphine",
-          "games": 1,
-          "rate": 16.7
+          "rate": 20.0
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 16.7
+          "rate": 20.0
         },
         {
           "champion": "Zyra",
           "games": 1,
-          "rate": 16.7
+          "rate": 20.0
         }
       ]
     }
@@ -144,8 +119,13 @@
   "byMainLane": {
     "BOTTOM": {
       "players": 3,
-      "mainLaneGames": 89,
+      "mainLaneGames": 93,
       "mainLaneNext": [
+        {
+          "champion": "Sivir",
+          "games": 3,
+          "rate": 3.2
+        },
         {
           "champion": "Jhin",
           "games": 2,
@@ -162,11 +142,6 @@
           "rate": 1.1
         },
         {
-          "champion": "Ezreal",
-          "games": 1,
-          "rate": 1.1
-        },
-        {
           "champion": "Kaisa",
           "games": 1,
           "rate": 1.1
@@ -179,22 +154,17 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 5,
+          "games": 4,
           "picks": [
             {
               "champion": "KSante",
               "games": 3,
-              "rate": 60.0
+              "rate": 75.0
             },
             {
               "champion": "Akali",
               "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Irelia",
-              "games": 1,
-              "rate": 20.0
+              "rate": 25.0
             }
           ]
         },
@@ -219,62 +189,42 @@
           ]
         },
         "MID": {
-          "games": 7,
+          "games": 4,
           "picks": [
             {
               "champion": "Galio",
               "games": 3,
-              "rate": 42.9
-            },
-            {
-              "champion": "Cassiopeia",
-              "games": 1,
-              "rate": 14.3
-            },
-            {
-              "champion": "TwistedFate",
-              "games": 1,
-              "rate": 14.3
-            },
-            {
-              "champion": "Viktor",
-              "games": 1,
-              "rate": 14.3
+              "rate": 75.0
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 14.3
+              "rate": 25.0
             }
           ]
         },
         "UTILITY": {
-          "games": 6,
+          "games": 5,
           "picks": [
             {
               "champion": "Nautilus",
               "games": 2,
-              "rate": 33.3
+              "rate": 40.0
             },
             {
               "champion": "Leona",
               "games": 1,
-              "rate": 16.7
-            },
-            {
-              "champion": "Seraphine",
-              "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             },
             {
               "champion": "Zyra",
               "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             }
           ]
         }

@@ -3,18 +3,23 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gangplank",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
   "mainLane": "TOP",
   "players": 2,
-  "mainLaneGames": 72,
+  "mainLaneGames": 70,
   "mainLaneNext": [
     {
       "champion": "Irelia",
-      "games": 5,
-      "rate": 6.9
+      "games": 3,
+      "rate": 4.3
     },
     {
       "champion": "Ambessa",
+      "games": 1,
+      "rate": 1.4
+    },
+    {
+      "champion": "Gwen",
       "games": 1,
       "rate": 1.4
     },
@@ -25,6 +30,11 @@
     },
     {
       "champion": "Shen",
+      "games": 1,
+      "rate": 1.4
+    },
+    {
+      "champion": "Trundle",
       "games": 1,
       "rate": 1.4
     },
@@ -59,17 +69,22 @@
       "picks": []
     },
     "UTILITY": {
-      "games": 2,
+      "games": 4,
       "picks": [
+        {
+          "champion": "Nautilus",
+          "games": 2,
+          "rate": 50.0
+        },
         {
           "champion": "Karma",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
         },
         {
           "champion": "Rell",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
         }
       ]
     }
@@ -77,15 +92,20 @@
   "byMainLane": {
     "TOP": {
       "players": 2,
-      "mainLaneGames": 72,
+      "mainLaneGames": 70,
       "mainLaneNext": [
         {
           "champion": "Irelia",
-          "games": 5,
-          "rate": 6.9
+          "games": 3,
+          "rate": 4.3
         },
         {
           "champion": "Ambessa",
+          "games": 1,
+          "rate": 1.4
+        },
+        {
+          "champion": "Gwen",
           "games": 1,
           "rate": 1.4
         },
@@ -96,6 +116,11 @@
         },
         {
           "champion": "Shen",
+          "games": 1,
+          "rate": 1.4
+        },
+        {
+          "champion": "Trundle",
           "games": 1,
           "rate": 1.4
         },
@@ -130,17 +155,22 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 2,
+          "games": 4,
           "picks": [
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "rate": 50.0
+            },
             {
               "champion": "Karma",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
             },
             {
               "champion": "Rell",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
             }
           ]
         }
@@ -148,12 +178,12 @@
     },
     "MID": {
       "players": 1,
-      "mainLaneGames": 24,
+      "mainLaneGames": 25,
       "mainLaneNext": [
         {
           "champion": "TwistedFate",
           "games": 1,
-          "rate": 4.2
+          "rate": 4.0
         }
       ],
       "offLanes": {
@@ -162,16 +192,11 @@
           "picks": [
             {
               "champion": "Gangplank",
-              "games": 8,
-              "rate": 80.0
+              "games": 9,
+              "rate": 90.0
             },
             {
               "champion": "Pantheon",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Teemo",
               "games": 1,
               "rate": 10.0
             }
@@ -198,17 +223,17 @@
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Blitzcrank",
-              "games": 2,
-              "rate": 66.7
+              "games": 1,
+              "rate": 50.0
             },
             {
               "champion": "Nautilus",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             }
           ]
         }

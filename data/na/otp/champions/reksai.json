@@ -3,15 +3,20 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "RekSai",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
   "mainLane": "JUNGLE",
   "players": 6,
-  "mainLaneGames": 215,
+  "mainLaneGames": 216,
   "mainLaneNext": [
     {
       "champion": "Vi",
       "games": 5,
       "rate": 2.3
+    },
+    {
+      "champion": "Trundle",
+      "games": 4,
+      "rate": 1.9
     },
     {
       "champion": "Chogath",
@@ -20,11 +25,6 @@
     },
     {
       "champion": "JarvanIV",
-      "games": 2,
-      "rate": 0.9
-    },
-    {
-      "champion": "Trundle",
       "games": 2,
       "rate": 0.9
     },
@@ -46,32 +46,27 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 5,
+      "games": 4,
       "picks": [
         {
           "champion": "Annie",
           "games": 1,
-          "rate": 20.0
+          "rate": 25.0
         },
         {
           "champion": "DrMundo",
           "games": 1,
-          "rate": 20.0
-        },
-        {
-          "champion": "Mordekaiser",
-          "games": 1,
-          "rate": 20.0
+          "rate": 25.0
         },
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 20.0
+          "rate": 25.0
         },
         {
           "champion": "Sylas",
           "games": 1,
-          "rate": 20.0
+          "rate": 25.0
         }
       ]
     },
@@ -129,7 +124,7 @@
           "rate": 66.7
         },
         {
-          "champion": "Pyke",
+          "champion": "Alistar",
           "games": 1,
           "rate": 33.3
         }
@@ -139,12 +134,17 @@
   "byMainLane": {
     "JUNGLE": {
       "players": 6,
-      "mainLaneGames": 215,
+      "mainLaneGames": 216,
       "mainLaneNext": [
         {
           "champion": "Vi",
           "games": 5,
           "rate": 2.3
+        },
+        {
+          "champion": "Trundle",
+          "games": 4,
+          "rate": 1.9
         },
         {
           "champion": "Chogath",
@@ -153,11 +153,6 @@
         },
         {
           "champion": "JarvanIV",
-          "games": 2,
-          "rate": 0.9
-        },
-        {
-          "champion": "Trundle",
           "games": 2,
           "rate": 0.9
         },
@@ -179,32 +174,27 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 5,
+          "games": 4,
           "picks": [
             {
               "champion": "Annie",
               "games": 1,
-              "rate": 20.0
+              "rate": 25.0
             },
             {
               "champion": "DrMundo",
               "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Mordekaiser",
-              "games": 1,
-              "rate": 20.0
+              "rate": 25.0
             },
             {
               "champion": "Sion",
               "games": 1,
-              "rate": 20.0
+              "rate": 25.0
             },
             {
               "champion": "Sylas",
               "games": 1,
-              "rate": 20.0
+              "rate": 25.0
             }
           ]
         },
@@ -262,7 +252,7 @@
               "rate": 66.7
             },
             {
-              "champion": "Pyke",
+              "champion": "Alistar",
               "games": 1,
               "rate": 33.3
             }
@@ -272,12 +262,18 @@
     },
     "TOP": {
       "players": 1,
-      "mainLaneGames": 38,
+      "mainLaneGames": 36,
       "mainLaneNext": [],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "RekSai",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "MID": {
           "games": 1,
@@ -294,11 +290,11 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "RekSai",
-              "games": 1,
+              "games": 2,
               "rate": 100.0
             }
           ]

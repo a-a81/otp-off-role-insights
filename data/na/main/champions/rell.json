@@ -3,10 +3,10 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rell",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
   "mainLane": "UTILITY",
   "players": 13,
-  "mainLaneGames": 472,
+  "mainLaneGames": 473,
   "mainLaneNext": [
     {
       "champion": "Nautilus",
@@ -36,12 +36,12 @@
     {
       "champion": "Braum",
       "games": 13,
-      "rate": 2.8
+      "rate": 2.7
     },
     {
       "champion": "Lulu",
-      "games": 13,
-      "rate": 2.8
+      "games": 12,
+      "rate": 2.5
     },
     {
       "champion": "Rakan",
@@ -99,6 +99,11 @@
       "rate": 0.6
     },
     {
+      "champion": "Thresh",
+      "games": 3,
+      "rate": 0.6
+    },
+    {
       "champion": "Bard",
       "games": 2,
       "rate": 0.4
@@ -110,11 +115,6 @@
     },
     {
       "champion": "Nasus",
-      "games": 2,
-      "rate": 0.4
-    },
-    {
-      "champion": "Thresh",
       "games": 2,
       "rate": 0.4
     },
@@ -151,17 +151,27 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 2,
+      "games": 4,
       "picks": [
+        {
+          "champion": "Aatrox",
+          "games": 1,
+          "rate": 25.0
+        },
         {
           "champion": "Gragas",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
+        },
+        {
+          "champion": "Renekton",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     },
@@ -186,97 +196,87 @@
       ]
     },
     "MID": {
-      "games": 10,
+      "games": 9,
       "picks": [
         {
           "champion": "Galio",
           "games": 5,
-          "rate": 50.0
+          "rate": 55.6
         },
         {
           "champion": "Leblanc",
           "games": 3,
-          "rate": 30.0
-        },
-        {
-          "champion": "Aatrox",
-          "games": 1,
-          "rate": 10.0
+          "rate": 33.3
         },
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 10.0
+          "rate": 11.1
         }
       ]
     },
     "BOTTOM": {
-      "games": 26,
+      "games": 25,
       "picks": [
         {
           "champion": "MissFortune",
           "games": 5,
-          "rate": 19.2
+          "rate": 20.0
         },
         {
           "champion": "Kalista",
           "games": 4,
-          "rate": 15.4
+          "rate": 16.0
         },
         {
           "champion": "Varus",
           "games": 4,
-          "rate": 15.4
+          "rate": 16.0
         },
         {
           "champion": "Corki",
           "games": 2,
-          "rate": 7.7
+          "rate": 8.0
         },
         {
           "champion": "Kaisa",
           "games": 2,
-          "rate": 7.7
+          "rate": 8.0
         },
         {
           "champion": "Karthus",
           "games": 2,
-          "rate": 7.7
-        },
-        {
-          "champion": "Aatrox",
-          "games": 1,
-          "rate": 3.8
+          "rate": 8.0
         },
         {
           "champion": "Caitlyn",
           "games": 1,
-          "rate": 3.8
+          "rate": 4.0
         },
         {
           "champion": "Jhin",
           "games": 1,
-          "rate": 3.8
+          "rate": 4.0
         },
         {
           "champion": "Lucian",
           "games": 1,
-          "rate": 3.8
+          "rate": 4.0
         },
         {
           "champion": "Mel",
           "games": 1,
-          "rate": 3.8
+          "rate": 4.0
         },
         {
           "champion": "Sivir",
           "games": 1,
-          "rate": 3.8
+          "rate": 4.0
         },
         {
           "champion": "Yasuo",
           "games": 1,
-          "rate": 3.8
+          "rate": 4.0
         }
       ]
     }
@@ -284,7 +284,7 @@
   "byMainLane": {
     "UTILITY": {
       "players": 13,
-      "mainLaneGames": 472,
+      "mainLaneGames": 473,
       "mainLaneNext": [
         {
           "champion": "Nautilus",
@@ -314,12 +314,12 @@
         {
           "champion": "Braum",
           "games": 13,
-          "rate": 2.8
+          "rate": 2.7
         },
         {
           "champion": "Lulu",
-          "games": 13,
-          "rate": 2.8
+          "games": 12,
+          "rate": 2.5
         },
         {
           "champion": "Rakan",
@@ -377,6 +377,11 @@
           "rate": 0.6
         },
         {
+          "champion": "Thresh",
+          "games": 3,
+          "rate": 0.6
+        },
+        {
           "champion": "Bard",
           "games": 2,
           "rate": 0.4
@@ -388,11 +393,6 @@
         },
         {
           "champion": "Nasus",
-          "games": 2,
-          "rate": 0.4
-        },
-        {
-          "champion": "Thresh",
           "games": 2,
           "rate": 0.4
         },
@@ -429,17 +429,27 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 2,
+          "games": 4,
           "picks": [
+            {
+              "champion": "Aatrox",
+              "games": 1,
+              "rate": 25.0
+            },
             {
               "champion": "Gragas",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
             },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
+            },
+            {
+              "champion": "Renekton",
+              "games": 1,
+              "rate": 25.0
             }
           ]
         },
@@ -464,97 +474,87 @@
           ]
         },
         "MID": {
-          "games": 10,
+          "games": 9,
           "picks": [
             {
               "champion": "Galio",
               "games": 5,
-              "rate": 50.0
+              "rate": 55.6
             },
             {
               "champion": "Leblanc",
               "games": 3,
-              "rate": 30.0
-            },
-            {
-              "champion": "Aatrox",
-              "games": 1,
-              "rate": 10.0
+              "rate": 33.3
             },
             {
               "champion": "Sion",
               "games": 1,
-              "rate": 10.0
+              "rate": 11.1
             }
           ]
         },
         "BOTTOM": {
-          "games": 26,
+          "games": 25,
           "picks": [
             {
               "champion": "MissFortune",
               "games": 5,
-              "rate": 19.2
+              "rate": 20.0
             },
             {
               "champion": "Kalista",
               "games": 4,
-              "rate": 15.4
+              "rate": 16.0
             },
             {
               "champion": "Varus",
               "games": 4,
-              "rate": 15.4
+              "rate": 16.0
             },
             {
               "champion": "Corki",
               "games": 2,
-              "rate": 7.7
+              "rate": 8.0
             },
             {
               "champion": "Kaisa",
               "games": 2,
-              "rate": 7.7
+              "rate": 8.0
             },
             {
               "champion": "Karthus",
               "games": 2,
-              "rate": 7.7
-            },
-            {
-              "champion": "Aatrox",
-              "games": 1,
-              "rate": 3.8
+              "rate": 8.0
             },
             {
               "champion": "Caitlyn",
               "games": 1,
-              "rate": 3.8
+              "rate": 4.0
             },
             {
               "champion": "Jhin",
               "games": 1,
-              "rate": 3.8
+              "rate": 4.0
             },
             {
               "champion": "Lucian",
               "games": 1,
-              "rate": 3.8
+              "rate": 4.0
             },
             {
               "champion": "Mel",
               "games": 1,
-              "rate": 3.8
+              "rate": 4.0
             },
             {
               "champion": "Sivir",
               "games": 1,
-              "rate": 3.8
+              "rate": 4.0
             },
             {
               "champion": "Yasuo",
               "games": 1,
-              "rate": 3.8
+              "rate": 4.0
             }
           ]
         }

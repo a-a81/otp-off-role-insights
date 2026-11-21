@@ -3,60 +3,65 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Thresh",
-  "updatedAt": "2026-11-20T21:26:55.432379+00:00",
+  "updatedAt": "2026-11-21T21:40:39.142268+00:00",
   "mainLane": "UTILITY",
   "players": 10,
-  "mainLaneGames": 351,
+  "mainLaneGames": 357,
   "mainLaneNext": [
     {
       "champion": "Blitzcrank",
       "games": 19,
-      "rate": 5.4
+      "rate": 5.3
     },
     {
       "champion": "Lulu",
-      "games": 14,
-      "rate": 4.0
-    },
-    {
-      "champion": "Nautilus",
-      "games": 12,
-      "rate": 3.4
+      "games": 15,
+      "rate": 4.2
     },
     {
       "champion": "Rakan",
+      "games": 14,
+      "rate": 3.9
+    },
+    {
+      "champion": "Nautilus",
       "games": 11,
       "rate": 3.1
     },
     {
       "champion": "Amumu",
       "games": 9,
-      "rate": 2.6
-    },
-    {
-      "champion": "Alistar",
-      "games": 7,
-      "rate": 2.0
-    },
-    {
-      "champion": "Braum",
-      "games": 6,
-      "rate": 1.7
-    },
-    {
-      "champion": "Leona",
-      "games": 6,
-      "rate": 1.7
+      "rate": 2.5
     },
     {
       "champion": "Rell",
+      "games": 9,
+      "rate": 2.5
+    },
+    {
+      "champion": "Leona",
+      "games": 8,
+      "rate": 2.2
+    },
+    {
+      "champion": "Alistar",
       "games": 6,
       "rate": 1.7
+    },
+    {
+      "champion": "Braum",
+      "games": 5,
+      "rate": 1.4
     },
     {
       "champion": "Karma",
       "games": 5,
       "rate": 1.4
+    },
+    {
+      "champion": "Milio",
+      "games": 2,
+      "rate": 0.6
     },
     {
       "champion": "Renata",
@@ -79,6 +84,11 @@
       "rate": 0.3
     },
     {
+      "champion": "Neeko",
+      "games": 1,
+      "rate": 0.3
+    },
+    {
       "champion": "Poppy",
       "games": 1,
       "rate": 0.3
@@ -96,27 +106,22 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 11,
+      "games": 5,
       "picks": [
         {
           "champion": "Renekton",
-          "games": 6,
-          "rate": 54.5
-        },
-        {
-          "champion": "Darius",
-          "games": 2,
-          "rate": 18.2
+          "games": 3,
+          "rate": 60.0
         },
         {
           "champion": "Jayce",
-          "games": 2,
-          "rate": 18.2
+          "games": 1,
+          "rate": 20.0
         },
         {
           "champion": "Pantheon",
           "games": 1,
-          "rate": 9.1
+          "rate": 20.0
         }
       ]
     },
@@ -131,22 +136,17 @@
       ]
     },
     "MID": {
-      "games": 3,
+      "games": 2,
       "picks": [
-        {
-          "champion": "Galio",
-          "games": 1,
-          "rate": 33.3
-        },
         {
           "champion": "Leblanc",
           "games": 1,
-          "rate": 33.3
+          "rate": 50.0
         },
         {
           "champion": "Syndra",
           "games": 1,
-          "rate": 33.3
+          "rate": 50.0
         }
       ]
     },
@@ -204,57 +204,62 @@
   "byMainLane": {
     "UTILITY": {
       "players": 10,
-      "mainLaneGames": 351,
+      "mainLaneGames": 357,
       "mainLaneNext": [
         {
           "champion": "Blitzcrank",
           "games": 19,
-          "rate": 5.4
+          "rate": 5.3
         },
         {
           "champion": "Lulu",
-          "games": 14,
-          "rate": 4.0
-        },
-        {
-          "champion": "Nautilus",
-          "games": 12,
-          "rate": 3.4
+          "games": 15,
+          "rate": 4.2
         },
         {
           "champion": "Rakan",
+          "games": 14,
+          "rate": 3.9
+        },
+        {
+          "champion": "Nautilus",
           "games": 11,
           "rate": 3.1
         },
         {
           "champion": "Amumu",
           "games": 9,
-          "rate": 2.6
-        },
-        {
-          "champion": "Alistar",
-          "games": 7,
-          "rate": 2.0
-        },
-        {
-          "champion": "Braum",
-          "games": 6,
-          "rate": 1.7
-        },
-        {
-          "champion": "Leona",
-          "games": 6,
-          "rate": 1.7
+          "rate": 2.5
         },
         {
           "champion": "Rell",
+          "games": 9,
+          "rate": 2.5
+        },
+        {
+          "champion": "Leona",
+          "games": 8,
+          "rate": 2.2
+        },
+        {
+          "champion": "Alistar",
           "games": 6,
           "rate": 1.7
+        },
+        {
+          "champion": "Braum",
+          "games": 5,
+          "rate": 1.4
         },
         {
           "champion": "Karma",
           "games": 5,
           "rate": 1.4
+        },
+        {
+          "champion": "Milio",
+          "games": 2,
+          "rate": 0.6
         },
         {
           "champion": "Renata",
@@ -277,6 +282,11 @@
           "rate": 0.3
         },
         {
+          "champion": "Neeko",
+          "games": 1,
+          "rate": 0.3
+        },
+        {
           "champion": "Poppy",
           "games": 1,
           "rate": 0.3
@@ -294,27 +304,22 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 11,
+          "games": 5,
           "picks": [
             {
               "champion": "Renekton",
-              "games": 6,
-              "rate": 54.5
-            },
-            {
-              "champion": "Darius",
-              "games": 2,
-              "rate": 18.2
+              "games": 3,
+              "rate": 60.0
             },
             {
               "champion": "Jayce",
-              "games": 2,
-              "rate": 18.2
+              "games": 1,
+              "rate": 20.0
             },
             {
               "champion": "Pantheon",
               "games": 1,
-              "rate": 9.1
+              "rate": 20.0
             }
           ]
         },
@@ -329,22 +334,17 @@
           ]
         },
         "MID": {
-          "games": 3,
+          "games": 2,
           "picks": [
-            {
-              "champion": "Galio",
-              "games": 1,
-              "rate": 33.3
-            },
             {
               "champion": "Leblanc",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             },
             {
               "champion": "Syndra",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             }
           ]
         },

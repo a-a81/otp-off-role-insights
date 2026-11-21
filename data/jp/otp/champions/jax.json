@@ -3,70 +3,65 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Jax",
-  "updatedAt": "2026-11-20T20:46:43.159760+00:00",
+  "updatedAt": "2026-11-21T21:03:09.723322+00:00",
   "mainLane": "TOP",
-  "players": 5,
-  "mainLaneGames": 161,
+  "players": 4,
+  "mainLaneGames": 127,
   "mainLaneNext": [
     {
       "champion": "Mordekaiser",
       "games": 5,
-      "rate": 3.1
+      "rate": 3.9
     },
     {
-      "champion": "Ambessa",
+      "champion": "Sett",
       "games": 4,
-      "rate": 2.5
-    },
-    {
-      "champion": "Aatrox",
-      "games": 3,
-      "rate": 1.9
+      "rate": 3.1
     },
     {
       "champion": "KSante",
       "games": 3,
-      "rate": 1.9
+      "rate": 2.4
     },
     {
-      "champion": "Sett",
-      "games": 3,
-      "rate": 1.9
-    },
-    {
-      "champion": "Chogath",
+      "champion": "Aatrox",
       "games": 2,
-      "rate": 1.2
+      "rate": 1.6
     },
     {
       "champion": "Tryndamere",
       "games": 2,
-      "rate": 1.2
+      "rate": 1.6
     },
     {
-      "champion": "Darius",
+      "champion": "Ambessa",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.8
+    },
+    {
+      "champion": "Chogath",
+      "games": 1,
+      "rate": 0.8
     },
     {
       "champion": "Nasus",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.8
     },
     {
       "champion": "Renekton",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.8
     },
     {
       "champion": "Shen",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.8
     },
     {
       "champion": "Sion",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.8
     }
   ],
   "offLanes": {
@@ -79,17 +74,17 @@
           "rate": 40.0
         },
         {
-          "champion": "JarvanIV",
-          "games": 2,
-          "rate": 20.0
-        },
-        {
           "champion": "XinZhao",
-          "games": 2,
-          "rate": 20.0
+          "games": 3,
+          "rate": 30.0
         },
         {
           "champion": "Aatrox",
+          "games": 1,
+          "rate": 10.0
+        },
+        {
+          "champion": "JarvanIV",
           "games": 1,
           "rate": 10.0
         },
@@ -101,61 +96,6 @@
       ]
     },
     "MID": {
-      "games": 10,
-      "picks": [
-        {
-          "champion": "Jax",
-          "games": 3,
-          "rate": 30.0
-        },
-        {
-          "champion": "Nasus",
-          "games": 2,
-          "rate": 20.0
-        },
-        {
-          "champion": "Tryndamere",
-          "games": 2,
-          "rate": 20.0
-        },
-        {
-          "champion": "Ahri",
-          "games": 1,
-          "rate": 10.0
-        },
-        {
-          "champion": "Gangplank",
-          "games": 1,
-          "rate": 10.0
-        },
-        {
-          "champion": "Yone",
-          "games": 1,
-          "rate": 10.0
-        }
-      ]
-    },
-    "BOTTOM": {
-      "games": 6,
-      "picks": [
-        {
-          "champion": "Jhin",
-          "games": 3,
-          "rate": 50.0
-        },
-        {
-          "champion": "Jax",
-          "games": 2,
-          "rate": 33.3
-        },
-        {
-          "champion": "Ashe",
-          "games": 1,
-          "rate": 16.7
-        }
-      ]
-    },
-    "UTILITY": {
       "games": 9,
       "picks": [
         {
@@ -164,97 +104,137 @@
           "rate": 33.3
         },
         {
-          "champion": "Leona",
+          "champion": "Nasus",
           "games": 2,
           "rate": 22.2
         },
         {
-          "champion": "Alistar",
+          "champion": "Tryndamere",
+          "games": 2,
+          "rate": 22.2
+        },
+        {
+          "champion": "Ahri",
           "games": 1,
           "rate": 11.1
+        },
+        {
+          "champion": "Gangplank",
+          "games": 1,
+          "rate": 11.1
+        }
+      ]
+    },
+    "BOTTOM": {
+      "games": 5,
+      "picks": [
+        {
+          "champion": "Jax",
+          "games": 2,
+          "rate": 40.0
+        },
+        {
+          "champion": "Jhin",
+          "games": 2,
+          "rate": 40.0
+        },
+        {
+          "champion": "Ashe",
+          "games": 1,
+          "rate": 20.0
+        }
+      ]
+    },
+    "UTILITY": {
+      "games": 6,
+      "picks": [
+        {
+          "champion": "Jax",
+          "games": 2,
+          "rate": 33.3
+        },
+        {
+          "champion": "Alistar",
+          "games": 1,
+          "rate": 16.7
         },
         {
           "champion": "Braum",
           "games": 1,
-          "rate": 11.1
+          "rate": 16.7
         },
         {
-          "champion": "Lulu",
+          "champion": "Leona",
           "games": 1,
-          "rate": 11.1
+          "rate": 16.7
         },
         {
           "champion": "Thresh",
           "games": 1,
-          "rate": 11.1
+          "rate": 16.7
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 5,
-      "mainLaneGames": 161,
+      "players": 4,
+      "mainLaneGames": 127,
       "mainLaneNext": [
         {
           "champion": "Mordekaiser",
           "games": 5,
-          "rate": 3.1
+          "rate": 3.9
         },
         {
-          "champion": "Ambessa",
+          "champion": "Sett",
           "games": 4,
-          "rate": 2.5
-        },
-        {
-          "champion": "Aatrox",
-          "games": 3,
-          "rate": 1.9
+          "rate": 3.1
         },
         {
           "champion": "KSante",
           "games": 3,
-          "rate": 1.9
+          "rate": 2.4
         },
         {
-          "champion": "Sett",
-          "games": 3,
-          "rate": 1.9
-        },
-        {
-          "champion": "Chogath",
+          "champion": "Aatrox",
           "games": 2,
-          "rate": 1.2
+          "rate": 1.6
         },
         {
           "champion": "Tryndamere",
           "games": 2,
-          "rate": 1.2
+          "rate": 1.6
         },
         {
-          "champion": "Darius",
+          "champion": "Ambessa",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.8
+        },
+        {
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 0.8
         },
         {
           "champion": "Nasus",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.8
         },
         {
           "champion": "Renekton",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.8
         },
         {
           "champion": "Shen",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.8
         },
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.8
         }
       ],
       "offLanes": {
@@ -267,17 +247,17 @@
               "rate": 40.0
             },
             {
-              "champion": "JarvanIV",
-              "games": 2,
-              "rate": 20.0
-            },
-            {
               "champion": "XinZhao",
-              "games": 2,
-              "rate": 20.0
+              "games": 3,
+              "rate": 30.0
             },
             {
               "champion": "Aatrox",
+              "games": 1,
+              "rate": 10.0
+            },
+            {
+              "champion": "JarvanIV",
               "games": 1,
               "rate": 10.0
             },
@@ -289,61 +269,6 @@
           ]
         },
         "MID": {
-          "games": 10,
-          "picks": [
-            {
-              "champion": "Jax",
-              "games": 3,
-              "rate": 30.0
-            },
-            {
-              "champion": "Nasus",
-              "games": 2,
-              "rate": 20.0
-            },
-            {
-              "champion": "Tryndamere",
-              "games": 2,
-              "rate": 20.0
-            },
-            {
-              "champion": "Ahri",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Gangplank",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Yone",
-              "games": 1,
-              "rate": 10.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 6,
-          "picks": [
-            {
-              "champion": "Jhin",
-              "games": 3,
-              "rate": 50.0
-            },
-            {
-              "champion": "Jax",
-              "games": 2,
-              "rate": 33.3
-            },
-            {
-              "champion": "Ashe",
-              "games": 1,
-              "rate": 16.7
-            }
-          ]
-        },
-        "UTILITY": {
           "games": 9,
           "picks": [
             {
@@ -352,29 +277,74 @@
               "rate": 33.3
             },
             {
-              "champion": "Leona",
+              "champion": "Nasus",
               "games": 2,
               "rate": 22.2
             },
             {
-              "champion": "Alistar",
+              "champion": "Tryndamere",
+              "games": 2,
+              "rate": 22.2
+            },
+            {
+              "champion": "Ahri",
               "games": 1,
               "rate": 11.1
+            },
+            {
+              "champion": "Gangplank",
+              "games": 1,
+              "rate": 11.1
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Jax",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Jhin",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Ashe",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "Jax",
+              "games": 2,
+              "rate": 33.3
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 16.7
             },
             {
               "champion": "Braum",
               "games": 1,
-              "rate": 11.1
+              "rate": 16.7
             },
             {
-              "champion": "Lulu",
+              "champion": "Leona",
               "games": 1,
-              "rate": 11.1
+              "rate": 16.7
             },
             {
               "champion": "Thresh",
               "games": 1,
-              "rate": 11.1
+              "rate": 16.7
             }
           ]
         }

@@ -3,70 +3,318 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Riven",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
   "mainLane": "TOP",
-  "players": 1,
-  "mainLaneGames": 37,
+  "players": 2,
+  "mainLaneGames": 57,
   "mainLaneNext": [
+    {
+      "champion": "Ambessa",
+      "games": 2,
+      "rate": 3.5
+    },
     {
       "champion": "Camille",
       "games": 2,
-      "rate": 5.4
+      "rate": 3.5
+    },
+    {
+      "champion": "Fiora",
+      "games": 1,
+      "rate": 1.8
+    },
+    {
+      "champion": "Gwen",
+      "games": 1,
+      "rate": 1.8
     },
     {
       "champion": "Sion",
       "games": 1,
-      "rate": 2.7
+      "rate": 1.8
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 2,
+      "games": 4,
       "picks": [
         {
           "champion": "Riven",
-          "games": 2,
-          "rate": 100.0
+          "games": 3,
+          "rate": 75.0
+        },
+        {
+          "champion": "Gwen",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     },
     "MID": {
-      "games": 1,
+      "games": 15,
       "picks": [
         {
           "champion": "Riven",
+          "games": 13,
+          "rate": 86.7
+        },
+        {
+          "champion": "Ambessa",
           "games": 1,
-          "rate": 100.0
+          "rate": 6.7
+        },
+        {
+          "champion": "Syndra",
+          "games": 1,
+          "rate": 6.7
         }
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Riven",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Yunara",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Nami",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 1,
-      "mainLaneGames": 37,
+      "players": 2,
+      "mainLaneGames": 57,
       "mainLaneNext": [
+        {
+          "champion": "Ambessa",
+          "games": 2,
+          "rate": 3.5
+        },
         {
           "champion": "Camille",
           "games": 2,
-          "rate": 5.4
+          "rate": 3.5
+        },
+        {
+          "champion": "Fiora",
+          "games": 1,
+          "rate": 1.8
+        },
+        {
+          "champion": "Gwen",
+          "games": 1,
+          "rate": 1.8
         },
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 2.7
+          "rate": 1.8
         }
       ],
       "offLanes": {
         "JUNGLE": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "Gwen",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 15,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 13,
+              "rate": 86.7
+            },
+            {
+              "champion": "Ambessa",
+              "games": 1,
+              "rate": 6.7
+            },
+            {
+              "champion": "Syndra",
+              "games": 1,
+              "rate": 6.7
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Yunara",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Nami",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "MID": {
+      "players": 2,
+      "mainLaneGames": 52,
+      "mainLaneNext": [
+        {
+          "champion": "Sion",
+          "games": 4,
+          "rate": 7.7
+        },
+        {
+          "champion": "Pantheon",
+          "games": 2,
+          "rate": 3.8
+        },
+        {
+          "champion": "Viktor",
+          "games": 2,
+          "rate": 3.8
+        },
+        {
+          "champion": "Ambessa",
+          "games": 1,
+          "rate": 1.9
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 9,
+              "rate": 90.0
+            },
+            {
+              "champion": "Sion",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Shyvana",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 5,
+              "rate": 83.3
+            },
+            {
+              "champion": "Viktor",
+              "games": 1,
+              "rate": 16.7
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "Braum",
+              "games": 3,
+              "rate": 33.3
+            },
+            {
+              "champion": "Xerath",
+              "games": 2,
+              "rate": 22.2
+            },
+            {
+              "champion": "Blitzcrank",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Senna",
+              "games": 1,
+              "rate": 11.1
+            }
+          ]
+        }
+      }
+    },
+    "BOTTOM": {
+      "players": 1,
+      "mainLaneGames": 24,
+      "mainLaneNext": [
+        {
+          "champion": "Kalista",
+          "games": 5,
+          "rate": 20.8
+        },
+        {
+          "champion": "Kaisa",
+          "games": 1,
+          "rate": 4.2
+        }
+      ],
+      "offLanes": {
+        "TOP": {
           "games": 2,
           "picks": [
             {
@@ -76,89 +324,58 @@
             }
           ]
         },
-        "MID": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Riven",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 0,
-          "picks": []
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 27,
-      "mainLaneNext": [
-        {
-          "champion": "Pantheon",
-          "games": 2,
-          "rate": 7.4
-        },
-        {
-          "champion": "Ambessa",
-          "games": 1,
-          "rate": 3.7
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 6,
-          "picks": [
-            {
-              "champion": "Riven",
-              "games": 6,
-              "rate": 100.0
-            }
-          ]
-        },
         "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Shyvana",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
           "games": 3,
           "picks": [
             {
               "champion": "Riven",
-              "games": 3,
-              "rate": 100.0
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Aatrox",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 4,
+              "rate": 44.4
+            },
+            {
+              "champion": "Kalista",
+              "games": 2,
+              "rate": 22.2
+            },
+            {
+              "champion": "Akali",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Jayce",
+              "games": 1,
+              "rate": 11.1
             }
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
-              "champion": "Leona",
-              "games": 1,
-              "rate": 33.3
-            },
-            {
-              "champion": "Nautilus",
-              "games": 1,
-              "rate": 33.3
-            },
-            {
-              "champion": "Xerath",
-              "games": 1,
-              "rate": 33.3
+              "champion": "Camille",
+              "games": 2,
+              "rate": 100.0
             }
           ]
         }

@@ -3,74 +3,96 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Warwick",
-  "updatedAt": "2026-11-20T19:43:11.913056+00:00",
+  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
   "mainLane": "TOP",
   "players": 1,
-  "mainLaneGames": 38,
+  "mainLaneGames": 35,
   "mainLaneNext": [
     {
-      "champion": "Malphite",
+      "champion": "Garen",
       "games": 1,
-      "rate": 2.6
+      "rate": 2.9
+    },
+    {
+      "champion": "MonkeyKing",
+      "games": 1,
+      "rate": 2.9
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Warwick",
+          "games": 2,
+          "rate": 100.0
+        }
+      ]
     },
     "MID": {
-      "games": 0,
-      "picks": []
+      "games": 3,
+      "picks": [
+        {
+          "champion": "Warwick",
+          "games": 3,
+          "rate": 100.0
+        }
+      ]
     },
     "BOTTOM": {
       "games": 0,
       "picks": []
     },
     "UTILITY": {
-      "games": 1,
-      "picks": [
-        {
-          "champion": "Senna",
-          "games": 1,
-          "rate": 100.0
-        }
-      ]
+      "games": 0,
+      "picks": []
     }
   },
   "byMainLane": {
     "TOP": {
       "players": 1,
-      "mainLaneGames": 38,
+      "mainLaneGames": 35,
       "mainLaneNext": [
         {
-          "champion": "Malphite",
+          "champion": "Garen",
           "games": 1,
-          "rate": 2.6
+          "rate": 2.9
+        },
+        {
+          "champion": "MonkeyKing",
+          "games": 1,
+          "rate": 2.9
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Warwick",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
         },
         "MID": {
-          "games": 0,
-          "picks": []
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Warwick",
+              "games": 3,
+              "rate": 100.0
+            }
+          ]
         },
         "BOTTOM": {
           "games": 0,
           "picks": []
         },
         "UTILITY": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Senna",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         }
       }
     }
