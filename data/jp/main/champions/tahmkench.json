@@ -3,10 +3,10 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "TahmKench",
-  "updatedAt": "2026-11-21T21:03:09.723322+00:00",
+  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
   "mainLane": "UTILITY",
   "players": 7,
-  "mainLaneGames": 239,
+  "mainLaneGames": 236,
   "mainLaneNext": [
     {
       "champion": "Alistar",
@@ -209,7 +209,7 @@
   "byMainLane": {
     "UTILITY": {
       "players": 7,
-      "mainLaneGames": 239,
+      "mainLaneGames": 236,
       "mainLaneNext": [
         {
           "champion": "Alistar",
@@ -435,11 +435,6 @@
           "rate": 3.6
         },
         {
-          "champion": "Garen",
-          "games": 1,
-          "rate": 1.8
-        },
-        {
           "champion": "Varus",
           "games": 1,
           "rate": 1.8
@@ -447,17 +442,12 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 2,
+          "games": 1,
           "picks": [
-            {
-              "champion": "Chogath",
-              "games": 1,
-              "rate": 50.0
-            },
             {
               "champion": "Rammus",
               "games": 1,
-              "rate": 50.0
+              "rate": 100.0
             }
           ]
         },
@@ -472,62 +462,62 @@
           ]
         },
         "BOTTOM": {
-          "games": 14,
-          "picks": [
-            {
-              "champion": "TahmKench",
-              "games": 5,
-              "rate": 35.7
-            },
-            {
-              "champion": "Teemo",
-              "games": 3,
-              "rate": 21.4
-            },
-            {
-              "champion": "Jhin",
-              "games": 2,
-              "rate": 14.3
-            },
-            {
-              "champion": "MissFortune",
-              "games": 2,
-              "rate": 14.3
-            },
-            {
-              "champion": "Tristana",
-              "games": 1,
-              "rate": 7.1
-            },
-            {
-              "champion": "Varus",
-              "games": 1,
-              "rate": 7.1
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 7,
+          "games": 13,
           "picks": [
             {
               "champion": "TahmKench",
               "games": 4,
-              "rate": 57.1
+              "rate": 30.8
+            },
+            {
+              "champion": "Teemo",
+              "games": 3,
+              "rate": 23.1
+            },
+            {
+              "champion": "Jhin",
+              "games": 2,
+              "rate": 15.4
+            },
+            {
+              "champion": "MissFortune",
+              "games": 2,
+              "rate": 15.4
+            },
+            {
+              "champion": "Tristana",
+              "games": 1,
+              "rate": 7.7
+            },
+            {
+              "champion": "Varus",
+              "games": 1,
+              "rate": 7.7
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "TahmKench",
+              "games": 6,
+              "rate": 66.7
             },
             {
               "champion": "Blitzcrank",
               "games": 1,
-              "rate": 14.3
+              "rate": 11.1
             },
             {
               "champion": "Brand",
               "games": 1,
-              "rate": 14.3
+              "rate": 11.1
             },
             {
               "champion": "Nautilus",
               "games": 1,
-              "rate": 14.3
+              "rate": 11.1
             }
           ]
         }

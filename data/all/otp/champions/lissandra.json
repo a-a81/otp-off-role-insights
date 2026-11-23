@@ -3,16 +3,11 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lissandra",
-  "updatedAt": "2026-11-21T21:40:46.866342+00:00",
+  "updatedAt": "2026-11-23T04:53:03.396399+00:00",
   "mainLane": "MID",
   "players": 10,
-  "mainLaneGames": 256,
+  "mainLaneGames": 254,
   "mainLaneNext": [
-    {
-      "champion": "Brand",
-      "games": 3,
-      "rate": 1.2
-    },
     {
       "champion": "Diana",
       "games": 3,
@@ -22,6 +17,11 @@
       "champion": "Orianna",
       "games": 3,
       "rate": 1.2
+    },
+    {
+      "champion": "Brand",
+      "games": 2,
+      "rate": 0.8
     },
     {
       "champion": "Leblanc",
@@ -56,22 +56,22 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 73,
+      "games": 74,
       "picks": [
         {
           "champion": "Lissandra",
-          "games": 67,
-          "rate": 91.8
-        },
-        {
-          "champion": "Naafiri",
-          "games": 3,
-          "rate": 4.1
+          "games": 68,
+          "rate": 91.9
         },
         {
           "champion": "Illaoi",
-          "games": 1,
-          "rate": 1.4
+          "games": 2,
+          "rate": 2.7
+        },
+        {
+          "champion": "Naafiri",
+          "games": 2,
+          "rate": 2.7
         },
         {
           "champion": "Malphite",
@@ -130,18 +130,13 @@
         },
         {
           "champion": "MissFortune",
-          "games": 3,
-          "rate": 15.0
+          "games": 4,
+          "rate": 20.0
         },
         {
           "champion": "Kaisa",
           "games": 2,
           "rate": 10.0
-        },
-        {
-          "champion": "Brand",
-          "games": 1,
-          "rate": 5.0
         },
         {
           "champion": "Xayah",
@@ -155,8 +150,8 @@
       "picks": [
         {
           "champion": "Lissandra",
-          "games": 11,
-          "rate": 32.4
+          "games": 9,
+          "rate": 26.5
         },
         {
           "champion": "Thresh",
@@ -164,14 +159,14 @@
           "rate": 17.6
         },
         {
+          "champion": "Rell",
+          "games": 5,
+          "rate": 14.7
+        },
+        {
           "champion": "Pantheon",
           "games": 4,
           "rate": 11.8
-        },
-        {
-          "champion": "Rell",
-          "games": 3,
-          "rate": 8.8
         },
         {
           "champion": "Braum",
@@ -214,13 +209,8 @@
   "byMainLane": {
     "MID": {
       "players": 10,
-      "mainLaneGames": 256,
+      "mainLaneGames": 254,
       "mainLaneNext": [
-        {
-          "champion": "Brand",
-          "games": 3,
-          "rate": 1.2
-        },
         {
           "champion": "Diana",
           "games": 3,
@@ -230,6 +220,11 @@
           "champion": "Orianna",
           "games": 3,
           "rate": 1.2
+        },
+        {
+          "champion": "Brand",
+          "games": 2,
+          "rate": 0.8
         },
         {
           "champion": "Leblanc",
@@ -264,22 +259,22 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 73,
+          "games": 74,
           "picks": [
             {
               "champion": "Lissandra",
-              "games": 67,
-              "rate": 91.8
-            },
-            {
-              "champion": "Naafiri",
-              "games": 3,
-              "rate": 4.1
+              "games": 68,
+              "rate": 91.9
             },
             {
               "champion": "Illaoi",
-              "games": 1,
-              "rate": 1.4
+              "games": 2,
+              "rate": 2.7
+            },
+            {
+              "champion": "Naafiri",
+              "games": 2,
+              "rate": 2.7
             },
             {
               "champion": "Malphite",
@@ -338,18 +333,13 @@
             },
             {
               "champion": "MissFortune",
-              "games": 3,
-              "rate": 15.0
+              "games": 4,
+              "rate": 20.0
             },
             {
               "champion": "Kaisa",
               "games": 2,
               "rate": 10.0
-            },
-            {
-              "champion": "Brand",
-              "games": 1,
-              "rate": 5.0
             },
             {
               "champion": "Xayah",
@@ -363,8 +353,8 @@
           "picks": [
             {
               "champion": "Lissandra",
-              "games": 11,
-              "rate": 32.4
+              "games": 9,
+              "rate": 26.5
             },
             {
               "champion": "Thresh",
@@ -372,14 +362,14 @@
               "rate": 17.6
             },
             {
+              "champion": "Rell",
+              "games": 5,
+              "rate": 14.7
+            },
+            {
               "champion": "Pantheon",
               "games": 4,
               "rate": 11.8
-            },
-            {
-              "champion": "Rell",
-              "games": 3,
-              "rate": 8.8
             },
             {
               "champion": "Braum",
@@ -422,8 +412,14 @@
     },
     "TOP": {
       "players": 1,
-      "mainLaneGames": 21,
-      "mainLaneNext": [],
+      "mainLaneGames": 24,
+      "mainLaneNext": [
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 4.2
+        }
+      ],
       "offLanes": {
         "JUNGLE": {
           "games": 1,
@@ -436,22 +432,17 @@
           ]
         },
         "MID": {
-          "games": 15,
+          "games": 12,
           "picks": [
             {
               "champion": "Lissandra",
-              "games": 13,
-              "rate": 86.7
+              "games": 11,
+              "rate": 91.7
             },
             {
-              "champion": "Veigar",
+              "champion": "Malzahar",
               "games": 1,
-              "rate": 6.7
-            },
-            {
-              "champion": "Zilean",
-              "games": 1,
-              "rate": 6.7
+              "rate": 8.3
             }
           ]
         },

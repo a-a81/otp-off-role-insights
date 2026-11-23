@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Heimerdinger",
-  "updatedAt": "2026-11-21T21:40:46.866342+00:00",
+  "updatedAt": "2026-11-23T04:53:03.396399+00:00",
   "mainLane": "BOTTOM",
   "players": 5,
   "mainLaneGames": 143,
@@ -171,58 +171,73 @@
       }
     },
     "TOP": {
-      "players": 4,
-      "mainLaneGames": 110,
+      "players": 5,
+      "mainLaneGames": 139,
       "mainLaneNext": [
+        {
+          "champion": "Gangplank",
+          "games": 1,
+          "rate": 0.7
+        },
         {
           "champion": "Pantheon",
           "games": 1,
-          "rate": 0.9
+          "rate": 0.7
         },
         {
           "champion": "Shaco",
           "games": 1,
-          "rate": 0.9
+          "rate": 0.7
         },
         {
           "champion": "TahmKench",
           "games": 1,
-          "rate": 0.9
+          "rate": 0.7
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 1,
+          "games": 4,
           "picks": [
+            {
+              "champion": "FiddleSticks",
+              "games": 3,
+              "rate": 75.0
+            },
             {
               "champion": "Shaco",
               "games": 1,
-              "rate": 100.0
+              "rate": 25.0
             }
           ]
         },
         "MID": {
-          "games": 27,
+          "games": 32,
           "picks": [
             {
               "champion": "Heimerdinger",
-              "games": 23,
-              "rate": 85.2
+              "games": 27,
+              "rate": 84.4
             },
             {
               "champion": "Xerath",
               "games": 2,
-              "rate": 7.4
+              "rate": 6.2
+            },
+            {
+              "champion": "Leblanc",
+              "games": 1,
+              "rate": 3.1
             },
             {
               "champion": "Lux",
               "games": 1,
-              "rate": 3.7
+              "rate": 3.1
             },
             {
               "champion": "Yorick",
               "games": 1,
-              "rate": 3.7
+              "rate": 3.1
             }
           ]
         },
@@ -237,17 +252,17 @@
           ]
         },
         "UTILITY": {
-          "games": 11,
+          "games": 14,
           "picks": [
             {
               "champion": "Heimerdinger",
-              "games": 10,
-              "rate": 90.9
+              "games": 13,
+              "rate": 92.9
             },
             {
               "champion": "Alistar",
               "games": 1,
-              "rate": 9.1
+              "rate": 7.1
             }
           ]
         }
@@ -255,7 +270,7 @@
     },
     "MID": {
       "players": 3,
-      "mainLaneGames": 75,
+      "mainLaneGames": 76,
       "mainLaneNext": [
         {
           "champion": "Malzahar",
@@ -358,7 +373,7 @@
     },
     "UTILITY": {
       "players": 1,
-      "mainLaneGames": 38,
+      "mainLaneGames": 39,
       "mainLaneNext": [
         {
           "champion": "Zilean",
@@ -376,14 +391,8 @@
           "picks": []
         },
         "MID": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Heimerdinger",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         },
         "BOTTOM": {
           "games": 1,

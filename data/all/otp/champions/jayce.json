@@ -3,60 +3,95 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Jayce",
-  "updatedAt": "2026-11-21T21:40:46.866342+00:00",
+  "updatedAt": "2026-11-23T04:53:03.396399+00:00",
   "mainLane": "TOP",
-  "players": 3,
-  "mainLaneGames": 92,
+  "players": 4,
+  "mainLaneGames": 113,
   "mainLaneNext": [
     {
       "champion": "Kennen",
       "games": 2,
-      "rate": 2.2
+      "rate": 1.8
+    },
+    {
+      "champion": "Akali",
+      "games": 1,
+      "rate": 0.9
+    },
+    {
+      "champion": "Gangplank",
+      "games": 1,
+      "rate": 0.9
     },
     {
       "champion": "Nasus",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.9
     },
     {
       "champion": "Ryze",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.9
     },
     {
       "champion": "Shen",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.9
     },
     {
       "champion": "Vladimir",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.9
+    },
+    {
+      "champion": "Yone",
+      "games": 1,
+      "rate": 0.9
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 13,
+      "games": 14,
       "picks": [
         {
           "champion": "Jayce",
-          "games": 13,
+          "games": 14,
           "rate": 100.0
         }
       ]
     },
     "MID": {
-      "games": 9,
+      "games": 24,
       "picks": [
         {
           "champion": "Jayce",
-          "games": 8,
-          "rate": 88.9
+          "games": 16,
+          "rate": 66.7
+        },
+        {
+          "champion": "Yone",
+          "games": 4,
+          "rate": 16.7
+        },
+        {
+          "champion": "Ahri",
+          "games": 1,
+          "rate": 4.2
+        },
+        {
+          "champion": "Akali",
+          "games": 1,
+          "rate": 4.2
+        },
+        {
+          "champion": "Sylas",
+          "games": 1,
+          "rate": 4.2
         },
         {
           "champion": "TwistedFate",
           "games": 1,
-          "rate": 11.1
+          "rate": 4.2
         }
       ]
     },
@@ -76,80 +111,120 @@
       ]
     },
     "UTILITY": {
-      "games": 3,
+      "games": 5,
       "picks": [
+        {
+          "champion": "Leblanc",
+          "games": 2,
+          "rate": 40.0
+        },
         {
           "champion": "Alistar",
           "games": 1,
-          "rate": 33.3
+          "rate": 20.0
         },
         {
           "champion": "Maokai",
           "games": 1,
-          "rate": 33.3
+          "rate": 20.0
         },
         {
           "champion": "Nautilus",
           "games": 1,
-          "rate": 33.3
+          "rate": 20.0
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 3,
-      "mainLaneGames": 92,
+      "players": 4,
+      "mainLaneGames": 113,
       "mainLaneNext": [
         {
           "champion": "Kennen",
           "games": 2,
-          "rate": 2.2
+          "rate": 1.8
+        },
+        {
+          "champion": "Akali",
+          "games": 1,
+          "rate": 0.9
+        },
+        {
+          "champion": "Gangplank",
+          "games": 1,
+          "rate": 0.9
         },
         {
           "champion": "Nasus",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.9
         },
         {
           "champion": "Ryze",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.9
         },
         {
           "champion": "Shen",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.9
         },
         {
           "champion": "Vladimir",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.9
+        },
+        {
+          "champion": "Yone",
+          "games": 1,
+          "rate": 0.9
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 13,
+          "games": 14,
           "picks": [
             {
               "champion": "Jayce",
-              "games": 13,
+              "games": 14,
               "rate": 100.0
             }
           ]
         },
         "MID": {
-          "games": 9,
+          "games": 24,
           "picks": [
             {
               "champion": "Jayce",
-              "games": 8,
-              "rate": 88.9
+              "games": 16,
+              "rate": 66.7
+            },
+            {
+              "champion": "Yone",
+              "games": 4,
+              "rate": 16.7
+            },
+            {
+              "champion": "Ahri",
+              "games": 1,
+              "rate": 4.2
+            },
+            {
+              "champion": "Akali",
+              "games": 1,
+              "rate": 4.2
+            },
+            {
+              "champion": "Sylas",
+              "games": 1,
+              "rate": 4.2
             },
             {
               "champion": "TwistedFate",
               "games": 1,
-              "rate": 11.1
+              "rate": 4.2
             }
           ]
         },
@@ -169,22 +244,129 @@
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 5,
           "picks": [
+            {
+              "champion": "Leblanc",
+              "games": 2,
+              "rate": 40.0
+            },
             {
               "champion": "Alistar",
               "games": 1,
-              "rate": 33.3
+              "rate": 20.0
             },
             {
               "champion": "Maokai",
               "games": 1,
-              "rate": 33.3
+              "rate": 20.0
             },
             {
               "champion": "Nautilus",
               "games": 1,
-              "rate": 33.3
+              "rate": 20.0
+            }
+          ]
+        }
+      }
+    },
+    "JUNGLE": {
+      "players": 2,
+      "mainLaneGames": 56,
+      "mainLaneNext": [
+        {
+          "champion": "Sylas",
+          "games": 5,
+          "rate": 8.9
+        },
+        {
+          "champion": "Taliyah",
+          "games": 3,
+          "rate": 5.4
+        },
+        {
+          "champion": "MonkeyKing",
+          "games": 2,
+          "rate": 3.6
+        },
+        {
+          "champion": "Naafiri",
+          "games": 2,
+          "rate": 3.6
+        },
+        {
+          "champion": "Kindred",
+          "games": 1,
+          "rate": 1.8
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Sion",
+              "games": 3,
+              "rate": 60.0
+            },
+            {
+              "champion": "Jayce",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Jhin",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 17,
+          "picks": [
+            {
+              "champion": "Alistar",
+              "games": 5,
+              "rate": 29.4
+            },
+            {
+              "champion": "Bard",
+              "games": 4,
+              "rate": 23.5
+            },
+            {
+              "champion": "Nautilus",
+              "games": 4,
+              "rate": 23.5
+            },
+            {
+              "champion": "Senna",
+              "games": 2,
+              "rate": 11.8
+            },
+            {
+              "champion": "Lulu",
+              "games": 1,
+              "rate": 5.9
+            },
+            {
+              "champion": "Yuumi",
+              "games": 1,
+              "rate": 5.9
             }
           ]
         }
@@ -192,47 +374,47 @@
     },
     "MID": {
       "players": 2,
-      "mainLaneGames": 37,
+      "mainLaneGames": 38,
       "mainLaneNext": [
         {
           "champion": "Pantheon",
-          "games": 1,
-          "rate": 2.7
+          "games": 2,
+          "rate": 5.3
         },
         {
           "champion": "Sylas",
           "games": 1,
-          "rate": 2.7
+          "rate": 2.6
         },
         {
           "champion": "Viktor",
           "games": 1,
-          "rate": 2.7
+          "rate": 2.6
         },
         {
           "champion": "Yasuo",
           "games": 1,
-          "rate": 2.7
+          "rate": 2.6
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 30,
+          "games": 29,
           "picks": [
             {
               "champion": "Jayce",
-              "games": 25,
-              "rate": 83.3
+              "games": 24,
+              "rate": 82.8
             },
             {
               "champion": "Pantheon",
               "games": 4,
-              "rate": 13.3
+              "rate": 13.8
             },
             {
               "champion": "Viktor",
               "games": 1,
-              "rate": 3.3
+              "rate": 3.4
             }
           ]
         },
@@ -288,82 +470,6 @@
               "champion": "Nautilus",
               "games": 1,
               "rate": 20.0
-            }
-          ]
-        }
-      }
-    },
-    "JUNGLE": {
-      "players": 1,
-      "mainLaneGames": 24,
-      "mainLaneNext": [
-        {
-          "champion": "Taliyah",
-          "games": 3,
-          "rate": 12.5
-        },
-        {
-          "champion": "Naafiri",
-          "games": 2,
-          "rate": 8.3
-        },
-        {
-          "champion": "Kindred",
-          "games": 1,
-          "rate": 4.2
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 0,
-          "picks": []
-        },
-        "MID": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Jhin",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 15,
-          "picks": [
-            {
-              "champion": "Alistar",
-              "games": 5,
-              "rate": 33.3
-            },
-            {
-              "champion": "Bard",
-              "games": 4,
-              "rate": 26.7
-            },
-            {
-              "champion": "Nautilus",
-              "games": 2,
-              "rate": 13.3
-            },
-            {
-              "champion": "Senna",
-              "games": 2,
-              "rate": 13.3
-            },
-            {
-              "champion": "Lulu",
-              "games": 1,
-              "rate": 6.7
-            },
-            {
-              "champion": "Yuumi",
-              "games": 1,
-              "rate": 6.7
             }
           ]
         }

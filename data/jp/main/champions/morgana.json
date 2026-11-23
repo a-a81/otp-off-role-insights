@@ -3,10 +3,10 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Morgana",
-  "updatedAt": "2026-11-21T21:03:09.723322+00:00",
+  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
   "mainLane": "UTILITY",
   "players": 4,
-  "mainLaneGames": 124,
+  "mainLaneGames": 125,
   "mainLaneNext": [
     {
       "champion": "Rell",
@@ -44,11 +44,6 @@
       "rate": 2.4
     },
     {
-      "champion": "Zyra",
-      "games": 3,
-      "rate": 2.4
-    },
-    {
       "champion": "Alistar",
       "games": 2,
       "rate": 1.6
@@ -65,6 +60,11 @@
     },
     {
       "champion": "Yuumi",
+      "games": 2,
+      "rate": 1.6
+    },
+    {
+      "champion": "Zyra",
       "games": 2,
       "rate": 1.6
     },
@@ -146,22 +146,22 @@
       ]
     },
     "MID": {
-      "games": 6,
+      "games": 5,
       "picks": [
         {
           "champion": "Morgana",
-          "games": 4,
-          "rate": 66.7
+          "games": 3,
+          "rate": 60.0
         },
         {
           "champion": "Corki",
           "games": 1,
-          "rate": 16.7
+          "rate": 20.0
         },
         {
           "champion": "Ekko",
           "games": 1,
-          "rate": 16.7
+          "rate": 20.0
         }
       ]
     },
@@ -194,7 +194,7 @@
   "byMainLane": {
     "UTILITY": {
       "players": 4,
-      "mainLaneGames": 124,
+      "mainLaneGames": 125,
       "mainLaneNext": [
         {
           "champion": "Rell",
@@ -232,11 +232,6 @@
           "rate": 2.4
         },
         {
-          "champion": "Zyra",
-          "games": 3,
-          "rate": 2.4
-        },
-        {
           "champion": "Alistar",
           "games": 2,
           "rate": 1.6
@@ -253,6 +248,11 @@
         },
         {
           "champion": "Yuumi",
+          "games": 2,
+          "rate": 1.6
+        },
+        {
+          "champion": "Zyra",
           "games": 2,
           "rate": 1.6
         },
@@ -334,22 +334,22 @@
           ]
         },
         "MID": {
-          "games": 6,
+          "games": 5,
           "picks": [
             {
               "champion": "Morgana",
-              "games": 4,
-              "rate": 66.7
+              "games": 3,
+              "rate": 60.0
             },
             {
               "champion": "Corki",
               "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             },
             {
               "champion": "Ekko",
               "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             }
           ]
         },
@@ -473,77 +473,6 @@
               "champion": "Velkoz",
               "games": 1,
               "rate": 20.0
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 22,
-      "mainLaneNext": [
-        {
-          "champion": "Zoe",
-          "games": 5,
-          "rate": 22.7
-        },
-        {
-          "champion": "Annie",
-          "games": 1,
-          "rate": 4.5
-        },
-        {
-          "champion": "Lux",
-          "games": 1,
-          "rate": 4.5
-        },
-        {
-          "champion": "Swain",
-          "games": 1,
-          "rate": 4.5
-        },
-        {
-          "champion": "Yasuo",
-          "games": 1,
-          "rate": 4.5
-        },
-        {
-          "champion": "Zed",
-          "games": 1,
-          "rate": 4.5
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Trundle",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 16,
-          "picks": [
-            {
-              "champion": "Amumu",
-              "games": 15,
-              "rate": 93.8
-            },
-            {
-              "champion": "Sejuani",
-              "games": 1,
-              "rate": 6.2
             }
           ]
         }

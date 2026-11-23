@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Tryndamere",
-  "updatedAt": "2026-11-21T21:40:46.866342+00:00",
+  "updatedAt": "2026-11-23T04:53:03.396399+00:00",
   "mainLane": "TOP",
   "players": 12,
   "mainLaneGames": 386,
@@ -592,15 +592,10 @@
     },
     "MID": {
       "players": 5,
-      "mainLaneGames": 114,
+      "mainLaneGames": 111,
       "mainLaneNext": [
         {
           "champion": "Cassiopeia",
-          "games": 1,
-          "rate": 0.9
-        },
-        {
-          "champion": "Garen",
           "games": 1,
           "rate": 0.9
         },
@@ -617,12 +612,17 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 62,
+          "games": 64,
           "picks": [
             {
               "champion": "Tryndamere",
-              "games": 60,
-              "rate": 96.8
+              "games": 61,
+              "rate": 95.3
+            },
+            {
+              "champion": "Garen",
+              "games": 1,
+              "rate": 1.6
             },
             {
               "champion": "Mordekaiser",
@@ -641,8 +641,13 @@
           "picks": [
             {
               "champion": "Tryndamere",
-              "games": 3,
-              "rate": 75.0
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Sejuani",
+              "games": 1,
+              "rate": 25.0
             },
             {
               "champion": "Warwick",
@@ -662,37 +667,37 @@
           ]
         },
         "UTILITY": {
-          "games": 16,
+          "games": 18,
           "picks": [
             {
               "champion": "Leona",
               "games": 6,
-              "rate": 37.5
+              "rate": 33.3
             },
             {
               "champion": "Maokai",
               "games": 5,
-              "rate": 31.2
+              "rate": 27.8
+            },
+            {
+              "champion": "Alistar",
+              "games": 3,
+              "rate": 16.7
             },
             {
               "champion": "Rell",
               "games": 2,
-              "rate": 12.5
-            },
-            {
-              "champion": "Alistar",
-              "games": 1,
-              "rate": 6.2
+              "rate": 11.1
             },
             {
               "champion": "Camille",
               "games": 1,
-              "rate": 6.2
+              "rate": 5.6
             },
             {
               "champion": "Karma",
               "games": 1,
-              "rate": 6.2
+              "rate": 5.6
             }
           ]
         }

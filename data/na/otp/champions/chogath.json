@@ -3,40 +3,40 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Chogath",
-  "updatedAt": "2026-11-21T19:43:33.363022+00:00",
-  "mainLane": "JUNGLE",
+  "updatedAt": "2026-11-22T19:41:05.177523+00:00",
+  "mainLane": "MID",
   "players": 1,
-  "mainLaneGames": 17,
+  "mainLaneGames": 20,
   "mainLaneNext": [
     {
-      "champion": "Shyvana",
-      "games": 2,
-      "rate": 11.8
+      "champion": "Naafiri",
+      "games": 1,
+      "rate": 5.0
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 8,
+      "games": 9,
       "picks": [
         {
           "champion": "Chogath",
-          "games": 8,
+          "games": 9,
           "rate": 100.0
         }
       ]
     },
-    "MID": {
-      "games": 15,
+    "JUNGLE": {
+      "games": 10,
       "picks": [
         {
           "champion": "Chogath",
-          "games": 14,
-          "rate": 93.3
+          "games": 9,
+          "rate": 90.0
         },
         {
-          "champion": "Naafiri",
+          "champion": "Shyvana",
           "games": 1,
-          "rate": 6.7
+          "rate": 10.0
         }
       ]
     },
@@ -45,44 +45,50 @@
       "picks": []
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Nautilus",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
-    "JUNGLE": {
+    "MID": {
       "players": 1,
-      "mainLaneGames": 17,
+      "mainLaneGames": 20,
       "mainLaneNext": [
         {
-          "champion": "Shyvana",
-          "games": 2,
-          "rate": 11.8
+          "champion": "Naafiri",
+          "games": 1,
+          "rate": 5.0
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 8,
+          "games": 9,
           "picks": [
             {
               "champion": "Chogath",
-              "games": 8,
+              "games": 9,
               "rate": 100.0
             }
           ]
         },
-        "MID": {
-          "games": 15,
+        "JUNGLE": {
+          "games": 10,
           "picks": [
             {
               "champion": "Chogath",
-              "games": 14,
-              "rate": 93.3
+              "games": 9,
+              "rate": 90.0
             },
             {
-              "champion": "Naafiri",
+              "champion": "Shyvana",
               "games": 1,
-              "rate": 6.7
+              "rate": 10.0
             }
           ]
         },
@@ -91,8 +97,14 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         }
       }
     }

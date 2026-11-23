@@ -3,50 +3,50 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Singed",
-  "updatedAt": "2026-11-21T21:03:09.723322+00:00",
+  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
   "mainLane": "TOP",
-  "players": 11,
-  "mainLaneGames": 344,
+  "players": 12,
+  "mainLaneGames": 373,
   "mainLaneNext": [
+    {
+      "champion": "Malphite",
+      "games": 5,
+      "rate": 1.3
+    },
     {
       "champion": "Gnar",
       "games": 4,
-      "rate": 1.2
+      "rate": 1.1
     },
     {
-      "champion": "Malphite",
+      "champion": "Ornn",
       "games": 4,
-      "rate": 1.2
+      "rate": 1.1
+    },
+    {
+      "champion": "Nasus",
+      "games": 3,
+      "rate": 0.8
     },
     {
       "champion": "Sion",
       "games": 3,
-      "rate": 0.9
+      "rate": 0.8
     },
     {
-      "champion": "Nasus",
+      "champion": "DrMundo",
       "games": 2,
-      "rate": 0.6
+      "rate": 0.5
     },
     {
-      "champion": "Ornn",
+      "champion": "Garen",
       "games": 2,
-      "rate": 0.6
+      "rate": 0.5
     },
     {
       "champion": "Shen",
       "games": 2,
-      "rate": 0.6
-    },
-    {
-      "champion": "DrMundo",
-      "games": 1,
-      "rate": 0.3
-    },
-    {
-      "champion": "Garen",
-      "games": 1,
-      "rate": 0.3
+      "rate": 0.5
     },
     {
       "champion": "Malzahar",
@@ -62,61 +62,81 @@
       "champion": "Renekton",
       "games": 1,
       "rate": 0.3
+    },
+    {
+      "champion": "TahmKench",
+      "games": 1,
+      "rate": 0.3
+    },
+    {
+      "champion": "Trundle",
+      "games": 1,
+      "rate": 0.3
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 4,
+      "games": 6,
       "picks": [
+        {
+          "champion": "Singed",
+          "games": 3,
+          "rate": 50.0
+        },
         {
           "champion": "Chogath",
           "games": 2,
-          "rate": 50.0
+          "rate": 33.3
         },
         {
           "champion": "Evelynn",
           "games": 1,
-          "rate": 25.0
-        },
-        {
-          "champion": "Singed",
-          "games": 1,
-          "rate": 25.0
+          "rate": 16.7
         }
       ]
     },
     "MID": {
-      "games": 36,
+      "games": 39,
       "picks": [
         {
           "champion": "Singed",
-          "games": 30,
-          "rate": 83.3
+          "games": 29,
+          "rate": 74.4
+        },
+        {
+          "champion": "Ekko",
+          "games": 3,
+          "rate": 7.7
         },
         {
           "champion": "Vex",
           "games": 2,
-          "rate": 5.6
+          "rate": 5.1
         },
         {
           "champion": "Galio",
           "games": 1,
-          "rate": 2.8
+          "rate": 2.6
         },
         {
           "champion": "Hwei",
           "games": 1,
-          "rate": 2.8
+          "rate": 2.6
+        },
+        {
+          "champion": "Sion",
+          "games": 1,
+          "rate": 2.6
         },
         {
           "champion": "Swain",
           "games": 1,
-          "rate": 2.8
+          "rate": 2.6
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 2.8
+          "rate": 2.6
         }
       ]
     },
@@ -156,105 +176,110 @@
       ]
     },
     "UTILITY": {
-      "games": 28,
+      "games": 31,
       "picks": [
         {
           "champion": "Singed",
-          "games": 10,
-          "rate": 35.7
+          "games": 9,
+          "rate": 29.0
         },
         {
           "champion": "Thresh",
           "games": 4,
-          "rate": 14.3
+          "rate": 12.9
+        },
+        {
+          "champion": "Nautilus",
+          "games": 3,
+          "rate": 9.7
+        },
+        {
+          "champion": "Swain",
+          "games": 3,
+          "rate": 9.7
         },
         {
           "champion": "Yuumi",
           "games": 3,
-          "rate": 10.7
+          "rate": 9.7
         },
         {
           "champion": "JarvanIV",
           "games": 2,
-          "rate": 7.1
-        },
-        {
-          "champion": "Nautilus",
-          "games": 2,
-          "rate": 7.1
+          "rate": 6.5
         },
         {
           "champion": "Nunu",
           "games": 2,
-          "rate": 7.1
+          "rate": 6.5
         },
         {
           "champion": "Xerath",
           "games": 2,
-          "rate": 7.1
+          "rate": 6.5
+        },
+        {
+          "champion": "Blitzcrank",
+          "games": 1,
+          "rate": 3.2
         },
         {
           "champion": "Morgana",
           "games": 1,
-          "rate": 3.6
+          "rate": 3.2
         },
         {
           "champion": "Rakan",
           "games": 1,
-          "rate": 3.6
-        },
-        {
-          "champion": "Swain",
-          "games": 1,
-          "rate": 3.6
+          "rate": 3.2
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 11,
-      "mainLaneGames": 344,
+      "players": 12,
+      "mainLaneGames": 373,
       "mainLaneNext": [
+        {
+          "champion": "Malphite",
+          "games": 5,
+          "rate": 1.3
+        },
         {
           "champion": "Gnar",
           "games": 4,
-          "rate": 1.2
+          "rate": 1.1
         },
         {
-          "champion": "Malphite",
+          "champion": "Ornn",
           "games": 4,
-          "rate": 1.2
+          "rate": 1.1
+        },
+        {
+          "champion": "Nasus",
+          "games": 3,
+          "rate": 0.8
         },
         {
           "champion": "Sion",
           "games": 3,
-          "rate": 0.9
+          "rate": 0.8
         },
         {
-          "champion": "Nasus",
+          "champion": "DrMundo",
           "games": 2,
-          "rate": 0.6
+          "rate": 0.5
         },
         {
-          "champion": "Ornn",
+          "champion": "Garen",
           "games": 2,
-          "rate": 0.6
+          "rate": 0.5
         },
         {
           "champion": "Shen",
           "games": 2,
-          "rate": 0.6
-        },
-        {
-          "champion": "DrMundo",
-          "games": 1,
-          "rate": 0.3
-        },
-        {
-          "champion": "Garen",
-          "games": 1,
-          "rate": 0.3
+          "rate": 0.5
         },
         {
           "champion": "Malzahar",
@@ -270,61 +295,81 @@
           "champion": "Renekton",
           "games": 1,
           "rate": 0.3
+        },
+        {
+          "champion": "TahmKench",
+          "games": 1,
+          "rate": 0.3
+        },
+        {
+          "champion": "Trundle",
+          "games": 1,
+          "rate": 0.3
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 4,
+          "games": 6,
           "picks": [
+            {
+              "champion": "Singed",
+              "games": 3,
+              "rate": 50.0
+            },
             {
               "champion": "Chogath",
               "games": 2,
-              "rate": 50.0
+              "rate": 33.3
             },
             {
               "champion": "Evelynn",
               "games": 1,
-              "rate": 25.0
-            },
-            {
-              "champion": "Singed",
-              "games": 1,
-              "rate": 25.0
+              "rate": 16.7
             }
           ]
         },
         "MID": {
-          "games": 36,
+          "games": 39,
           "picks": [
             {
               "champion": "Singed",
-              "games": 30,
-              "rate": 83.3
+              "games": 29,
+              "rate": 74.4
+            },
+            {
+              "champion": "Ekko",
+              "games": 3,
+              "rate": 7.7
             },
             {
               "champion": "Vex",
               "games": 2,
-              "rate": 5.6
+              "rate": 5.1
             },
             {
               "champion": "Galio",
               "games": 1,
-              "rate": 2.8
+              "rate": 2.6
             },
             {
               "champion": "Hwei",
               "games": 1,
-              "rate": 2.8
+              "rate": 2.6
+            },
+            {
+              "champion": "Sion",
+              "games": 1,
+              "rate": 2.6
             },
             {
               "champion": "Swain",
               "games": 1,
-              "rate": 2.8
+              "rate": 2.6
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 2.8
+              "rate": 2.6
             }
           ]
         },
@@ -364,57 +409,62 @@
           ]
         },
         "UTILITY": {
-          "games": 28,
+          "games": 31,
           "picks": [
             {
               "champion": "Singed",
-              "games": 10,
-              "rate": 35.7
+              "games": 9,
+              "rate": 29.0
             },
             {
               "champion": "Thresh",
               "games": 4,
-              "rate": 14.3
+              "rate": 12.9
+            },
+            {
+              "champion": "Nautilus",
+              "games": 3,
+              "rate": 9.7
+            },
+            {
+              "champion": "Swain",
+              "games": 3,
+              "rate": 9.7
             },
             {
               "champion": "Yuumi",
               "games": 3,
-              "rate": 10.7
+              "rate": 9.7
             },
             {
               "champion": "JarvanIV",
               "games": 2,
-              "rate": 7.1
-            },
-            {
-              "champion": "Nautilus",
-              "games": 2,
-              "rate": 7.1
+              "rate": 6.5
             },
             {
               "champion": "Nunu",
               "games": 2,
-              "rate": 7.1
+              "rate": 6.5
             },
             {
               "champion": "Xerath",
               "games": 2,
-              "rate": 7.1
+              "rate": 6.5
+            },
+            {
+              "champion": "Blitzcrank",
+              "games": 1,
+              "rate": 3.2
             },
             {
               "champion": "Morgana",
               "games": 1,
-              "rate": 3.6
+              "rate": 3.2
             },
             {
               "champion": "Rakan",
               "games": 1,
-              "rate": 3.6
-            },
-            {
-              "champion": "Swain",
-              "games": 1,
-              "rate": 3.6
+              "rate": 3.2
             }
           ]
         }
@@ -422,25 +472,25 @@
     },
     "MID": {
       "players": 2,
-      "mainLaneGames": 62,
+      "mainLaneGames": 63,
       "mainLaneNext": [],
       "offLanes": {
         "TOP": {
-          "games": 12,
+          "games": 10,
           "picks": [
             {
               "champion": "Singed",
-              "games": 12,
+              "games": 10,
               "rate": 100.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Singed",
-              "games": 1,
+              "games": 2,
               "rate": 100.0
             }
           ]

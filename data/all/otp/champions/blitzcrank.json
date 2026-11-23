@@ -3,25 +3,20 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Blitzcrank",
-  "updatedAt": "2026-11-21T21:40:46.866342+00:00",
+  "updatedAt": "2026-11-23T04:53:03.396399+00:00",
   "mainLane": "UTILITY",
   "players": 6,
-  "mainLaneGames": 196,
+  "mainLaneGames": 194,
   "mainLaneNext": [
     {
       "champion": "Pantheon",
-      "games": 7,
-      "rate": 3.6
+      "games": 6,
+      "rate": 3.1
     },
     {
       "champion": "Nautilus",
       "games": 4,
-      "rate": 2.0
-    },
-    {
-      "champion": "Alistar",
-      "games": 3,
-      "rate": 1.5
+      "rate": 2.1
     },
     {
       "champion": "Braum",
@@ -34,12 +29,22 @@
       "rate": 1.5
     },
     {
+      "champion": "Alistar",
+      "games": 2,
+      "rate": 1.0
+    },
+    {
       "champion": "Maokai",
       "games": 2,
       "rate": 1.0
     },
     {
       "champion": "Senna",
+      "games": 2,
+      "rate": 1.0
+    },
+    {
+      "champion": "Thresh",
       "games": 2,
       "rate": 1.0
     },
@@ -69,29 +74,29 @@
       "rate": 0.5
     },
     {
-      "champion": "Thresh",
+      "champion": "Viktor",
       "games": 1,
       "rate": 0.5
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 5,
+      "games": 6,
       "picks": [
         {
           "champion": "Illaoi",
-          "games": 3,
-          "rate": 60.0
+          "games": 4,
+          "rate": 66.7
         },
         {
           "champion": "Olaf",
           "games": 1,
-          "rate": 20.0
+          "rate": 16.7
         },
         {
           "champion": "TahmKench",
           "games": 1,
-          "rate": 20.0
+          "rate": 16.7
         }
       ]
     },
@@ -102,6 +107,11 @@
           "champion": "Vi",
           "games": 10,
           "rate": 66.7
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 1,
+          "rate": 6.7
         },
         {
           "champion": "Karthus",
@@ -122,41 +132,36 @@
           "champion": "Sejuani",
           "games": 1,
           "rate": 6.7
-        },
-        {
-          "champion": "Viego",
-          "games": 1,
-          "rate": 6.7
         }
       ]
     },
     "MID": {
-      "games": 13,
+      "games": 14,
       "picks": [
         {
           "champion": "Lissandra",
-          "games": 7,
-          "rate": 53.8
+          "games": 8,
+          "rate": 57.1
         },
         {
           "champion": "Xerath",
           "games": 3,
-          "rate": 23.1
+          "rate": 21.4
         },
         {
           "champion": "Ornn",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         },
         {
           "champion": "Ryze",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         },
         {
           "champion": "Sylas",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         }
       ]
     },
@@ -189,22 +194,17 @@
   "byMainLane": {
     "UTILITY": {
       "players": 6,
-      "mainLaneGames": 196,
+      "mainLaneGames": 194,
       "mainLaneNext": [
         {
           "champion": "Pantheon",
-          "games": 7,
-          "rate": 3.6
+          "games": 6,
+          "rate": 3.1
         },
         {
           "champion": "Nautilus",
           "games": 4,
-          "rate": 2.0
-        },
-        {
-          "champion": "Alistar",
-          "games": 3,
-          "rate": 1.5
+          "rate": 2.1
         },
         {
           "champion": "Braum",
@@ -217,12 +217,22 @@
           "rate": 1.5
         },
         {
+          "champion": "Alistar",
+          "games": 2,
+          "rate": 1.0
+        },
+        {
           "champion": "Maokai",
           "games": 2,
           "rate": 1.0
         },
         {
           "champion": "Senna",
+          "games": 2,
+          "rate": 1.0
+        },
+        {
+          "champion": "Thresh",
           "games": 2,
           "rate": 1.0
         },
@@ -252,29 +262,29 @@
           "rate": 0.5
         },
         {
-          "champion": "Thresh",
+          "champion": "Viktor",
           "games": 1,
           "rate": 0.5
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 5,
+          "games": 6,
           "picks": [
             {
               "champion": "Illaoi",
-              "games": 3,
-              "rate": 60.0
+              "games": 4,
+              "rate": 66.7
             },
             {
               "champion": "Olaf",
               "games": 1,
-              "rate": 20.0
+              "rate": 16.7
             },
             {
               "champion": "TahmKench",
               "games": 1,
-              "rate": 20.0
+              "rate": 16.7
             }
           ]
         },
@@ -285,6 +295,11 @@
               "champion": "Vi",
               "games": 10,
               "rate": 66.7
+            },
+            {
+              "champion": "JarvanIV",
+              "games": 1,
+              "rate": 6.7
             },
             {
               "champion": "Karthus",
@@ -305,41 +320,36 @@
               "champion": "Sejuani",
               "games": 1,
               "rate": 6.7
-            },
-            {
-              "champion": "Viego",
-              "games": 1,
-              "rate": 6.7
             }
           ]
         },
         "MID": {
-          "games": 13,
+          "games": 14,
           "picks": [
             {
               "champion": "Lissandra",
-              "games": 7,
-              "rate": 53.8
+              "games": 8,
+              "rate": 57.1
             },
             {
               "champion": "Xerath",
               "games": 3,
-              "rate": 23.1
+              "rate": 21.4
             },
             {
               "champion": "Ornn",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             },
             {
               "champion": "Ryze",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             },
             {
               "champion": "Sylas",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             }
           ]
         },

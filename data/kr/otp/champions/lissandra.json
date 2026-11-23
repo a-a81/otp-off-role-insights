@@ -3,7 +3,7 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lissandra",
-  "updatedAt": "2026-11-21T21:40:39.142268+00:00",
+  "updatedAt": "2026-11-23T04:52:54.673589+00:00",
   "mainLane": "MID",
   "players": 2,
   "mainLaneGames": 54,
@@ -26,11 +26,11 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 10,
+      "games": 9,
       "picks": [
         {
           "champion": "Lissandra",
-          "games": 10,
+          "games": 9,
           "rate": 100.0
         }
       ]
@@ -51,11 +51,11 @@
       ]
     },
     "BOTTOM": {
-      "games": 3,
+      "games": 4,
       "picks": [
         {
           "champion": "MissFortune",
-          "games": 3,
+          "games": 4,
           "rate": 100.0
         }
       ]
@@ -104,11 +104,11 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 10,
+          "games": 9,
           "picks": [
             {
               "champion": "Lissandra",
-              "games": 10,
+              "games": 9,
               "rate": 100.0
             }
           ]
@@ -129,11 +129,11 @@
           ]
         },
         "BOTTOM": {
-          "games": 3,
+          "games": 4,
           "picks": [
             {
               "champion": "MissFortune",
-              "games": 3,
+              "games": 4,
               "rate": 100.0
             }
           ]
@@ -162,8 +162,14 @@
     },
     "TOP": {
       "players": 1,
-      "mainLaneGames": 21,
-      "mainLaneNext": [],
+      "mainLaneGames": 24,
+      "mainLaneNext": [
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 4.2
+        }
+      ],
       "offLanes": {
         "JUNGLE": {
           "games": 1,
@@ -176,22 +182,17 @@
           ]
         },
         "MID": {
-          "games": 15,
+          "games": 12,
           "picks": [
             {
               "champion": "Lissandra",
-              "games": 13,
-              "rate": 86.7
+              "games": 11,
+              "rate": 91.7
             },
             {
-              "champion": "Veigar",
+              "champion": "Malzahar",
               "games": 1,
-              "rate": 6.7
-            },
-            {
-              "champion": "Zilean",
-              "games": 1,
-              "rate": 6.7
+              "rate": 8.3
             }
           ]
         },

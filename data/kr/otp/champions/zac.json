@@ -3,19 +3,55 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zac",
-  "updatedAt": "2026-11-21T21:40:39.142268+00:00",
+  "updatedAt": "2026-11-23T04:52:54.673589+00:00",
   "mainLane": "JUNGLE",
-  "players": 2,
-  "mainLaneGames": 57,
-  "mainLaneNext": [],
+  "players": 3,
+  "mainLaneGames": 89,
+  "mainLaneNext": [
+    {
+      "champion": "Chogath",
+      "games": 2,
+      "rate": 2.2
+    },
+    {
+      "champion": "Hecarim",
+      "games": 2,
+      "rate": 2.2
+    },
+    {
+      "champion": "JarvanIV",
+      "games": 2,
+      "rate": 2.2
+    },
+    {
+      "champion": "Vi",
+      "games": 1,
+      "rate": 1.1
+    }
+  ],
   "offLanes": {
     "TOP": {
-      "games": 20,
+      "games": 26,
       "picks": [
         {
           "champion": "Zac",
-          "games": 20,
-          "rate": 100.0
+          "games": 23,
+          "rate": 88.5
+        },
+        {
+          "champion": "Nasus",
+          "games": 1,
+          "rate": 3.8
+        },
+        {
+          "champion": "Ornn",
+          "games": 1,
+          "rate": 3.8
+        },
+        {
+          "champion": "Sion",
+          "games": 1,
+          "rate": 3.8
         }
       ]
     },
@@ -24,27 +60,80 @@
       "picks": []
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Brand",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Nasus",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Rakan",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "JUNGLE": {
-      "players": 2,
-      "mainLaneGames": 57,
-      "mainLaneNext": [],
+      "players": 3,
+      "mainLaneGames": 89,
+      "mainLaneNext": [
+        {
+          "champion": "Chogath",
+          "games": 2,
+          "rate": 2.2
+        },
+        {
+          "champion": "Hecarim",
+          "games": 2,
+          "rate": 2.2
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 2,
+          "rate": 2.2
+        },
+        {
+          "champion": "Vi",
+          "games": 1,
+          "rate": 1.1
+        }
+      ],
       "offLanes": {
         "TOP": {
-          "games": 20,
+          "games": 26,
           "picks": [
             {
               "champion": "Zac",
-              "games": 20,
-              "rate": 100.0
+              "games": 23,
+              "rate": 88.5
+            },
+            {
+              "champion": "Nasus",
+              "games": 1,
+              "rate": 3.8
+            },
+            {
+              "champion": "Ornn",
+              "games": 1,
+              "rate": 3.8
+            },
+            {
+              "champion": "Sion",
+              "games": 1,
+              "rate": 3.8
             }
           ]
         },
@@ -53,12 +142,29 @@
           "picks": []
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Brand",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Nasus",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Rakan",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         }
       }
     },

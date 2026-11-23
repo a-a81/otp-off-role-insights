@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Veigar",
-  "updatedAt": "2026-11-21T21:03:09.723322+00:00",
+  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
   "mainLane": "BOTTOM",
   "players": 3,
   "mainLaneGames": 82,
@@ -210,17 +210,17 @@
     },
     "MID": {
       "players": 3,
-      "mainLaneGames": 79,
+      "mainLaneGames": 80,
       "mainLaneNext": [
         {
           "champion": "Viktor",
           "games": 4,
-          "rate": 5.1
+          "rate": 5.0
         },
         {
           "champion": "Kassadin",
           "games": 1,
-          "rate": 1.3
+          "rate": 1.2
         }
       ],
       "offLanes": {
@@ -280,39 +280,95 @@
           ]
         },
         "UTILITY": {
-          "games": 10,
+          "games": 9,
           "picks": [
             {
               "champion": "Veigar",
               "games": 3,
-              "rate": 30.0
+              "rate": 33.3
             },
             {
               "champion": "Blitzcrank",
               "games": 2,
-              "rate": 20.0
+              "rate": 22.2
             },
             {
               "champion": "Milio",
               "games": 2,
-              "rate": 20.0
+              "rate": 22.2
             },
             {
               "champion": "Alistar",
               "games": 1,
-              "rate": 10.0
+              "rate": 11.1
             },
             {
               "champion": "Morgana",
               "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Poppy",
-              "games": 1,
-              "rate": 10.0
+              "rate": 11.1
             }
           ]
+        }
+      }
+    },
+    "UTILITY": {
+      "players": 1,
+      "mainLaneGames": 28,
+      "mainLaneNext": [
+        {
+          "champion": "Leblanc",
+          "games": 2,
+          "rate": 7.1
+        },
+        {
+          "champion": "Morgana",
+          "games": 1,
+          "rate": 3.6
+        },
+        {
+          "champion": "Vex",
+          "games": 1,
+          "rate": 3.6
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 11,
+          "picks": [
+            {
+              "champion": "Morgana",
+              "games": 8,
+              "rate": 72.7
+            },
+            {
+              "champion": "Zyra",
+              "games": 2,
+              "rate": 18.2
+            },
+            {
+              "champion": "Diana",
+              "games": 1,
+              "rate": 9.1
+            }
+          ]
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
         }
       }
     }
