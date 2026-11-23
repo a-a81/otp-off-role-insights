@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Cassiopeia",
-  "updatedAt": "2026-11-23T04:53:03.396399+00:00",
+  "updatedAt": "2026-11-23T20:56:21.155542+00:00",
   "mainLane": "BOTTOM",
   "players": 8,
   "mainLaneGames": 205,
@@ -400,64 +400,59 @@
         }
       }
     },
-    "MID": {
+    "TOP": {
       "players": 2,
-      "mainLaneGames": 60,
+      "mainLaneGames": 47,
       "mainLaneNext": [
         {
-          "champion": "Ziggs",
-          "games": 2,
-          "rate": 3.3
+          "champion": "Garen",
+          "games": 1,
+          "rate": 2.1
         },
         {
-          "champion": "Ahri",
+          "champion": "Jayce",
           "games": 1,
-          "rate": 1.7
-        },
-        {
-          "champion": "Annie",
-          "games": 1,
-          "rate": 1.7
-        },
-        {
-          "champion": "Galio",
-          "games": 1,
-          "rate": 1.7
-        },
-        {
-          "champion": "Ryze",
-          "games": 1,
-          "rate": 1.7
+          "rate": 2.1
         }
       ],
       "offLanes": {
-        "TOP": {
-          "games": 16,
+        "JUNGLE": {
+          "games": 1,
           "picks": [
             {
-              "champion": "Cassiopeia",
-              "games": 15,
-              "rate": 93.8
-            },
-            {
-              "champion": "Ryze",
+              "champion": "Zac",
               "games": 1,
-              "rate": 6.2
+              "rate": 100.0
             }
           ]
         },
-        "JUNGLE": {
-          "games": 2,
+        "MID": {
+          "games": 24,
           "picks": [
             {
-              "champion": "FiddleSticks",
-              "games": 1,
-              "rate": 50.0
+              "champion": "Cassiopeia",
+              "games": 13,
+              "rate": 54.2
             },
             {
-              "champion": "JarvanIV",
+              "champion": "Viktor",
+              "games": 5,
+              "rate": 20.8
+            },
+            {
+              "champion": "Kassadin",
+              "games": 3,
+              "rate": 12.5
+            },
+            {
+              "champion": "Qiyana",
+              "games": 2,
+              "rate": 8.3
+            },
+            {
+              "champion": "Jayce",
               "games": 1,
-              "rate": 50.0
+              "rate": 4.2
             }
           ]
         },
@@ -467,6 +462,69 @@
             {
               "champion": "Cassiopeia",
               "games": 2,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Alistar",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Cassiopeia",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Elise",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        }
+      }
+    },
+    "MID": {
+      "players": 1,
+      "mainLaneGames": 32,
+      "mainLaneNext": [
+        {
+          "champion": "Ahri",
+          "games": 1,
+          "rate": 3.1
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Cassiopeia",
+              "games": 5,
+              "rate": 100.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Chogath",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Cassiopeia",
+              "games": 1,
               "rate": 100.0
             }
           ]
@@ -474,84 +532,6 @@
         "UTILITY": {
           "games": 0,
           "picks": []
-        }
-      }
-    },
-    "TOP": {
-      "players": 2,
-      "mainLaneGames": 55,
-      "mainLaneNext": [
-        {
-          "champion": "Jayce",
-          "games": 2,
-          "rate": 3.6
-        },
-        {
-          "champion": "Garen",
-          "games": 1,
-          "rate": 1.8
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Qiyana",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Zac",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 16,
-          "picks": [
-            {
-              "champion": "Cassiopeia",
-              "games": 12,
-              "rate": 75.0
-            },
-            {
-              "champion": "Viktor",
-              "games": 3,
-              "rate": 18.8
-            },
-            {
-              "champion": "Kassadin",
-              "games": 1,
-              "rate": 6.2
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Cassiopeia",
-              "games": 2,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "Alistar",
-              "games": 2,
-              "rate": 50.0
-            },
-            {
-              "champion": "Cassiopeia",
-              "games": 2,
-              "rate": 50.0
-            }
-          ]
         }
       }
     }

@@ -3,10 +3,10 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Brand",
-  "updatedAt": "2026-11-22T19:41:05.177523+00:00",
+  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
   "mainLane": "MID",
   "players": 1,
-  "mainLaneGames": 20,
+  "mainLaneGames": 21,
   "mainLaneNext": [],
   "offLanes": {
     "TOP": {
@@ -24,11 +24,11 @@
       "picks": []
     },
     "BOTTOM": {
-      "games": 14,
+      "games": 13,
       "picks": [
         {
           "champion": "Brand",
-          "games": 14,
+          "games": 13,
           "rate": 100.0
         }
       ]
@@ -47,7 +47,7 @@
   "byMainLane": {
     "MID": {
       "players": 1,
-      "mainLaneGames": 20,
+      "mainLaneGames": 21,
       "mainLaneNext": [],
       "offLanes": {
         "TOP": {
@@ -65,11 +65,11 @@
           "picks": []
         },
         "BOTTOM": {
-          "games": 14,
+          "games": 13,
           "picks": [
             {
               "champion": "Brand",
-              "games": 14,
+              "games": 13,
               "rate": 100.0
             }
           ]
@@ -81,6 +81,84 @@
               "champion": "Brand",
               "games": 2,
               "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "BOTTOM": {
+      "players": 1,
+      "mainLaneGames": 20,
+      "mainLaneNext": [
+        {
+          "champion": "Jhin",
+          "games": 3,
+          "rate": 15.0
+        },
+        {
+          "champion": "Draven",
+          "games": 1,
+          "rate": 5.0
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "Illaoi",
+              "games": 3,
+              "rate": 50.0
+            },
+            {
+              "champion": "Olaf",
+              "games": 2,
+              "rate": 33.3
+            },
+            {
+              "champion": "Ivern",
+              "games": 1,
+              "rate": 16.7
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Ivern",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Chogath",
+              "games": 9,
+              "rate": 90.0
+            },
+            {
+              "champion": "Annie",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Brand",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         }

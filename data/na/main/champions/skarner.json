@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Skarner",
-  "updatedAt": "2026-11-22T19:41:05.177523+00:00",
+  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
   "mainLane": "UTILITY",
   "players": 2,
   "mainLaneGames": 75,
@@ -75,38 +75,43 @@
       }
     },
     "JUNGLE": {
-      "players": 1,
-      "mainLaneGames": 27,
+      "players": 2,
+      "mainLaneGames": 47,
       "mainLaneNext": [
         {
           "champion": "MonkeyKing",
           "games": 4,
-          "rate": 14.8
+          "rate": 8.5
         },
         {
           "champion": "Chogath",
           "games": 2,
-          "rate": 7.4
+          "rate": 4.3
+        },
+        {
+          "champion": "Maokai",
+          "games": 2,
+          "rate": 4.3
         },
         {
           "champion": "Ivern",
           "games": 1,
-          "rate": 3.7
+          "rate": 2.1
         },
         {
           "champion": "JarvanIV",
           "games": 1,
-          "rate": 3.7
+          "rate": 2.1
         },
         {
           "champion": "Nocturne",
           "games": 1,
-          "rate": 3.7
+          "rate": 2.1
         },
         {
           "champion": "Zaahen",
           "games": 1,
-          "rate": 3.7
+          "rate": 2.1
         }
       ],
       "offLanes": {
@@ -126,52 +131,147 @@
           ]
         },
         "MID": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "Swain",
               "games": 2,
-              "rate": 50.0
+              "rate": 40.0
             },
             {
               "champion": "Smolder",
               "games": 1,
-              "rate": 25.0
+              "rate": 20.0
             },
             {
               "champion": "Syndra",
               "games": 1,
-              "rate": 25.0
+              "rate": 20.0
+            },
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 20.0
             }
           ]
+        },
+        "BOTTOM": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Swain",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Syndra",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 20,
+          "picks": [
+            {
+              "champion": "Shen",
+              "games": 5,
+              "rate": 25.0
+            },
+            {
+              "champion": "Neeko",
+              "games": 3,
+              "rate": 15.0
+            },
+            {
+              "champion": "Bard",
+              "games": 2,
+              "rate": 10.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "rate": 10.0
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 5.0
+            },
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 5.0
+            },
+            {
+              "champion": "Elise",
+              "games": 1,
+              "rate": 5.0
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 5.0
+            },
+            {
+              "champion": "Milio",
+              "games": 1,
+              "rate": 5.0
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 5.0
+            },
+            {
+              "champion": "Renata",
+              "games": 1,
+              "rate": 5.0
+            },
+            {
+              "champion": "Soraka",
+              "games": 1,
+              "rate": 5.0
+            }
+          ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 35,
+      "mainLaneNext": [],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
         },
         "BOTTOM": {
           "games": 2,
           "picks": [
             {
-              "champion": "Swain",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Syndra",
-              "games": 1,
-              "rate": 50.0
+              "champion": "Skarner",
+              "games": 2,
+              "rate": 100.0
             }
           ]
         },
         "UTILITY": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
-              "champion": "Milio",
+              "champion": "Leona",
               "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Nautilus",
-              "games": 1,
-              "rate": 50.0
+              "rate": 100.0
             }
           ]
         }

@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Skarner",
-  "updatedAt": "2026-11-22T19:41:05.177523+00:00",
+  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
   "mainLane": "UTILITY",
   "players": 2,
   "mainLaneGames": 75,
@@ -71,6 +71,138 @@
         "BOTTOM": {
           "games": 0,
           "picks": []
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 35,
+      "mainLaneNext": [],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Skarner",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "JUNGLE": {
+      "players": 1,
+      "mainLaneGames": 20,
+      "mainLaneNext": [
+        {
+          "champion": "Maokai",
+          "games": 2,
+          "rate": 10.0
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 0,
+          "picks": []
+        },
+        "MID": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 18,
+          "picks": [
+            {
+              "champion": "Shen",
+              "games": 5,
+              "rate": 27.8
+            },
+            {
+              "champion": "Neeko",
+              "games": 3,
+              "rate": 16.7
+            },
+            {
+              "champion": "Bard",
+              "games": 2,
+              "rate": 11.1
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Elise",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Renata",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Soraka",
+              "games": 1,
+              "rate": 5.6
+            }
+          ]
         }
       }
     }

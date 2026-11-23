@@ -3,10 +3,10 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Nunu",
-  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
+  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
   "mainLane": "JUNGLE",
   "players": 6,
-  "mainLaneGames": 190,
+  "mainLaneGames": 192,
   "mainLaneNext": [
     {
       "champion": "MasterYi",
@@ -41,27 +41,32 @@
       ]
     },
     "MID": {
-      "games": 33,
+      "games": 30,
       "picks": [
         {
           "champion": "Nunu",
-          "games": 33,
+          "games": 30,
           "rate": 100.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 3,
       "picks": [
         {
           "champion": "Jinx",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
+        },
+        {
+          "champion": "Karthus",
+          "games": 1,
+          "rate": 33.3
         },
         {
           "champion": "Tristana",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
         }
       ]
     },
@@ -99,7 +104,7 @@
   "byMainLane": {
     "JUNGLE": {
       "players": 6,
-      "mainLaneGames": 190,
+      "mainLaneGames": 192,
       "mainLaneNext": [
         {
           "champion": "MasterYi",
@@ -134,27 +139,32 @@
           ]
         },
         "MID": {
-          "games": 33,
+          "games": 30,
           "picks": [
             {
               "champion": "Nunu",
-              "games": 33,
+              "games": 30,
               "rate": 100.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 3,
           "picks": [
             {
               "champion": "Jinx",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
+            },
+            {
+              "champion": "Karthus",
+              "games": 1,
+              "rate": 33.3
             },
             {
               "champion": "Tristana",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             }
           ]
         },
@@ -191,46 +201,83 @@
       }
     },
     "MID": {
-      "players": 1,
-      "mainLaneGames": 26,
-      "mainLaneNext": [],
+      "players": 2,
+      "mainLaneGames": 55,
+      "mainLaneNext": [
+        {
+          "champion": "Ahri",
+          "games": 1,
+          "rate": 1.8
+        }
+      ],
       "offLanes": {
         "TOP": {
-          "games": 0,
-          "picks": []
+          "games": 4,
+          "picks": [
+            {
+              "champion": "KSante",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Nunu",
+              "games": 2,
+              "rate": 50.0
+            }
+          ]
         },
         "JUNGLE": {
-          "games": 1,
+          "games": 4,
           "picks": [
             {
               "champion": "Nunu",
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "XinZhao",
               "games": 1,
-              "rate": 100.0
+              "rate": 25.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Ezreal",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
+            },
+            {
+              "champion": "Zeri",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         },
         "UTILITY": {
-          "games": 12,
+          "games": 14,
           "picks": [
             {
               "champion": "Nunu",
               "games": 11,
-              "rate": 91.7
+              "rate": 78.6
             },
             {
               "champion": "Pyke",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.1
+            },
+            {
+              "champion": "Rell",
+              "games": 1,
+              "rate": 7.1
+            },
+            {
+              "champion": "Skarner",
+              "games": 1,
+              "rate": 7.1
             }
           ]
         }

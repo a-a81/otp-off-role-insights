@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gangplank",
-  "updatedAt": "2026-11-22T19:41:05.177523+00:00",
+  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
   "mainLane": "TOP",
   "players": 2,
   "mainLaneGames": 69,
@@ -178,53 +178,35 @@
     },
     "MID": {
       "players": 1,
-      "mainLaneGames": 26,
-      "mainLaneNext": [
-        {
-          "champion": "TwistedFate",
-          "games": 1,
-          "rate": 3.8
-        }
-      ],
+      "mainLaneGames": 21,
+      "mainLaneNext": [],
       "offLanes": {
         "TOP": {
-          "games": 11,
+          "games": 19,
           "picks": [
             {
               "champion": "Gangplank",
-              "games": 11,
-              "rate": 100.0
+              "games": 18,
+              "rate": 94.7
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 5.3
             }
           ]
         },
         "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         },
         "BOTTOM": {
           "games": 0,
           "picks": []
         },
         "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Blitzcrank",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Nautilus",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         }
       }
     }

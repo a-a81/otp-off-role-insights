@@ -3,10 +3,10 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Tryndamere",
-  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
+  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
   "mainLane": "TOP",
   "players": 7,
-  "mainLaneGames": 226,
+  "mainLaneGames": 225,
   "mainLaneNext": [
     {
       "champion": "Jax",
@@ -199,7 +199,7 @@
   "byMainLane": {
     "TOP": {
       "players": 7,
-      "mainLaneGames": 226,
+      "mainLaneGames": 225,
       "mainLaneNext": [
         {
           "champion": "Jax",
@@ -393,35 +393,51 @@
     "MID": {
       "players": 1,
       "mainLaneGames": 23,
-      "mainLaneNext": [],
+      "mainLaneNext": [
+        {
+          "champion": "Garen",
+          "games": 1,
+          "rate": 4.3
+        }
+      ],
       "offLanes": {
         "TOP": {
           "games": 12,
           "picks": [
             {
               "champion": "Tryndamere",
-              "games": 11,
-              "rate": 91.7
+              "games": 10,
+              "rate": 83.3
             },
             {
               "champion": "Garen",
+              "games": 1,
+              "rate": 8.3
+            },
+            {
+              "champion": "Shen",
               "games": 1,
               "rate": 8.3
             }
           ]
         },
         "JUNGLE": {
-          "games": 2,
+          "games": 3,
           "picks": [
+            {
+              "champion": "Olaf",
+              "games": 1,
+              "rate": 33.3
+            },
             {
               "champion": "Sejuani",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             },
             {
               "champion": "Warwick",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             }
           ]
         },
@@ -430,11 +446,11 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Alistar",
-              "games": 3,
+              "games": 2,
               "rate": 100.0
             }
           ]

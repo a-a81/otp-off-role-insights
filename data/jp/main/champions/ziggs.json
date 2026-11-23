@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ziggs",
-  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
+  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
   "mainLane": "BOTTOM",
   "players": 2,
   "mainLaneGames": 52,
@@ -109,6 +109,11 @@
       "games": 19,
       "picks": [
         {
+          "champion": "Lulu",
+          "games": 3,
+          "rate": 15.8
+        },
+        {
           "champion": "Seraphine",
           "games": 3,
           "rate": 15.8
@@ -120,11 +125,6 @@
         },
         {
           "champion": "Karma",
-          "games": 2,
-          "rate": 10.5
-        },
-        {
-          "champion": "Lulu",
           "games": 2,
           "rate": 10.5
         },
@@ -150,11 +150,6 @@
         },
         {
           "champion": "Leona",
-          "games": 1,
-          "rate": 5.3
-        },
-        {
-          "champion": "Maokai",
           "games": 1,
           "rate": 5.3
         },
@@ -282,6 +277,11 @@
           "games": 19,
           "picks": [
             {
+              "champion": "Lulu",
+              "games": 3,
+              "rate": 15.8
+            },
+            {
               "champion": "Seraphine",
               "games": 3,
               "rate": 15.8
@@ -293,11 +293,6 @@
             },
             {
               "champion": "Karma",
-              "games": 2,
-              "rate": 10.5
-            },
-            {
-              "champion": "Lulu",
               "games": 2,
               "rate": 10.5
             },
@@ -327,11 +322,6 @@
               "rate": 5.3
             },
             {
-              "champion": "Maokai",
-              "games": 1,
-              "rate": 5.3
-            },
-            {
               "champion": "Pyke",
               "games": 1,
               "rate": 5.3
@@ -351,128 +341,58 @@
       }
     },
     "MID": {
-      "players": 2,
-      "mainLaneGames": 33,
+      "players": 1,
+      "mainLaneGames": 17,
       "mainLaneNext": [
-        {
-          "champion": "Taliyah",
-          "games": 3,
-          "rate": 9.1
-        },
-        {
-          "champion": "AurelionSol",
-          "games": 2,
-          "rate": 6.1
-        },
-        {
-          "champion": "Mel",
-          "games": 2,
-          "rate": 6.1
-        },
-        {
-          "champion": "Orianna",
-          "games": 2,
-          "rate": 6.1
-        },
         {
           "champion": "Garen",
           "games": 1,
-          "rate": 3.0
-        },
-        {
-          "champion": "Tristana",
-          "games": 1,
-          "rate": 3.0
+          "rate": 5.9
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 3,
+          "games": 2,
           "picks": [
-            {
-              "champion": "Teemo",
-              "games": 2,
-              "rate": 66.7
-            },
             {
               "champion": "Gragas",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
+            },
+            {
+              "champion": "Vayne",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 6,
+          "games": 1,
           "picks": [
-            {
-              "champion": "MonkeyKing",
-              "games": 2,
-              "rate": 33.3
-            },
-            {
-              "champion": "Chogath",
-              "games": 1,
-              "rate": 16.7
-            },
-            {
-              "champion": "Sylas",
-              "games": 1,
-              "rate": 16.7
-            },
-            {
-              "champion": "Vi",
-              "games": 1,
-              "rate": 16.7
-            },
             {
               "champion": "Volibear",
               "games": 1,
-              "rate": 16.7
+              "rate": 100.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 28,
+          "games": 10,
           "picks": [
             {
               "champion": "Ziggs",
-              "games": 21,
-              "rate": 75.0
-            },
-            {
-              "champion": "Jhin",
-              "games": 5,
-              "rate": 17.9
-            },
-            {
-              "champion": "AurelionSol",
-              "games": 1,
-              "rate": 3.6
-            },
-            {
-              "champion": "Tristana",
-              "games": 1,
-              "rate": 3.6
+              "games": 10,
+              "rate": 100.0
             }
           ]
         },
         "UTILITY": {
-          "games": 8,
+          "games": 10,
           "picks": [
             {
               "champion": "Thresh",
-              "games": 6,
-              "rate": 75.0
-            },
-            {
-              "champion": "Alistar",
-              "games": 1,
-              "rate": 12.5
-            },
-            {
-              "champion": "Karma",
-              "games": 1,
-              "rate": 12.5
+              "games": 10,
+              "rate": 100.0
             }
           ]
         }

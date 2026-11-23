@@ -3,16 +3,11 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Shen",
-  "updatedAt": "2026-11-23T04:12:07.263573+00:00",
+  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
   "mainLane": "TOP",
   "players": 5,
-  "mainLaneGames": 154,
+  "mainLaneGames": 153,
   "mainLaneNext": [
-    {
-      "champion": "Malphite",
-      "games": 2,
-      "rate": 1.3
-    },
     {
       "champion": "Ornn",
       "games": 2,
@@ -24,29 +19,39 @@
       "rate": 1.3
     },
     {
+      "champion": "Malphite",
+      "games": 1,
+      "rate": 0.7
+    },
+    {
       "champion": "Maokai",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.7
     },
     {
       "champion": "Mordekaiser",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.7
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 14,
+      "games": 16,
       "picks": [
         {
-          "champion": "MonkeyKing",
-          "games": 7,
+          "champion": "Shen",
+          "games": 8,
           "rate": 50.0
         },
         {
-          "champion": "Shen",
+          "champion": "MonkeyKing",
           "games": 7,
-          "rate": 50.0
+          "rate": 43.8
+        },
+        {
+          "champion": "Diana",
+          "games": 1,
+          "rate": 6.2
         }
       ]
     },
@@ -81,32 +86,32 @@
       ]
     },
     "BOTTOM": {
-      "games": 9,
+      "games": 8,
       "picks": [
         {
           "champion": "Ziggs",
           "games": 3,
-          "rate": 33.3
+          "rate": 37.5
         },
         {
           "champion": "Ashe",
           "games": 2,
-          "rate": 22.2
-        },
-        {
-          "champion": "MissFortune",
-          "games": 2,
-          "rate": 22.2
+          "rate": 25.0
         },
         {
           "champion": "Jhin",
           "games": 1,
-          "rate": 11.1
+          "rate": 12.5
+        },
+        {
+          "champion": "MissFortune",
+          "games": 1,
+          "rate": 12.5
         },
         {
           "champion": "Shen",
           "games": 1,
-          "rate": 11.1
+          "rate": 12.5
         }
       ]
     },
@@ -154,13 +159,8 @@
   "byMainLane": {
     "TOP": {
       "players": 5,
-      "mainLaneGames": 154,
+      "mainLaneGames": 153,
       "mainLaneNext": [
-        {
-          "champion": "Malphite",
-          "games": 2,
-          "rate": 1.3
-        },
         {
           "champion": "Ornn",
           "games": 2,
@@ -172,29 +172,39 @@
           "rate": 1.3
         },
         {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 0.7
+        },
+        {
           "champion": "Maokai",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.7
         },
         {
           "champion": "Mordekaiser",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.7
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 14,
+          "games": 16,
           "picks": [
             {
-              "champion": "MonkeyKing",
-              "games": 7,
+              "champion": "Shen",
+              "games": 8,
               "rate": 50.0
             },
             {
-              "champion": "Shen",
+              "champion": "MonkeyKing",
               "games": 7,
-              "rate": 50.0
+              "rate": 43.8
+            },
+            {
+              "champion": "Diana",
+              "games": 1,
+              "rate": 6.2
             }
           ]
         },
@@ -229,32 +239,32 @@
           ]
         },
         "BOTTOM": {
-          "games": 9,
+          "games": 8,
           "picks": [
             {
               "champion": "Ziggs",
               "games": 3,
-              "rate": 33.3
+              "rate": 37.5
             },
             {
               "champion": "Ashe",
               "games": 2,
-              "rate": 22.2
-            },
-            {
-              "champion": "MissFortune",
-              "games": 2,
-              "rate": 22.2
+              "rate": 25.0
             },
             {
               "champion": "Jhin",
               "games": 1,
-              "rate": 11.1
+              "rate": 12.5
+            },
+            {
+              "champion": "MissFortune",
+              "games": 1,
+              "rate": 12.5
             },
             {
               "champion": "Shen",
               "games": 1,
-              "rate": 11.1
+              "rate": 12.5
             }
           ]
         },
@@ -302,32 +312,37 @@
     },
     "JUNGLE": {
       "players": 1,
-      "mainLaneGames": 20,
+      "mainLaneGames": 22,
       "mainLaneNext": [
         {
           "champion": "Kayn",
           "games": 1,
-          "rate": 5.0
+          "rate": 4.5
+        },
+        {
+          "champion": "Rengar",
+          "games": 1,
+          "rate": 4.5
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 19,
+          "games": 17,
           "picks": [
             {
               "champion": "Shen",
-              "games": 14,
-              "rate": 73.7
+              "games": 13,
+              "rate": 76.5
             },
             {
               "champion": "Fiora",
               "games": 3,
-              "rate": 15.8
+              "rate": 17.6
             },
             {
               "champion": "Kled",
-              "games": 2,
-              "rate": 10.5
+              "games": 1,
+              "rate": 5.9
             }
           ]
         },

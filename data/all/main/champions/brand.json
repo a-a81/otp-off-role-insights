@@ -3,15 +3,15 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Brand",
-  "updatedAt": "2026-11-23T04:53:03.396399+00:00",
+  "updatedAt": "2026-11-23T20:56:21.155542+00:00",
   "mainLane": "MID",
   "players": 3,
   "mainLaneGames": 75,
   "mainLaneNext": [
     {
       "champion": "TwistedFate",
-      "games": 6,
-      "rate": 8.0
+      "games": 5,
+      "rate": 6.7
     },
     {
       "champion": "Hwei",
@@ -148,8 +148,8 @@
       "mainLaneNext": [
         {
           "champion": "TwistedFate",
-          "games": 6,
-          "rate": 8.0
+          "games": 5,
+          "rate": 6.7
         },
         {
           "champion": "Hwei",
@@ -347,6 +347,84 @@
         "BOTTOM": {
           "games": 0,
           "picks": []
+        }
+      }
+    },
+    "BOTTOM": {
+      "players": 1,
+      "mainLaneGames": 20,
+      "mainLaneNext": [
+        {
+          "champion": "Jhin",
+          "games": 3,
+          "rate": 15.0
+        },
+        {
+          "champion": "Draven",
+          "games": 1,
+          "rate": 5.0
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "Illaoi",
+              "games": 3,
+              "rate": 50.0
+            },
+            {
+              "champion": "Olaf",
+              "games": 2,
+              "rate": 33.3
+            },
+            {
+              "champion": "Ivern",
+              "games": 1,
+              "rate": 16.7
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Ivern",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Chogath",
+              "games": 9,
+              "rate": 90.0
+            },
+            {
+              "champion": "Annie",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Brand",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
         }
       }
     }
