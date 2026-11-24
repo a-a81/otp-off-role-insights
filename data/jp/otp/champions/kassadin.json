@@ -3,94 +3,95 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Kassadin",
-  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
+  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
   "mainLane": "MID",
   "players": 2,
-  "mainLaneGames": 59,
+  "mainLaneGames": 62,
   "mainLaneNext": [
     {
       "champion": "Corki",
       "games": 1,
-      "rate": 1.7
+      "rate": 1.6
     },
     {
       "champion": "Smolder",
       "games": 1,
-      "rate": 1.7
+      "rate": 1.6
     },
     {
       "champion": "Tristana",
       "games": 1,
-      "rate": 1.7
+      "rate": 1.6
+    },
+    {
+      "champion": "Veigar",
+      "games": 1,
+      "rate": 1.6
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Kayle",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "JUNGLE": {
-      "games": 11,
+      "games": 13,
       "picks": [
         {
           "champion": "Zyra",
-          "games": 5,
-          "rate": 45.5
+          "games": 7,
+          "rate": 53.8
         },
         {
           "champion": "Fizz",
           "games": 2,
-          "rate": 18.2
+          "rate": 15.4
         },
         {
           "champion": "Jayce",
           "games": 2,
-          "rate": 18.2
+          "rate": 15.4
         },
         {
           "champion": "Graves",
           "games": 1,
-          "rate": 9.1
+          "rate": 7.7
         },
         {
           "champion": "Kindred",
           "games": 1,
-          "rate": 9.1
+          "rate": 7.7
         }
       ]
     },
     "BOTTOM": {
-      "games": 5,
+      "games": 1,
       "picks": [
         {
-          "champion": "Caitlyn",
-          "games": 2,
-          "rate": 40.0
-        },
-        {
           "champion": "Veigar",
-          "games": 2,
-          "rate": 40.0
-        },
-        {
-          "champion": "Ziggs",
           "games": 1,
-          "rate": 20.0
+          "rate": 100.0
         }
       ]
     },
     "UTILITY": {
-      "games": 3,
+      "games": 2,
       "picks": [
-        {
-          "champion": "Janna",
-          "games": 2,
-          "rate": 66.7
-        },
         {
           "champion": "Fizz",
           "games": 1,
-          "rate": 33.3
+          "rate": 50.0
+        },
+        {
+          "champion": "Janna",
+          "games": 1,
+          "rate": 50.0
         }
       ]
     }
@@ -98,91 +99,92 @@
   "byMainLane": {
     "MID": {
       "players": 2,
-      "mainLaneGames": 59,
+      "mainLaneGames": 62,
       "mainLaneNext": [
         {
           "champion": "Corki",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.6
         },
         {
           "champion": "Smolder",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.6
         },
         {
           "champion": "Tristana",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.6
+        },
+        {
+          "champion": "Veigar",
+          "games": 1,
+          "rate": 1.6
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Kayle",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "JUNGLE": {
-          "games": 11,
+          "games": 13,
           "picks": [
             {
               "champion": "Zyra",
-              "games": 5,
-              "rate": 45.5
+              "games": 7,
+              "rate": 53.8
             },
             {
               "champion": "Fizz",
               "games": 2,
-              "rate": 18.2
+              "rate": 15.4
             },
             {
               "champion": "Jayce",
               "games": 2,
-              "rate": 18.2
+              "rate": 15.4
             },
             {
               "champion": "Graves",
               "games": 1,
-              "rate": 9.1
+              "rate": 7.7
             },
             {
               "champion": "Kindred",
               "games": 1,
-              "rate": 9.1
+              "rate": 7.7
             }
           ]
         },
         "BOTTOM": {
-          "games": 5,
+          "games": 1,
           "picks": [
             {
-              "champion": "Caitlyn",
-              "games": 2,
-              "rate": 40.0
-            },
-            {
               "champion": "Veigar",
-              "games": 2,
-              "rate": 40.0
-            },
-            {
-              "champion": "Ziggs",
               "games": 1,
-              "rate": 20.0
+              "rate": 100.0
             }
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 2,
           "picks": [
-            {
-              "champion": "Janna",
-              "games": 2,
-              "rate": 66.7
-            },
             {
               "champion": "Fizz",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
+            },
+            {
+              "champion": "Janna",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         }

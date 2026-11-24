@@ -3,28 +3,23 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Urgot",
-  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
+  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
   "mainLane": "TOP",
   "players": 12,
   "mainLaneGames": 375,
   "mainLaneNext": [
-    {
-      "champion": "Chogath",
-      "games": 4,
-      "rate": 1.1
-    },
     {
       "champion": "Illaoi",
       "games": 4,
       "rate": 1.1
     },
     {
-      "champion": "Darius",
+      "champion": "Chogath",
       "games": 3,
       "rate": 0.8
     },
     {
-      "champion": "Sion",
+      "champion": "Darius",
       "games": 3,
       "rate": 0.8
     },
@@ -39,12 +34,12 @@
       "rate": 0.5
     },
     {
-      "champion": "Yorick",
+      "champion": "Sion",
       "games": 2,
       "rate": 0.5
     },
     {
-      "champion": "DrMundo",
+      "champion": "Garen",
       "games": 1,
       "rate": 0.3
     },
@@ -90,6 +85,11 @@
     },
     {
       "champion": "TahmKench",
+      "games": 1,
+      "rate": 0.3
+    },
+    {
+      "champion": "Yorick",
       "games": 1,
       "rate": 0.3
     }
@@ -171,132 +171,132 @@
       ]
     },
     "MID": {
-      "games": 20,
+      "games": 18,
       "picks": [
         {
           "champion": "Urgot",
-          "games": 12,
-          "rate": 60.0
+          "games": 10,
+          "rate": 55.6
         },
         {
           "champion": "Galio",
           "games": 3,
-          "rate": 15.0
+          "rate": 16.7
         },
         {
           "champion": "Sion",
           "games": 3,
-          "rate": 15.0
+          "rate": 16.7
         },
         {
           "champion": "Lissandra",
           "games": 1,
-          "rate": 5.0
+          "rate": 5.6
         },
         {
           "champion": "Swain",
           "games": 1,
-          "rate": 5.0
+          "rate": 5.6
         }
       ]
     },
     "BOTTOM": {
-      "games": 7,
+      "games": 6,
       "picks": [
         {
           "champion": "Sion",
-          "games": 3,
-          "rate": 42.9
+          "games": 2,
+          "rate": 33.3
         },
         {
           "champion": "Swain",
           "games": 2,
-          "rate": 28.6
+          "rate": 33.3
         },
         {
           "champion": "Samira",
           "games": 1,
-          "rate": 14.3
+          "rate": 16.7
         },
         {
           "champion": "Urgot",
           "games": 1,
-          "rate": 14.3
+          "rate": 16.7
         }
       ]
     },
     "UTILITY": {
-      "games": 44,
+      "games": 47,
       "picks": [
         {
           "champion": "Thresh",
           "games": 13,
-          "rate": 29.5
+          "rate": 27.7
+        },
+        {
+          "champion": "Nautilus",
+          "games": 7,
+          "rate": 14.9
         },
         {
           "champion": "Leona",
           "games": 6,
-          "rate": 13.6
-        },
-        {
-          "champion": "Nautilus",
-          "games": 6,
-          "rate": 13.6
+          "rate": 12.8
         },
         {
           "champion": "Pantheon",
           "games": 5,
-          "rate": 11.4
+          "rate": 10.6
         },
         {
           "champion": "Alistar",
           "games": 3,
-          "rate": 6.8
+          "rate": 6.4
+        },
+        {
+          "champion": "Braum",
+          "games": 2,
+          "rate": 4.3
         },
         {
           "champion": "Renata",
           "games": 2,
-          "rate": 4.5
+          "rate": 4.3
+        },
+        {
+          "champion": "TahmKench",
+          "games": 2,
+          "rate": 4.3
         },
         {
           "champion": "Urgot",
           "games": 2,
-          "rate": 4.5
-        },
-        {
-          "champion": "Braum",
-          "games": 1,
-          "rate": 2.3
+          "rate": 4.3
         },
         {
           "champion": "Elise",
           "games": 1,
-          "rate": 2.3
+          "rate": 2.1
         },
         {
           "champion": "Maokai",
           "games": 1,
-          "rate": 2.3
+          "rate": 2.1
         },
         {
           "champion": "Swain",
           "games": 1,
-          "rate": 2.3
-        },
-        {
-          "champion": "TahmKench",
-          "games": 1,
-          "rate": 2.3
+          "rate": 2.1
         },
         {
           "champion": "Velkoz",
           "games": 1,
-          "rate": 2.3
+          "rate": 2.1
         },
         {
           "champion": "Yuumi",
           "games": 1,
-          "rate": 2.3
+          "rate": 2.1
         }
       ]
     }
@@ -307,22 +307,17 @@
       "mainLaneGames": 375,
       "mainLaneNext": [
         {
-          "champion": "Chogath",
-          "games": 4,
-          "rate": 1.1
-        },
-        {
           "champion": "Illaoi",
           "games": 4,
           "rate": 1.1
         },
         {
-          "champion": "Darius",
+          "champion": "Chogath",
           "games": 3,
           "rate": 0.8
         },
         {
-          "champion": "Sion",
+          "champion": "Darius",
           "games": 3,
           "rate": 0.8
         },
@@ -337,12 +332,12 @@
           "rate": 0.5
         },
         {
-          "champion": "Yorick",
+          "champion": "Sion",
           "games": 2,
           "rate": 0.5
         },
         {
-          "champion": "DrMundo",
+          "champion": "Garen",
           "games": 1,
           "rate": 0.3
         },
@@ -388,6 +383,11 @@
         },
         {
           "champion": "TahmKench",
+          "games": 1,
+          "rate": 0.3
+        },
+        {
+          "champion": "Yorick",
           "games": 1,
           "rate": 0.3
         }
@@ -469,132 +469,132 @@
           ]
         },
         "MID": {
-          "games": 20,
+          "games": 18,
           "picks": [
             {
               "champion": "Urgot",
-              "games": 12,
-              "rate": 60.0
+              "games": 10,
+              "rate": 55.6
             },
             {
               "champion": "Galio",
               "games": 3,
-              "rate": 15.0
+              "rate": 16.7
             },
             {
               "champion": "Sion",
               "games": 3,
-              "rate": 15.0
+              "rate": 16.7
             },
             {
               "champion": "Lissandra",
               "games": 1,
-              "rate": 5.0
+              "rate": 5.6
             },
             {
               "champion": "Swain",
               "games": 1,
-              "rate": 5.0
+              "rate": 5.6
             }
           ]
         },
         "BOTTOM": {
-          "games": 7,
+          "games": 6,
           "picks": [
             {
               "champion": "Sion",
-              "games": 3,
-              "rate": 42.9
+              "games": 2,
+              "rate": 33.3
             },
             {
               "champion": "Swain",
               "games": 2,
-              "rate": 28.6
+              "rate": 33.3
             },
             {
               "champion": "Samira",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             },
             {
               "champion": "Urgot",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             }
           ]
         },
         "UTILITY": {
-          "games": 44,
+          "games": 47,
           "picks": [
             {
               "champion": "Thresh",
               "games": 13,
-              "rate": 29.5
+              "rate": 27.7
+            },
+            {
+              "champion": "Nautilus",
+              "games": 7,
+              "rate": 14.9
             },
             {
               "champion": "Leona",
               "games": 6,
-              "rate": 13.6
-            },
-            {
-              "champion": "Nautilus",
-              "games": 6,
-              "rate": 13.6
+              "rate": 12.8
             },
             {
               "champion": "Pantheon",
               "games": 5,
-              "rate": 11.4
+              "rate": 10.6
             },
             {
               "champion": "Alistar",
               "games": 3,
-              "rate": 6.8
+              "rate": 6.4
+            },
+            {
+              "champion": "Braum",
+              "games": 2,
+              "rate": 4.3
             },
             {
               "champion": "Renata",
               "games": 2,
-              "rate": 4.5
+              "rate": 4.3
+            },
+            {
+              "champion": "TahmKench",
+              "games": 2,
+              "rate": 4.3
             },
             {
               "champion": "Urgot",
               "games": 2,
-              "rate": 4.5
-            },
-            {
-              "champion": "Braum",
-              "games": 1,
-              "rate": 2.3
+              "rate": 4.3
             },
             {
               "champion": "Elise",
               "games": 1,
-              "rate": 2.3
+              "rate": 2.1
             },
             {
               "champion": "Maokai",
               "games": 1,
-              "rate": 2.3
+              "rate": 2.1
             },
             {
               "champion": "Swain",
               "games": 1,
-              "rate": 2.3
-            },
-            {
-              "champion": "TahmKench",
-              "games": 1,
-              "rate": 2.3
+              "rate": 2.1
             },
             {
               "champion": "Velkoz",
               "games": 1,
-              "rate": 2.3
+              "rate": 2.1
             },
             {
               "champion": "Yuumi",
               "games": 1,
-              "rate": 2.3
+              "rate": 2.1
             }
           ]
         }

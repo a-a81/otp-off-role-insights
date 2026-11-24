@@ -3,48 +3,211 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Pantheon",
-  "updatedAt": "2026-11-23T20:56:18.012382+00:00",
-  "mainLane": "TOP",
-  "players": 1,
-  "mainLaneGames": 37,
+  "updatedAt": "2026-11-24T21:34:23.227422+00:00",
+  "mainLane": "MID",
+  "players": 2,
+  "mainLaneGames": 47,
   "mainLaneNext": [
     {
-      "champion": "DrMundo",
+      "champion": "Viktor",
       "games": 3,
-      "rate": 8.1
+      "rate": 6.4
+    },
+    {
+      "champion": "Galio",
+      "games": 2,
+      "rate": 4.3
+    },
+    {
+      "champion": "Lucian",
+      "games": 2,
+      "rate": 4.3
+    },
+    {
+      "champion": "Cassiopeia",
+      "games": 1,
+      "rate": 2.1
+    },
+    {
+      "champion": "Diana",
+      "games": 1,
+      "rate": 2.1
+    },
+    {
+      "champion": "Garen",
+      "games": 1,
+      "rate": 2.1
     }
   ],
   "offLanes": {
+    "TOP": {
+      "games": 21,
+      "picks": [
+        {
+          "champion": "Pantheon",
+          "games": 13,
+          "rate": 61.9
+        },
+        {
+          "champion": "Garen",
+          "games": 5,
+          "rate": 23.8
+        },
+        {
+          "champion": "Lucian",
+          "games": 1,
+          "rate": 4.8
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 4.8
+        },
+        {
+          "champion": "Vex",
+          "games": 1,
+          "rate": 4.8
+        }
+      ]
+    },
     "JUNGLE": {
       "games": 0,
       "picks": []
     },
-    "MID": {
-      "games": 1,
+    "BOTTOM": {
+      "games": 2,
       "picks": [
         {
           "champion": "Pantheon",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
+        },
+        {
+          "champion": "Viktor",
+          "games": 1,
+          "rate": 50.0
         }
       ]
     },
-    "BOTTOM": {
-      "games": 0,
-      "picks": []
-    },
     "UTILITY": {
-      "games": 1,
+      "games": 10,
       "picks": [
         {
-          "champion": "Braum",
+          "champion": "Pantheon",
+          "games": 9,
+          "rate": 90.0
+        },
+        {
+          "champion": "Leona",
           "games": 1,
-          "rate": 100.0
+          "rate": 10.0
         }
       ]
     }
   },
   "byMainLane": {
+    "MID": {
+      "players": 2,
+      "mainLaneGames": 47,
+      "mainLaneNext": [
+        {
+          "champion": "Viktor",
+          "games": 3,
+          "rate": 6.4
+        },
+        {
+          "champion": "Galio",
+          "games": 2,
+          "rate": 4.3
+        },
+        {
+          "champion": "Lucian",
+          "games": 2,
+          "rate": 4.3
+        },
+        {
+          "champion": "Cassiopeia",
+          "games": 1,
+          "rate": 2.1
+        },
+        {
+          "champion": "Diana",
+          "games": 1,
+          "rate": 2.1
+        },
+        {
+          "champion": "Garen",
+          "games": 1,
+          "rate": 2.1
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 21,
+          "picks": [
+            {
+              "champion": "Pantheon",
+              "games": 13,
+              "rate": 61.9
+            },
+            {
+              "champion": "Garen",
+              "games": 5,
+              "rate": 23.8
+            },
+            {
+              "champion": "Lucian",
+              "games": 1,
+              "rate": 4.8
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 4.8
+            },
+            {
+              "champion": "Vex",
+              "games": 1,
+              "rate": 4.8
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Viktor",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Pantheon",
+              "games": 9,
+              "rate": 90.0
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        }
+      }
+    },
     "TOP": {
       "players": 1,
       "mainLaneGames": 37,
@@ -81,83 +244,6 @@
               "champion": "Braum",
               "games": 1,
               "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 24,
-      "mainLaneNext": [
-        {
-          "champion": "Galio",
-          "games": 2,
-          "rate": 8.3
-        },
-        {
-          "champion": "Diana",
-          "games": 1,
-          "rate": 4.2
-        },
-        {
-          "champion": "Garen",
-          "games": 1,
-          "rate": 4.2
-        },
-        {
-          "champion": "Lucian",
-          "games": 1,
-          "rate": 4.2
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 12,
-          "picks": [
-            {
-              "champion": "Pantheon",
-              "games": 8,
-              "rate": 66.7
-            },
-            {
-              "champion": "Garen",
-              "games": 2,
-              "rate": 16.7
-            },
-            {
-              "champion": "Malphite",
-              "games": 2,
-              "rate": 16.7
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Pantheon",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Pantheon",
-              "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Leona",
-              "games": 1,
-              "rate": 33.3
             }
           ]
         }

@@ -3,64 +3,85 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gangplank",
-  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
+  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
   "mainLane": "TOP",
-  "players": 2,
-  "mainLaneGames": 69,
+  "players": 4,
+  "mainLaneGames": 123,
   "mainLaneNext": [
     {
       "champion": "Irelia",
       "games": 2,
-      "rate": 2.9
+      "rate": 1.6
     },
     {
       "champion": "Ambessa",
       "games": 1,
-      "rate": 1.4
+      "rate": 0.8
+    },
+    {
+      "champion": "Garen",
+      "games": 1,
+      "rate": 0.8
     },
     {
       "champion": "Gwen",
       "games": 1,
-      "rate": 1.4
+      "rate": 0.8
     },
     {
       "champion": "KSante",
       "games": 1,
-      "rate": 1.4
+      "rate": 0.8
+    },
+    {
+      "champion": "Malphite",
+      "games": 1,
+      "rate": 0.8
+    },
+    {
+      "champion": "Sett",
+      "games": 1,
+      "rate": 0.8
     },
     {
       "champion": "Shen",
       "games": 1,
-      "rate": 1.4
+      "rate": 0.8
     },
     {
       "champion": "Trundle",
       "games": 1,
-      "rate": 1.4
+      "rate": 0.8
     },
     {
       "champion": "Yone",
       "games": 1,
-      "rate": 1.4
+      "rate": 0.8
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 0,
-      "picks": []
-    },
-    "MID": {
-      "games": 6,
+      "games": 1,
       "picks": [
         {
           "champion": "Gangplank",
-          "games": 5,
-          "rate": 83.3
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 29,
+      "picks": [
+        {
+          "champion": "Gangplank",
+          "games": 28,
+          "rate": 96.6
         },
         {
           "champion": "Vladimir",
           "games": 1,
-          "rate": 16.7
+          "rate": 3.4
         }
       ]
     },
@@ -91,62 +112,83 @@
   },
   "byMainLane": {
     "TOP": {
-      "players": 2,
-      "mainLaneGames": 69,
+      "players": 4,
+      "mainLaneGames": 123,
       "mainLaneNext": [
         {
           "champion": "Irelia",
           "games": 2,
-          "rate": 2.9
+          "rate": 1.6
         },
         {
           "champion": "Ambessa",
           "games": 1,
-          "rate": 1.4
+          "rate": 0.8
+        },
+        {
+          "champion": "Garen",
+          "games": 1,
+          "rate": 0.8
         },
         {
           "champion": "Gwen",
           "games": 1,
-          "rate": 1.4
+          "rate": 0.8
         },
         {
           "champion": "KSante",
           "games": 1,
-          "rate": 1.4
+          "rate": 0.8
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 0.8
+        },
+        {
+          "champion": "Sett",
+          "games": 1,
+          "rate": 0.8
         },
         {
           "champion": "Shen",
           "games": 1,
-          "rate": 1.4
+          "rate": 0.8
         },
         {
           "champion": "Trundle",
           "games": 1,
-          "rate": 1.4
+          "rate": 0.8
         },
         {
           "champion": "Yone",
           "games": 1,
-          "rate": 1.4
+          "rate": 0.8
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "MID": {
-          "games": 6,
+          "games": 1,
           "picks": [
             {
               "champion": "Gangplank",
-              "games": 5,
-              "rate": 83.3
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 29,
+          "picks": [
+            {
+              "champion": "Gangplank",
+              "games": 28,
+              "rate": 96.6
             },
             {
               "champion": "Vladimir",
               "games": 1,
-              "rate": 16.7
+              "rate": 3.4
             }
           ]
         },
@@ -173,40 +215,6 @@
               "rate": 25.0
             }
           ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 21,
-      "mainLaneNext": [],
-      "offLanes": {
-        "TOP": {
-          "games": 19,
-          "picks": [
-            {
-              "champion": "Gangplank",
-              "games": 18,
-              "rate": 94.7
-            },
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 5.3
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 0,
-          "picks": []
         }
       }
     }

@@ -3,40 +3,50 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Hwei",
-  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
+  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
   "mainLane": "BOTTOM",
-  "players": 1,
-  "mainLaneGames": 30,
+  "players": 2,
+  "mainLaneGames": 51,
   "mainLaneNext": [
     {
       "champion": "Ezreal",
       "games": 1,
-      "rate": 3.3
+      "rate": 2.0
+    },
+    {
+      "champion": "Katarina",
+      "games": 1,
+      "rate": 2.0
     },
     {
       "champion": "Lux",
       "games": 1,
-      "rate": 3.3
+      "rate": 2.0
     },
     {
       "champion": "Ziggs",
       "games": 1,
-      "rate": 3.3
+      "rate": 2.0
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 4,
+      "games": 5,
       "picks": [
         {
           "champion": "KSante",
           "games": 3,
-          "rate": 75.0
+          "rate": 60.0
+        },
+        {
+          "champion": "Hwei",
+          "games": 1,
+          "rate": 20.0
         },
         {
           "champion": "Renekton",
           "games": 1,
-          "rate": 25.0
+          "rate": 20.0
         }
       ]
     },
@@ -71,44 +81,80 @@
       ]
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 18,
+      "picks": [
+        {
+          "champion": "Poppy",
+          "games": 12,
+          "rate": 66.7
+        },
+        {
+          "champion": "Yuumi",
+          "games": 3,
+          "rate": 16.7
+        },
+        {
+          "champion": "Brand",
+          "games": 1,
+          "rate": 5.6
+        },
+        {
+          "champion": "Senna",
+          "games": 1,
+          "rate": 5.6
+        },
+        {
+          "champion": "Seraphine",
+          "games": 1,
+          "rate": 5.6
+        }
+      ]
     }
   },
   "byMainLane": {
     "BOTTOM": {
-      "players": 1,
-      "mainLaneGames": 30,
+      "players": 2,
+      "mainLaneGames": 51,
       "mainLaneNext": [
         {
           "champion": "Ezreal",
           "games": 1,
-          "rate": 3.3
+          "rate": 2.0
+        },
+        {
+          "champion": "Katarina",
+          "games": 1,
+          "rate": 2.0
         },
         {
           "champion": "Lux",
           "games": 1,
-          "rate": 3.3
+          "rate": 2.0
         },
         {
           "champion": "Ziggs",
           "games": 1,
-          "rate": 3.3
+          "rate": 2.0
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "KSante",
               "games": 3,
-              "rate": 75.0
+              "rate": 60.0
+            },
+            {
+              "champion": "Hwei",
+              "games": 1,
+              "rate": 20.0
             },
             {
               "champion": "Renekton",
               "games": 1,
-              "rate": 25.0
+              "rate": 20.0
             }
           ]
         },
@@ -143,8 +189,34 @@
           ]
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 18,
+          "picks": [
+            {
+              "champion": "Poppy",
+              "games": 12,
+              "rate": 66.7
+            },
+            {
+              "champion": "Yuumi",
+              "games": 3,
+              "rate": 16.7
+            },
+            {
+              "champion": "Brand",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Senna",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Seraphine",
+              "games": 1,
+              "rate": 5.6
+            }
+          ]
         }
       }
     },

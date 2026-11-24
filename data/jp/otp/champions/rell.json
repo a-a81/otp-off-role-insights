@@ -3,11 +3,16 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rell",
-  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
+  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
   "mainLane": "UTILITY",
   "players": 7,
-  "mainLaneGames": 243,
+  "mainLaneGames": 242,
   "mainLaneNext": [
+    {
+      "champion": "Leona",
+      "games": 3,
+      "rate": 1.2
+    },
     {
       "champion": "Pyke",
       "games": 3,
@@ -17,11 +22,6 @@
       "champion": "Renata",
       "games": 3,
       "rate": 1.2
-    },
-    {
-      "champion": "Leona",
-      "games": 2,
-      "rate": 0.8
     },
     {
       "champion": "Nautilus",
@@ -72,36 +72,31 @@
       "champion": "Zilean",
       "games": 1,
       "rate": 0.4
-    },
-    {
-      "champion": "Zyra",
-      "games": 1,
-      "rate": 0.4
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 8,
+      "games": 9,
       "picks": [
         {
           "champion": "Yorick",
-          "games": 5,
-          "rate": 62.5
+          "games": 6,
+          "rate": 66.7
         },
         {
           "champion": "DrMundo",
           "games": 1,
-          "rate": 12.5
+          "rate": 11.1
         },
         {
           "champion": "Gwen",
           "games": 1,
-          "rate": 12.5
+          "rate": 11.1
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 12.5
+          "rate": 11.1
         }
       ]
     },
@@ -139,9 +134,9 @@
       "games": 5,
       "picks": [
         {
-          "champion": "Ziggs",
-          "games": 2,
-          "rate": 40.0
+          "champion": "Mel",
+          "games": 1,
+          "rate": 20.0
         },
         {
           "champion": "Pantheon",
@@ -157,6 +152,11 @@
           "champion": "Xerath",
           "games": 1,
           "rate": 20.0
+        },
+        {
+          "champion": "Ziggs",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     },
@@ -168,8 +168,13 @@
   "byMainLane": {
     "UTILITY": {
       "players": 7,
-      "mainLaneGames": 243,
+      "mainLaneGames": 242,
       "mainLaneNext": [
+        {
+          "champion": "Leona",
+          "games": 3,
+          "rate": 1.2
+        },
         {
           "champion": "Pyke",
           "games": 3,
@@ -179,11 +184,6 @@
           "champion": "Renata",
           "games": 3,
           "rate": 1.2
-        },
-        {
-          "champion": "Leona",
-          "games": 2,
-          "rate": 0.8
         },
         {
           "champion": "Nautilus",
@@ -234,36 +234,31 @@
           "champion": "Zilean",
           "games": 1,
           "rate": 0.4
-        },
-        {
-          "champion": "Zyra",
-          "games": 1,
-          "rate": 0.4
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 8,
+          "games": 9,
           "picks": [
             {
               "champion": "Yorick",
-              "games": 5,
-              "rate": 62.5
+              "games": 6,
+              "rate": 66.7
             },
             {
               "champion": "DrMundo",
               "games": 1,
-              "rate": 12.5
+              "rate": 11.1
             },
             {
               "champion": "Gwen",
               "games": 1,
-              "rate": 12.5
+              "rate": 11.1
             },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 12.5
+              "rate": 11.1
             }
           ]
         },
@@ -301,9 +296,9 @@
           "games": 5,
           "picks": [
             {
-              "champion": "Ziggs",
-              "games": 2,
-              "rate": 40.0
+              "champion": "Mel",
+              "games": 1,
+              "rate": 20.0
             },
             {
               "champion": "Pantheon",
@@ -317,6 +312,11 @@
             },
             {
               "champion": "Xerath",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Ziggs",
               "games": 1,
               "rate": 20.0
             }

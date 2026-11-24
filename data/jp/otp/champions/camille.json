@@ -3,55 +3,80 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Camille",
-  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
+  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
   "mainLane": "TOP",
-  "players": 6,
-  "mainLaneGames": 179,
+  "players": 7,
+  "mainLaneGames": 217,
   "mainLaneNext": [
     {
       "champion": "Mordekaiser",
       "games": 5,
-      "rate": 2.8
+      "rate": 2.3
+    },
+    {
+      "champion": "Jax",
+      "games": 3,
+      "rate": 1.4
     },
     {
       "champion": "Malphite",
       "games": 3,
-      "rate": 1.7
+      "rate": 1.4
     },
     {
       "champion": "Sion",
       "games": 3,
-      "rate": 1.7
+      "rate": 1.4
+    },
+    {
+      "champion": "Yorick",
+      "games": 3,
+      "rate": 1.4
     },
     {
       "champion": "Kennen",
       "games": 2,
-      "rate": 1.1
+      "rate": 0.9
     },
     {
       "champion": "Ornn",
       "games": 2,
-      "rate": 1.1
+      "rate": 0.9
     },
     {
       "champion": "Skarner",
       "games": 2,
-      "rate": 1.1
+      "rate": 0.9
+    },
+    {
+      "champion": "Ambessa",
+      "games": 1,
+      "rate": 0.5
+    },
+    {
+      "champion": "Gnar",
+      "games": 1,
+      "rate": 0.5
     },
     {
       "champion": "Heimerdinger",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.5
     },
     {
       "champion": "KSante",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.5
     },
     {
       "champion": "Renekton",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.5
+    },
+    {
+      "champion": "Rumble",
+      "games": 1,
+      "rate": 0.5
     }
   ],
   "offLanes": {
@@ -141,115 +166,135 @@
       ]
     },
     "BOTTOM": {
-      "games": 6,
+      "games": 5,
       "picks": [
         {
           "champion": "Jhin",
           "games": 4,
-          "rate": 66.7
+          "rate": 80.0
         },
         {
           "champion": "Kaisa",
           "games": 1,
-          "rate": 16.7
-        },
-        {
-          "champion": "Xayah",
-          "games": 1,
-          "rate": 16.7
+          "rate": 20.0
         }
       ]
     },
     "UTILITY": {
-      "games": 12,
+      "games": 15,
       "picks": [
         {
           "champion": "Camille",
-          "games": 5,
-          "rate": 41.7
+          "games": 8,
+          "rate": 53.3
         },
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 16.7
-        },
-        {
-          "champion": "Leona",
-          "games": 1,
-          "rate": 8.3
+          "rate": 13.3
         },
         {
           "champion": "Lulu",
           "games": 1,
-          "rate": 8.3
+          "rate": 6.7
         },
         {
           "champion": "Lux",
           "games": 1,
-          "rate": 8.3
+          "rate": 6.7
         },
         {
           "champion": "Morgana",
           "games": 1,
-          "rate": 8.3
+          "rate": 6.7
+        },
+        {
+          "champion": "Nami",
+          "games": 1,
+          "rate": 6.7
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 8.3
+          "rate": 6.7
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 6,
-      "mainLaneGames": 179,
+      "players": 7,
+      "mainLaneGames": 217,
       "mainLaneNext": [
         {
           "champion": "Mordekaiser",
           "games": 5,
-          "rate": 2.8
+          "rate": 2.3
+        },
+        {
+          "champion": "Jax",
+          "games": 3,
+          "rate": 1.4
         },
         {
           "champion": "Malphite",
           "games": 3,
-          "rate": 1.7
+          "rate": 1.4
         },
         {
           "champion": "Sion",
           "games": 3,
-          "rate": 1.7
+          "rate": 1.4
+        },
+        {
+          "champion": "Yorick",
+          "games": 3,
+          "rate": 1.4
         },
         {
           "champion": "Kennen",
           "games": 2,
-          "rate": 1.1
+          "rate": 0.9
         },
         {
           "champion": "Ornn",
           "games": 2,
-          "rate": 1.1
+          "rate": 0.9
         },
         {
           "champion": "Skarner",
           "games": 2,
-          "rate": 1.1
+          "rate": 0.9
+        },
+        {
+          "champion": "Ambessa",
+          "games": 1,
+          "rate": 0.5
+        },
+        {
+          "champion": "Gnar",
+          "games": 1,
+          "rate": 0.5
         },
         {
           "champion": "Heimerdinger",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.5
         },
         {
           "champion": "KSante",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.5
         },
         {
           "champion": "Renekton",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.5
+        },
+        {
+          "champion": "Rumble",
+          "games": 1,
+          "rate": 0.5
         }
       ],
       "offLanes": {
@@ -339,62 +384,57 @@
           ]
         },
         "BOTTOM": {
-          "games": 6,
+          "games": 5,
           "picks": [
             {
               "champion": "Jhin",
               "games": 4,
-              "rate": 66.7
+              "rate": 80.0
             },
             {
               "champion": "Kaisa",
               "games": 1,
-              "rate": 16.7
-            },
-            {
-              "champion": "Xayah",
-              "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             }
           ]
         },
         "UTILITY": {
-          "games": 12,
+          "games": 15,
           "picks": [
             {
               "champion": "Camille",
-              "games": 5,
-              "rate": 41.7
+              "games": 8,
+              "rate": 53.3
             },
             {
               "champion": "Nautilus",
               "games": 2,
-              "rate": 16.7
-            },
-            {
-              "champion": "Leona",
-              "games": 1,
-              "rate": 8.3
+              "rate": 13.3
             },
             {
               "champion": "Lulu",
               "games": 1,
-              "rate": 8.3
+              "rate": 6.7
             },
             {
               "champion": "Lux",
               "games": 1,
-              "rate": 8.3
+              "rate": 6.7
             },
             {
               "champion": "Morgana",
               "games": 1,
-              "rate": 8.3
+              "rate": 6.7
+            },
+            {
+              "champion": "Nami",
+              "games": 1,
+              "rate": 6.7
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 8.3
+              "rate": 6.7
             }
           ]
         }
@@ -402,72 +442,77 @@
     },
     "UTILITY": {
       "players": 2,
-      "mainLaneGames": 48,
+      "mainLaneGames": 46,
       "mainLaneNext": [
+        {
+          "champion": "Alistar",
+          "games": 1,
+          "rate": 2.2
+        },
         {
           "champion": "Amumu",
           "games": 1,
-          "rate": 2.1
+          "rate": 2.2
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 2.1
+          "rate": 2.2
         },
         {
           "champion": "Pantheon",
           "games": 1,
-          "rate": 2.1
+          "rate": 2.2
         },
         {
           "champion": "Sylas",
           "games": 1,
-          "rate": 2.1
+          "rate": 2.2
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 2.1
+          "rate": 2.2
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 29,
+          "games": 30,
           "picks": [
             {
               "champion": "Camille",
               "games": 14,
-              "rate": 48.3
+              "rate": 46.7
             },
             {
               "champion": "Darius",
-              "games": 12,
-              "rate": 41.4
+              "games": 13,
+              "rate": 43.3
             },
             {
               "champion": "Vladimir",
               "games": 2,
-              "rate": 6.9
+              "rate": 6.7
             },
             {
               "champion": "Fiora",
               "games": 1,
-              "rate": 3.4
+              "rate": 3.3
             }
           ]
         },
         "JUNGLE": {
-          "games": 3,
+          "games": 4,
           "picks": [
+            {
+              "champion": "Darius",
+              "games": 2,
+              "rate": 50.0
+            },
             {
               "champion": "Sylas",
               "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Darius",
-              "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             }
           ]
         },

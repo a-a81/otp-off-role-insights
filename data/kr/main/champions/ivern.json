@@ -3,30 +3,45 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ivern",
-  "updatedAt": "2026-11-23T20:56:18.012382+00:00",
+  "updatedAt": "2026-11-24T21:34:23.227422+00:00",
   "mainLane": "JUNGLE",
   "players": 3,
-  "mainLaneGames": 95,
+  "mainLaneGames": 92,
   "mainLaneNext": [
     {
       "champion": "Graves",
+      "games": 1,
+      "rate": 1.1
+    },
+    {
+      "champion": "JarvanIV",
+      "games": 1,
+      "rate": 1.1
+    },
+    {
+      "champion": "LeeSin",
       "games": 1,
       "rate": 1.1
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 23,
+      "games": 25,
       "picks": [
         {
           "champion": "Ivern",
-          "games": 22,
-          "rate": 95.7
+          "games": 23,
+          "rate": 92.0
+        },
+        {
+          "champion": "KSante",
+          "games": 1,
+          "rate": 4.0
         },
         {
           "champion": "Lulu",
           "games": 1,
-          "rate": 4.3
+          "rate": 4.0
         }
       ]
     },
@@ -39,34 +54,55 @@
       "picks": []
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Alistar",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "JUNGLE": {
       "players": 3,
-      "mainLaneGames": 95,
+      "mainLaneGames": 92,
       "mainLaneNext": [
         {
           "champion": "Graves",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
+          "champion": "LeeSin",
           "games": 1,
           "rate": 1.1
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 23,
+          "games": 25,
           "picks": [
             {
               "champion": "Ivern",
-              "games": 22,
-              "rate": 95.7
+              "games": 23,
+              "rate": 92.0
+            },
+            {
+              "champion": "KSante",
+              "games": 1,
+              "rate": 4.0
             },
             {
               "champion": "Lulu",
               "games": 1,
-              "rate": 4.3
+              "rate": 4.0
             }
           ]
         },
@@ -79,8 +115,14 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         }
       }
     }

@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Veigar",
-  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
+  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
   "mainLane": "MID",
   "players": 3,
   "mainLaneGames": 82,
@@ -312,31 +312,32 @@
     },
     "BOTTOM": {
       "players": 1,
-      "mainLaneGames": 29,
-      "mainLaneNext": [],
+      "mainLaneGames": 30,
+      "mainLaneNext": [
+        {
+          "champion": "Lux",
+          "games": 1,
+          "rate": 3.3
+        }
+      ],
       "offLanes": {
         "TOP": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Veigar",
-              "games": 3,
+              "games": 2,
               "rate": 100.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 2,
+          "games": 1,
           "picks": [
-            {
-              "champion": "Amumu",
-              "games": 1,
-              "rate": 50.0
-            },
             {
               "champion": "FiddleSticks",
               "games": 1,
-              "rate": 50.0
+              "rate": 100.0
             }
           ]
         },
@@ -351,12 +352,17 @@
           ]
         },
         "UTILITY": {
-          "games": 1,
+          "games": 3,
           "picks": [
             {
-              "champion": "Soraka",
+              "champion": "Lux",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Nautilus",
               "games": 1,
-              "rate": 100.0
+              "rate": 33.3
             }
           ]
         }

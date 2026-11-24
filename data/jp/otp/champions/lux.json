@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lux",
-  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
+  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
   "mainLane": "MID",
   "players": 3,
   "mainLaneGames": 82,
@@ -250,6 +250,62 @@
         }
       }
     },
+    "BOTTOM": {
+      "players": 1,
+      "mainLaneGames": 34,
+      "mainLaneNext": [
+        {
+          "champion": "Katarina",
+          "games": 6,
+          "rate": 17.6
+        },
+        {
+          "champion": "Seraphine",
+          "games": 1,
+          "rate": 2.9
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 0,
+          "picks": []
+        },
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "MID": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Katarina",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Ahri",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Lux",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Nami",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
     "UTILITY": {
       "players": 1,
       "mainLaneGames": 34,
@@ -279,57 +335,6 @@
             {
               "champion": "Xayah",
               "games": 5,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "BOTTOM": {
-      "players": 1,
-      "mainLaneGames": 33,
-      "mainLaneNext": [
-        {
-          "champion": "Katarina",
-          "games": 5,
-          "rate": 15.2
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 0,
-          "picks": []
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "MID": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Katarina",
-              "games": 2,
-              "rate": 40.0
-            },
-            {
-              "champion": "Lux",
-              "games": 2,
-              "rate": 40.0
-            },
-            {
-              "champion": "Ahri",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Nami",
-              "games": 2,
               "rate": 100.0
             }
           ]

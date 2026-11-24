@@ -3,25 +3,30 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Sion",
-  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
+  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
   "mainLane": "JUNGLE",
   "players": 2,
-  "mainLaneGames": 72,
+  "mainLaneGames": 71,
   "mainLaneNext": [
     {
       "champion": "Diana",
       "games": 6,
-      "rate": 8.3
-    },
-    {
-      "champion": "Sylas",
-      "games": 4,
-      "rate": 5.6
+      "rate": 8.5
     },
     {
       "champion": "Viego",
       "games": 4,
       "rate": 5.6
+    },
+    {
+      "champion": "Pantheon",
+      "games": 3,
+      "rate": 4.2
+    },
+    {
+      "champion": "Sylas",
+      "games": 3,
+      "rate": 4.2
     },
     {
       "champion": "Chogath",
@@ -44,12 +49,12 @@
       "rate": 2.8
     },
     {
-      "champion": "Nocturne",
+      "champion": "JarvanIV",
       "games": 1,
       "rate": 1.4
     },
     {
-      "champion": "Pantheon",
+      "champion": "Nocturne",
       "games": 1,
       "rate": 1.4
     },
@@ -71,11 +76,11 @@
       ]
     },
     "MID": {
-      "games": 2,
+      "games": 1,
       "picks": [
         {
           "champion": "Sion",
-          "games": 2,
+          "games": 1,
           "rate": 100.0
         }
       ]
@@ -96,29 +101,45 @@
       ]
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Leona",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Nautilus",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "JUNGLE": {
       "players": 2,
-      "mainLaneGames": 72,
+      "mainLaneGames": 71,
       "mainLaneNext": [
         {
           "champion": "Diana",
           "games": 6,
-          "rate": 8.3
-        },
-        {
-          "champion": "Sylas",
-          "games": 4,
-          "rate": 5.6
+          "rate": 8.5
         },
         {
           "champion": "Viego",
           "games": 4,
           "rate": 5.6
+        },
+        {
+          "champion": "Pantheon",
+          "games": 3,
+          "rate": 4.2
+        },
+        {
+          "champion": "Sylas",
+          "games": 3,
+          "rate": 4.2
         },
         {
           "champion": "Chogath",
@@ -141,12 +162,12 @@
           "rate": 2.8
         },
         {
-          "champion": "Nocturne",
+          "champion": "JarvanIV",
           "games": 1,
           "rate": 1.4
         },
         {
-          "champion": "Pantheon",
+          "champion": "Nocturne",
           "games": 1,
           "rate": 1.4
         },
@@ -168,11 +189,11 @@
           ]
         },
         "MID": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
               "champion": "Sion",
-              "games": 2,
+              "games": 1,
               "rate": 100.0
             }
           ]
@@ -193,8 +214,19 @@
           ]
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
         }
       }
     },

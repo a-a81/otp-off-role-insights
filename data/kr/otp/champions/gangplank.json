@@ -3,10 +3,10 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gangplank",
-  "updatedAt": "2026-11-23T20:56:18.012382+00:00",
+  "updatedAt": "2026-11-24T21:34:23.227422+00:00",
   "mainLane": "TOP",
   "players": 5,
-  "mainLaneGames": 156,
+  "mainLaneGames": 157,
   "mainLaneNext": [
     {
       "champion": "Camille",
@@ -19,12 +19,17 @@
       "rate": 1.9
     },
     {
-      "champion": "Ornn",
+      "champion": "Renekton",
+      "games": 3,
+      "rate": 1.9
+    },
+    {
+      "champion": "Jax",
       "games": 2,
       "rate": 1.3
     },
     {
-      "champion": "Renekton",
+      "champion": "Ornn",
       "games": 2,
       "rate": 1.3
     },
@@ -39,17 +44,17 @@
       "rate": 0.6
     },
     {
-      "champion": "Jax",
-      "games": 1,
-      "rate": 0.6
-    },
-    {
       "champion": "Malphite",
       "games": 1,
       "rate": 0.6
     },
     {
       "champion": "Ryze",
+      "games": 1,
+      "rate": 0.6
+    },
+    {
+      "champion": "Yasuo",
       "games": 1,
       "rate": 0.6
     }
@@ -71,65 +76,64 @@
       ]
     },
     "MID": {
-      "games": 13,
+      "games": 14,
       "picks": [
         {
           "champion": "Gangplank",
-          "games": 9,
-          "rate": 69.2
+          "games": 10,
+          "rate": 71.4
         },
         {
           "champion": "Galio",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         },
         {
           "champion": "Renekton",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         },
         {
           "champion": "Vladimir",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         },
         {
           "champion": "Yasuo",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         }
       ]
     },
     "BOTTOM": {
-      "games": 1,
-      "picks": [
-        {
-          "champion": "Corki",
-          "games": 1,
-          "rate": 100.0
-        }
-      ]
+      "games": 0,
+      "picks": []
     },
     "UTILITY": {
       "games": 23,
       "picks": [
-        {
-          "champion": "Pantheon",
-          "games": 9,
-          "rate": 39.1
-        },
         {
           "champion": "Nautilus",
           "games": 8,
           "rate": 34.8
         },
         {
+          "champion": "Pantheon",
+          "games": 7,
+          "rate": 30.4
+        },
+        {
           "champion": "Leona",
-          "games": 4,
-          "rate": 17.4
+          "games": 5,
+          "rate": 21.7
         },
         {
           "champion": "Alistar",
+          "games": 1,
+          "rate": 4.3
+        },
+        {
+          "champion": "Amumu",
           "games": 1,
           "rate": 4.3
         },
@@ -144,7 +148,7 @@
   "byMainLane": {
     "TOP": {
       "players": 5,
-      "mainLaneGames": 156,
+      "mainLaneGames": 157,
       "mainLaneNext": [
         {
           "champion": "Camille",
@@ -157,12 +161,17 @@
           "rate": 1.9
         },
         {
-          "champion": "Ornn",
+          "champion": "Renekton",
+          "games": 3,
+          "rate": 1.9
+        },
+        {
+          "champion": "Jax",
           "games": 2,
           "rate": 1.3
         },
         {
-          "champion": "Renekton",
+          "champion": "Ornn",
           "games": 2,
           "rate": 1.3
         },
@@ -177,17 +186,17 @@
           "rate": 0.6
         },
         {
-          "champion": "Jax",
-          "games": 1,
-          "rate": 0.6
-        },
-        {
           "champion": "Malphite",
           "games": 1,
           "rate": 0.6
         },
         {
           "champion": "Ryze",
+          "games": 1,
+          "rate": 0.6
+        },
+        {
+          "champion": "Yasuo",
           "games": 1,
           "rate": 0.6
         }
@@ -209,65 +218,64 @@
           ]
         },
         "MID": {
-          "games": 13,
+          "games": 14,
           "picks": [
             {
               "champion": "Gangplank",
-              "games": 9,
-              "rate": 69.2
+              "games": 10,
+              "rate": 71.4
             },
             {
               "champion": "Galio",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             },
             {
               "champion": "Renekton",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             },
             {
               "champion": "Vladimir",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             },
             {
               "champion": "Yasuo",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             }
           ]
         },
         "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Corki",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         },
         "UTILITY": {
           "games": 23,
           "picks": [
-            {
-              "champion": "Pantheon",
-              "games": 9,
-              "rate": 39.1
-            },
             {
               "champion": "Nautilus",
               "games": 8,
               "rate": 34.8
             },
             {
+              "champion": "Pantheon",
+              "games": 7,
+              "rate": 30.4
+            },
+            {
               "champion": "Leona",
-              "games": 4,
-              "rate": 17.4
+              "games": 5,
+              "rate": 21.7
             },
             {
               "champion": "Alistar",
+              "games": 1,
+              "rate": 4.3
+            },
+            {
+              "champion": "Amumu",
               "games": 1,
               "rate": 4.3
             },

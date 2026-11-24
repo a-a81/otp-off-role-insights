@@ -3,20 +3,15 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Nocturne",
-  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
+  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
   "mainLane": "JUNGLE",
   "players": 4,
-  "mainLaneGames": 115,
+  "mainLaneGames": 116,
   "mainLaneNext": [
     {
       "champion": "Evelynn",
       "games": 4,
-      "rate": 3.5
-    },
-    {
-      "champion": "Diana",
-      "games": 2,
-      "rate": 1.7
+      "rate": 3.4
     },
     {
       "champion": "JarvanIV",
@@ -35,6 +30,11 @@
     },
     {
       "champion": "Chogath",
+      "games": 1,
+      "rate": 0.9
+    },
+    {
+      "champion": "Diana",
       "games": 1,
       "rate": 0.9
     },
@@ -151,37 +151,42 @@
       ]
     },
     "BOTTOM": {
-      "games": 1,
+      "games": 2,
       "picks": [
+        {
+          "champion": "Caitlyn",
+          "games": 1,
+          "rate": 50.0
+        },
         {
           "champion": "Zeri",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
         }
       ]
     },
     "UTILITY": {
-      "games": 8,
+      "games": 6,
       "picks": [
-        {
-          "champion": "Alistar",
-          "games": 3,
-          "rate": 37.5
-        },
         {
           "champion": "Lulu",
           "games": 2,
-          "rate": 25.0
+          "rate": 33.3
         },
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 25.0
+          "rate": 33.3
+        },
+        {
+          "champion": "Alistar",
+          "games": 1,
+          "rate": 16.7
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 12.5
+          "rate": 16.7
         }
       ]
     }
@@ -189,17 +194,12 @@
   "byMainLane": {
     "JUNGLE": {
       "players": 4,
-      "mainLaneGames": 115,
+      "mainLaneGames": 116,
       "mainLaneNext": [
         {
           "champion": "Evelynn",
           "games": 4,
-          "rate": 3.5
-        },
-        {
-          "champion": "Diana",
-          "games": 2,
-          "rate": 1.7
+          "rate": 3.4
         },
         {
           "champion": "JarvanIV",
@@ -218,6 +218,11 @@
         },
         {
           "champion": "Chogath",
+          "games": 1,
+          "rate": 0.9
+        },
+        {
+          "champion": "Diana",
           "games": 1,
           "rate": 0.9
         },
@@ -334,37 +339,42 @@
           ]
         },
         "BOTTOM": {
-          "games": 1,
+          "games": 2,
           "picks": [
+            {
+              "champion": "Caitlyn",
+              "games": 1,
+              "rate": 50.0
+            },
             {
               "champion": "Zeri",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
             }
           ]
         },
         "UTILITY": {
-          "games": 8,
+          "games": 6,
           "picks": [
-            {
-              "champion": "Alistar",
-              "games": 3,
-              "rate": 37.5
-            },
             {
               "champion": "Lulu",
               "games": 2,
-              "rate": 25.0
+              "rate": 33.3
             },
             {
               "champion": "Nautilus",
               "games": 2,
-              "rate": 25.0
+              "rate": 33.3
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 16.7
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 12.5
+              "rate": 16.7
             }
           ]
         }

@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gragas",
-  "updatedAt": "2026-11-23T20:50:23.008393+00:00",
+  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
   "mainLane": "TOP",
   "players": 2,
   "mainLaneGames": 60,
@@ -178,6 +178,99 @@
         }
       }
     },
+    "MID": {
+      "players": 2,
+      "mainLaneGames": 59,
+      "mainLaneNext": [
+        {
+          "champion": "Yone",
+          "games": 3,
+          "rate": 5.1
+        },
+        {
+          "champion": "Hwei",
+          "games": 2,
+          "rate": 3.4
+        },
+        {
+          "champion": "Ambessa",
+          "games": 1,
+          "rate": 1.7
+        },
+        {
+          "champion": "Orianna",
+          "games": 1,
+          "rate": 1.7
+        },
+        {
+          "champion": "Pantheon",
+          "games": 1,
+          "rate": 1.7
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 7,
+          "picks": [
+            {
+              "champion": "Gragas",
+              "games": 4,
+              "rate": 57.1
+            },
+            {
+              "champion": "DrMundo",
+              "games": 2,
+              "rate": 28.6
+            },
+            {
+              "champion": "Ambessa",
+              "games": 1,
+              "rate": 14.3
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Gragas",
+              "games": 5,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Jhin",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "Poppy",
+              "games": 3,
+              "rate": 50.0
+            },
+            {
+              "champion": "Pantheon",
+              "games": 2,
+              "rate": 33.3
+            },
+            {
+              "champion": "Blitzcrank",
+              "games": 1,
+              "rate": 16.7
+            }
+          ]
+        }
+      }
+    },
     "JUNGLE": {
       "players": 1,
       "mainLaneGames": 32,
@@ -219,63 +312,6 @@
               "champion": "Gragas",
               "games": 2,
               "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 30,
-      "mainLaneNext": [
-        {
-          "champion": "Orianna",
-          "games": 1,
-          "rate": 3.3
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "DrMundo",
-              "games": 2,
-              "rate": 50.0
-            },
-            {
-              "champion": "Gragas",
-              "games": 2,
-              "rate": 50.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Jhin",
-              "games": 2,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "Poppy",
-              "games": 3,
-              "rate": 75.0
-            },
-            {
-              "champion": "Blitzcrank",
-              "games": 1,
-              "rate": 25.0
             }
           ]
         }

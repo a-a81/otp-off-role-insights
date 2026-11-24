@@ -3,15 +3,20 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Singed",
-  "updatedAt": "2026-11-23T19:42:20.297456+00:00",
+  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
   "mainLane": "TOP",
   "players": 2,
-  "mainLaneGames": 71,
+  "mainLaneGames": 72,
   "mainLaneNext": [
     {
       "champion": "Sion",
       "games": 2,
       "rate": 2.8
+    },
+    {
+      "champion": "Karthus",
+      "games": 1,
+      "rate": 1.4
     },
     {
       "champion": "Warwick",
@@ -26,11 +31,11 @@
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 3,
+      "games": 2,
       "picks": [
         {
           "champion": "Karthus",
-          "games": 3,
+          "games": 2,
           "rate": 100.0
         }
       ]
@@ -56,12 +61,17 @@
       ]
     },
     "UTILITY": {
-      "games": 1,
+      "games": 2,
       "picks": [
         {
           "champion": "Bard",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
+        },
+        {
+          "champion": "Singed",
+          "games": 1,
+          "rate": 50.0
         }
       ]
     }
@@ -69,12 +79,17 @@
   "byMainLane": {
     "TOP": {
       "players": 2,
-      "mainLaneGames": 71,
+      "mainLaneGames": 72,
       "mainLaneNext": [
         {
           "champion": "Sion",
           "games": 2,
           "rate": 2.8
+        },
+        {
+          "champion": "Karthus",
+          "games": 1,
+          "rate": 1.4
         },
         {
           "champion": "Warwick",
@@ -89,11 +104,11 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Karthus",
-              "games": 3,
+              "games": 2,
               "rate": 100.0
             }
           ]
@@ -119,12 +134,17 @@
           ]
         },
         "UTILITY": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Bard",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
+            },
+            {
+              "champion": "Singed",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         }
