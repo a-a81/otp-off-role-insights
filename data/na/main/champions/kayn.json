@@ -3,48 +3,43 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Kayn",
-  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
+  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
   "mainLane": "JUNGLE",
   "players": 5,
-  "mainLaneGames": 172,
+  "mainLaneGames": 173,
   "mainLaneNext": [
+    {
+      "champion": "RekSai",
+      "games": 10,
+      "rate": 5.8
+    },
     {
       "champion": "Graves",
       "games": 9,
       "rate": 5.2
     },
     {
-      "champion": "RekSai",
-      "games": 7,
-      "rate": 4.1
-    },
-    {
-      "champion": "FiddleSticks",
-      "games": 6,
-      "rate": 3.5
-    },
-    {
-      "champion": "Viego",
+      "champion": "Camille",
       "games": 6,
       "rate": 3.5
     },
     {
       "champion": "Sylas",
-      "games": 5,
-      "rate": 2.9
+      "games": 6,
+      "rate": 3.5
     },
     {
-      "champion": "Elise",
+      "champion": "FiddleSticks",
       "games": 4,
       "rate": 2.3
     },
     {
-      "champion": "Camille",
-      "games": 3,
-      "rate": 1.7
+      "champion": "Viego",
+      "games": 4,
+      "rate": 2.3
     },
     {
-      "champion": "Ekko",
+      "champion": "Elise",
       "games": 3,
       "rate": 1.7
     },
@@ -59,6 +54,11 @@
       "rate": 1.7
     },
     {
+      "champion": "Nocturne",
+      "games": 3,
+      "rate": 1.7
+    },
+    {
       "champion": "Taliyah",
       "games": 3,
       "rate": 1.7
@@ -69,14 +69,19 @@
       "rate": 1.2
     },
     {
-      "champion": "Khazix",
+      "champion": "Ekko",
       "games": 2,
       "rate": 1.2
     },
     {
       "champion": "JarvanIV",
-      "games": 1,
-      "rate": 0.6
+      "games": 2,
+      "rate": 1.2
+    },
+    {
+      "champion": "Khazix",
+      "games": 2,
+      "rate": 1.2
     },
     {
       "champion": "Jayce",
@@ -99,11 +104,6 @@
       "rate": 0.6
     },
     {
-      "champion": "Nocturne",
-      "games": 1,
-      "rate": 0.6
-    },
-    {
       "champion": "Talon",
       "games": 1,
       "rate": 0.6
@@ -116,72 +116,62 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 6,
+      "games": 7,
       "picks": [
         {
           "champion": "Ornn",
           "games": 2,
-          "rate": 33.3
+          "rate": 28.6
         },
         {
           "champion": "Sion",
           "games": 2,
+          "rate": 28.6
+        },
+        {
+          "champion": "Brand",
+          "games": 1,
+          "rate": 14.3
+        },
+        {
+          "champion": "Darius",
+          "games": 1,
+          "rate": 14.3
+        },
+        {
+          "champion": "Sett",
+          "games": 1,
+          "rate": 14.3
+        }
+      ]
+    },
+    "MID": {
+      "games": 12,
+      "picks": [
+        {
+          "champion": "Syndra",
+          "games": 5,
+          "rate": 41.7
+        },
+        {
+          "champion": "Leblanc",
+          "games": 4,
           "rate": 33.3
         },
         {
           "champion": "Darius",
           "games": 1,
-          "rate": 16.7
-        },
-        {
-          "champion": "Sett",
-          "games": 1,
-          "rate": 16.7
-        }
-      ]
-    },
-    "MID": {
-      "games": 14,
-      "picks": [
-        {
-          "champion": "Syndra",
-          "games": 5,
-          "rate": 35.7
-        },
-        {
-          "champion": "Leblanc",
-          "games": 3,
-          "rate": 21.4
-        },
-        {
-          "champion": "Camille",
-          "games": 1,
-          "rate": 7.1
-        },
-        {
-          "champion": "Darius",
-          "games": 1,
-          "rate": 7.1
+          "rate": 8.3
         },
         {
           "champion": "Galio",
           "games": 1,
-          "rate": 7.1
-        },
-        {
-          "champion": "Gwen",
-          "games": 1,
-          "rate": 7.1
+          "rate": 8.3
         },
         {
           "champion": "Locke",
           "games": 1,
-          "rate": 7.1
-        },
-        {
-          "champion": "TwistedFate",
-          "games": 1,
-          "rate": 7.1
+          "rate": 8.3
         }
       ]
     },
@@ -206,22 +196,17 @@
       ]
     },
     "UTILITY": {
-      "games": 3,
+      "games": 2,
       "picks": [
         {
           "champion": "Alistar",
           "games": 1,
-          "rate": 33.3
+          "rate": 50.0
         },
         {
           "champion": "Brand",
           "games": 1,
-          "rate": 33.3
-        },
-        {
-          "champion": "Galio",
-          "games": 1,
-          "rate": 33.3
+          "rate": 50.0
         }
       ]
     }
@@ -229,45 +214,40 @@
   "byMainLane": {
     "JUNGLE": {
       "players": 5,
-      "mainLaneGames": 172,
+      "mainLaneGames": 173,
       "mainLaneNext": [
+        {
+          "champion": "RekSai",
+          "games": 10,
+          "rate": 5.8
+        },
         {
           "champion": "Graves",
           "games": 9,
           "rate": 5.2
         },
         {
-          "champion": "RekSai",
-          "games": 7,
-          "rate": 4.1
-        },
-        {
-          "champion": "FiddleSticks",
-          "games": 6,
-          "rate": 3.5
-        },
-        {
-          "champion": "Viego",
+          "champion": "Camille",
           "games": 6,
           "rate": 3.5
         },
         {
           "champion": "Sylas",
-          "games": 5,
-          "rate": 2.9
+          "games": 6,
+          "rate": 3.5
         },
         {
-          "champion": "Elise",
+          "champion": "FiddleSticks",
           "games": 4,
           "rate": 2.3
         },
         {
-          "champion": "Camille",
-          "games": 3,
-          "rate": 1.7
+          "champion": "Viego",
+          "games": 4,
+          "rate": 2.3
         },
         {
-          "champion": "Ekko",
+          "champion": "Elise",
           "games": 3,
           "rate": 1.7
         },
@@ -282,6 +262,11 @@
           "rate": 1.7
         },
         {
+          "champion": "Nocturne",
+          "games": 3,
+          "rate": 1.7
+        },
+        {
           "champion": "Taliyah",
           "games": 3,
           "rate": 1.7
@@ -292,14 +277,19 @@
           "rate": 1.2
         },
         {
-          "champion": "Khazix",
+          "champion": "Ekko",
           "games": 2,
           "rate": 1.2
         },
         {
           "champion": "JarvanIV",
-          "games": 1,
-          "rate": 0.6
+          "games": 2,
+          "rate": 1.2
+        },
+        {
+          "champion": "Khazix",
+          "games": 2,
+          "rate": 1.2
         },
         {
           "champion": "Jayce",
@@ -322,11 +312,6 @@
           "rate": 0.6
         },
         {
-          "champion": "Nocturne",
-          "games": 1,
-          "rate": 0.6
-        },
-        {
           "champion": "Talon",
           "games": 1,
           "rate": 0.6
@@ -339,72 +324,62 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 6,
+          "games": 7,
           "picks": [
             {
               "champion": "Ornn",
               "games": 2,
-              "rate": 33.3
+              "rate": 28.6
             },
             {
               "champion": "Sion",
               "games": 2,
+              "rate": 28.6
+            },
+            {
+              "champion": "Brand",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Darius",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Sett",
+              "games": 1,
+              "rate": 14.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 12,
+          "picks": [
+            {
+              "champion": "Syndra",
+              "games": 5,
+              "rate": 41.7
+            },
+            {
+              "champion": "Leblanc",
+              "games": 4,
               "rate": 33.3
             },
             {
               "champion": "Darius",
               "games": 1,
-              "rate": 16.7
-            },
-            {
-              "champion": "Sett",
-              "games": 1,
-              "rate": 16.7
-            }
-          ]
-        },
-        "MID": {
-          "games": 14,
-          "picks": [
-            {
-              "champion": "Syndra",
-              "games": 5,
-              "rate": 35.7
-            },
-            {
-              "champion": "Leblanc",
-              "games": 3,
-              "rate": 21.4
-            },
-            {
-              "champion": "Camille",
-              "games": 1,
-              "rate": 7.1
-            },
-            {
-              "champion": "Darius",
-              "games": 1,
-              "rate": 7.1
+              "rate": 8.3
             },
             {
               "champion": "Galio",
               "games": 1,
-              "rate": 7.1
-            },
-            {
-              "champion": "Gwen",
-              "games": 1,
-              "rate": 7.1
+              "rate": 8.3
             },
             {
               "champion": "Locke",
               "games": 1,
-              "rate": 7.1
-            },
-            {
-              "champion": "TwistedFate",
-              "games": 1,
-              "rate": 7.1
+              "rate": 8.3
             }
           ]
         },
@@ -429,22 +404,17 @@
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Alistar",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             },
             {
               "champion": "Brand",
               "games": 1,
-              "rate": 33.3
-            },
-            {
-              "champion": "Galio",
-              "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             }
           ]
         }

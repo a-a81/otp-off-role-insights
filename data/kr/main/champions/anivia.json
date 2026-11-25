@@ -3,7 +3,7 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Anivia",
-  "updatedAt": "2026-11-24T21:34:23.227422+00:00",
+  "updatedAt": "2026-11-25T21:30:23.803413+00:00",
   "mainLane": "MID",
   "players": 5,
   "mainLaneGames": 112,
@@ -483,39 +483,18 @@
         }
       }
     },
-    "UTILITY": {
+    "BOTTOM": {
       "players": 1,
-      "mainLaneGames": 20,
-      "mainLaneNext": [
-        {
-          "champion": "Lulu",
-          "games": 2,
-          "rate": 10.0
-        },
-        {
-          "champion": "Galio",
-          "games": 1,
-          "rate": 5.0
-        },
-        {
-          "champion": "Locke",
-          "games": 1,
-          "rate": 5.0
-        }
-      ],
+      "mainLaneGames": 18,
+      "mainLaneNext": [],
       "offLanes": {
         "TOP": {
-          "games": 2,
+          "games": 17,
           "picks": [
             {
               "champion": "Anivia",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Nasus",
-              "games": 1,
-              "rate": 50.0
+              "games": 17,
+              "rate": 100.0
             }
           ]
         },
@@ -524,46 +503,15 @@
           "picks": []
         },
         "MID": {
-          "games": 16,
-          "picks": [
-            {
-              "champion": "Anivia",
-              "games": 11,
-              "rate": 68.8
-            },
-            {
-              "champion": "Galio",
-              "games": 1,
-              "rate": 6.2
-            },
-            {
-              "champion": "Kayle",
-              "games": 1,
-              "rate": 6.2
-            },
-            {
-              "champion": "Locke",
-              "games": 1,
-              "rate": 6.2
-            },
-            {
-              "champion": "Malzahar",
-              "games": 1,
-              "rate": 6.2
-            },
-            {
-              "champion": "Vex",
-              "games": 1,
-              "rate": 6.2
-            }
-          ]
+          "games": 0,
+          "picks": []
         },
-        "BOTTOM": {
-          "games": 2,
+        "UTILITY": {
+          "games": 5,
           "picks": [
             {
               "champion": "Anivia",
-              "games": 2,
+              "games": 5,
               "rate": 100.0
             }
           ]

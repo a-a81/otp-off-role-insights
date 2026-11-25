@@ -3,75 +3,183 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zyra",
-  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
-  "mainLane": "JUNGLE",
+  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "mainLane": "BOTTOM",
   "players": 1,
   "mainLaneGames": 27,
   "mainLaneNext": [
     {
-      "champion": "Belveth",
-      "games": 3,
-      "rate": 11.1
-    },
-    {
-      "champion": "Graves",
+      "champion": "Caitlyn",
       "games": 2,
       "rate": 7.4
     },
     {
-      "champion": "Diana",
+      "champion": "Senna",
+      "games": 1,
+      "rate": 3.7
+    },
+    {
+      "champion": "Varus",
+      "games": 1,
+      "rate": 3.7
+    },
+    {
+      "champion": "Xerath",
+      "games": 1,
+      "rate": 3.7
+    },
+    {
+      "champion": "Ziggs",
       "games": 1,
       "rate": 3.7
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 1,
+      "games": 4,
       "picks": [
         {
-          "champion": "Ornn",
+          "champion": "Jax",
+          "games": 3,
+          "rate": 75.0
+        },
+        {
+          "champion": "TwistedFate",
           "games": 1,
-          "rate": 100.0
+          "rate": 25.0
         }
       ]
     },
-    "MID": {
+    "JUNGLE": {
       "games": 3,
       "picks": [
         {
-          "champion": "Talon",
+          "champion": "JarvanIV",
           "games": 2,
           "rate": 66.7
         },
         {
-          "champion": "Cassiopeia",
+          "champion": "Malphite",
           "games": 1,
           "rate": 33.3
         }
       ]
     },
-    "BOTTOM": {
-      "games": 5,
+    "MID": {
+      "games": 4,
       "picks": [
         {
           "champion": "Zyra",
-          "games": 5,
-          "rate": 100.0
+          "games": 3,
+          "rate": 75.0
+        },
+        {
+          "champion": "Xerath",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     },
     "UTILITY": {
-      "games": 1,
+      "games": 2,
       "picks": [
         {
-          "champion": "Karma",
-          "games": 1,
+          "champion": "Nautilus",
+          "games": 2,
           "rate": 100.0
         }
       ]
     }
   },
   "byMainLane": {
+    "BOTTOM": {
+      "players": 1,
+      "mainLaneGames": 27,
+      "mainLaneNext": [
+        {
+          "champion": "Caitlyn",
+          "games": 2,
+          "rate": 7.4
+        },
+        {
+          "champion": "Senna",
+          "games": 1,
+          "rate": 3.7
+        },
+        {
+          "champion": "Varus",
+          "games": 1,
+          "rate": 3.7
+        },
+        {
+          "champion": "Xerath",
+          "games": 1,
+          "rate": 3.7
+        },
+        {
+          "champion": "Ziggs",
+          "games": 1,
+          "rate": 3.7
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Jax",
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "TwistedFate",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "JarvanIV",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Zyra",
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "Xerath",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
     "JUNGLE": {
       "players": 1,
       "mainLaneGames": 27,
@@ -134,104 +242,6 @@
             {
               "champion": "Karma",
               "games": 1,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "BOTTOM": {
-      "players": 1,
-      "mainLaneGames": 25,
-      "mainLaneNext": [
-        {
-          "champion": "Caitlyn",
-          "games": 2,
-          "rate": 8.0
-        },
-        {
-          "champion": "Senna",
-          "games": 1,
-          "rate": 4.0
-        },
-        {
-          "champion": "Varus",
-          "games": 1,
-          "rate": 4.0
-        },
-        {
-          "champion": "Xerath",
-          "games": 1,
-          "rate": 4.0
-        },
-        {
-          "champion": "Ziggs",
-          "games": 1,
-          "rate": 4.0
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Jax",
-              "games": 3,
-              "rate": 60.0
-            },
-            {
-              "champion": "Garen",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "TwistedFate",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "JarvanIV",
-              "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 33.3
-            }
-          ]
-        },
-        "MID": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Zyra",
-              "games": 3,
-              "rate": 60.0
-            },
-            {
-              "champion": "TwistedFate",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Xerath",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Nautilus",
-              "games": 2,
               "rate": 100.0
             }
           ]

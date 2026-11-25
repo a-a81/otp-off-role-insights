@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Taliyah",
-  "updatedAt": "2026-11-24T21:34:25.850745+00:00",
+  "updatedAt": "2026-11-25T21:30:27.466725+00:00",
   "mainLane": "JUNGLE",
   "players": 6,
   "mainLaneGames": 201,
@@ -261,93 +261,103 @@
       }
     },
     "MID": {
-      "players": 4,
-      "mainLaneGames": 95,
+      "players": 5,
+      "mainLaneGames": 124,
       "mainLaneNext": [
         {
           "champion": "Akali",
           "games": 3,
-          "rate": 3.2
+          "rate": 2.4
+        },
+        {
+          "champion": "Galio",
+          "games": 3,
+          "rate": 2.4
+        },
+        {
+          "champion": "Orianna",
+          "games": 3,
+          "rate": 2.4
         },
         {
           "champion": "Yasuo",
           "games": 3,
-          "rate": 3.2
+          "rate": 2.4
         },
         {
           "champion": "Ryze",
           "games": 2,
-          "rate": 2.1
+          "rate": 1.6
+        },
+        {
+          "champion": "Aurora",
+          "games": 1,
+          "rate": 0.8
+        },
+        {
+          "champion": "Hwei",
+          "games": 1,
+          "rate": 0.8
         },
         {
           "champion": "Vex",
-          "games": 2,
-          "rate": 2.1
-        },
-        {
-          "champion": "Galio",
           "games": 1,
-          "rate": 1.1
-        },
-        {
-          "champion": "Orianna",
-          "games": 1,
-          "rate": 1.1
+          "rate": 0.8
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 10,
+          "games": 9,
           "picks": [
             {
               "champion": "Taliyah",
               "games": 5,
-              "rate": 50.0
+              "rate": 55.6
             },
             {
               "champion": "Akali",
               "games": 2,
-              "rate": 20.0
-            },
-            {
-              "champion": "DrMundo",
-              "games": 1,
-              "rate": 10.0
+              "rate": 22.2
             },
             {
               "champion": "Pantheon",
               "games": 1,
-              "rate": 10.0
+              "rate": 11.1
             },
             {
               "champion": "Yone",
               "games": 1,
-              "rate": 10.0
+              "rate": 11.1
             }
           ]
         },
         "JUNGLE": {
-          "games": 26,
+          "games": 36,
           "picks": [
             {
               "champion": "Taliyah",
-              "games": 23,
-              "rate": 88.5
+              "games": 32,
+              "rate": 88.9
             },
             {
               "champion": "Chogath",
               "games": 1,
-              "rate": 3.8
+              "rate": 2.8
             },
             {
               "champion": "JarvanIV",
               "games": 1,
-              "rate": 3.8
+              "rate": 2.8
             },
             {
               "champion": "Quinn",
               "games": 1,
-              "rate": 3.8
+              "rate": 2.8
+            },
+            {
+              "champion": "Vi",
+              "games": 1,
+              "rate": 2.8
             }
           ]
         },
@@ -362,17 +372,22 @@
           ]
         },
         "UTILITY": {
-          "games": 8,
+          "games": 10,
           "picks": [
             {
               "champion": "Taliyah",
-              "games": 7,
-              "rate": 87.5
+              "games": 8,
+              "rate": 80.0
+            },
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 10.0
             },
             {
               "champion": "Rell",
               "games": 1,
-              "rate": 12.5
+              "rate": 10.0
             }
           ]
         }

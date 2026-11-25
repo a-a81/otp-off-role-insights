@@ -3,20 +3,15 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zed",
-  "updatedAt": "2026-11-24T21:34:23.227422+00:00",
+  "updatedAt": "2026-11-25T21:30:23.803413+00:00",
   "mainLane": "MID",
   "players": 7,
-  "mainLaneGames": 189,
+  "mainLaneGames": 185,
   "mainLaneNext": [
     {
       "champion": "Akali",
-      "games": 9,
-      "rate": 4.8
-    },
-    {
-      "champion": "Locke",
-      "games": 3,
-      "rate": 1.6
+      "games": 8,
+      "rate": 4.3
     },
     {
       "champion": "Yone",
@@ -24,7 +19,12 @@
       "rate": 1.6
     },
     {
-      "champion": "Talon",
+      "champion": "Locke",
+      "games": 2,
+      "rate": 1.1
+    },
+    {
+      "champion": "Viktor",
       "games": 2,
       "rate": 1.1
     },
@@ -44,12 +44,12 @@
       "rate": 0.5
     },
     {
-      "champion": "TwistedFate",
+      "champion": "Talon",
       "games": 1,
       "rate": 0.5
     },
     {
-      "champion": "Viktor",
+      "champion": "TwistedFate",
       "games": 1,
       "rate": 0.5
     },
@@ -61,77 +61,82 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 39,
+      "games": 42,
       "picks": [
         {
           "champion": "Zed",
-          "games": 31,
-          "rate": 79.5
+          "games": 33,
+          "rate": 78.6
+        },
+        {
+          "champion": "Camille",
+          "games": 2,
+          "rate": 4.8
         },
         {
           "champion": "Malphite",
           "games": 2,
-          "rate": 5.1
+          "rate": 4.8
         },
         {
           "champion": "Nasus",
           "games": 2,
-          "rate": 5.1
-        },
-        {
-          "champion": "Camille",
-          "games": 1,
-          "rate": 2.6
+          "rate": 4.8
         },
         {
           "champion": "DrMundo",
           "games": 1,
-          "rate": 2.6
+          "rate": 2.4
         },
         {
           "champion": "Kled",
           "games": 1,
-          "rate": 2.6
+          "rate": 2.4
         },
         {
           "champion": "Pantheon",
           "games": 1,
-          "rate": 2.6
+          "rate": 2.4
         }
       ]
     },
     "JUNGLE": {
-      "games": 6,
+      "games": 5,
       "picks": [
         {
           "champion": "Zed",
-          "games": 6,
+          "games": 5,
           "rate": 100.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 13,
+      "games": 14,
       "picks": [
         {
           "champion": "Viktor",
           "games": 5,
-          "rate": 38.5
+          "rate": 35.7
         },
         {
           "champion": "Zed",
           "games": 5,
-          "rate": 38.5
+          "rate": 35.7
         },
         {
           "champion": "Ezreal",
           "games": 2,
-          "rate": 15.4
+          "rate": 14.3
+        },
+        {
+          "champion": "Corki",
+          "games": 1,
+          "rate": 7.1
         },
         {
           "champion": "Sylas",
           "games": 1,
-          "rate": 7.7
+          "rate": 7.1
         }
       ]
     },
@@ -147,6 +152,11 @@
           "champion": "Nautilus",
           "games": 4,
           "rate": 13.3
+        },
+        {
+          "champion": "Zed",
+          "games": 3,
+          "rate": 10.0
         },
         {
           "champion": "Alistar",
@@ -165,11 +175,6 @@
         },
         {
           "champion": "Neeko",
-          "games": 2,
-          "rate": 6.7
-        },
-        {
-          "champion": "Zed",
           "games": 2,
           "rate": 6.7
         },
@@ -199,11 +204,6 @@
           "rate": 3.3
         },
         {
-          "champion": "Thresh",
-          "games": 1,
-          "rate": 3.3
-        },
-        {
           "champion": "Yuumi",
           "games": 1,
           "rate": 3.3
@@ -214,17 +214,12 @@
   "byMainLane": {
     "MID": {
       "players": 7,
-      "mainLaneGames": 189,
+      "mainLaneGames": 185,
       "mainLaneNext": [
         {
           "champion": "Akali",
-          "games": 9,
-          "rate": 4.8
-        },
-        {
-          "champion": "Locke",
-          "games": 3,
-          "rate": 1.6
+          "games": 8,
+          "rate": 4.3
         },
         {
           "champion": "Yone",
@@ -232,7 +227,12 @@
           "rate": 1.6
         },
         {
-          "champion": "Talon",
+          "champion": "Locke",
+          "games": 2,
+          "rate": 1.1
+        },
+        {
+          "champion": "Viktor",
           "games": 2,
           "rate": 1.1
         },
@@ -252,12 +252,12 @@
           "rate": 0.5
         },
         {
-          "champion": "TwistedFate",
+          "champion": "Talon",
           "games": 1,
           "rate": 0.5
         },
         {
-          "champion": "Viktor",
+          "champion": "TwistedFate",
           "games": 1,
           "rate": 0.5
         },
@@ -269,77 +269,82 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 39,
+          "games": 42,
           "picks": [
             {
               "champion": "Zed",
-              "games": 31,
-              "rate": 79.5
+              "games": 33,
+              "rate": 78.6
+            },
+            {
+              "champion": "Camille",
+              "games": 2,
+              "rate": 4.8
             },
             {
               "champion": "Malphite",
               "games": 2,
-              "rate": 5.1
+              "rate": 4.8
             },
             {
               "champion": "Nasus",
               "games": 2,
-              "rate": 5.1
-            },
-            {
-              "champion": "Camille",
-              "games": 1,
-              "rate": 2.6
+              "rate": 4.8
             },
             {
               "champion": "DrMundo",
               "games": 1,
-              "rate": 2.6
+              "rate": 2.4
             },
             {
               "champion": "Kled",
               "games": 1,
-              "rate": 2.6
+              "rate": 2.4
             },
             {
               "champion": "Pantheon",
               "games": 1,
-              "rate": 2.6
+              "rate": 2.4
             }
           ]
         },
         "JUNGLE": {
-          "games": 6,
+          "games": 5,
           "picks": [
             {
               "champion": "Zed",
-              "games": 6,
+              "games": 5,
               "rate": 100.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 13,
+          "games": 14,
           "picks": [
             {
               "champion": "Viktor",
               "games": 5,
-              "rate": 38.5
+              "rate": 35.7
             },
             {
               "champion": "Zed",
               "games": 5,
-              "rate": 38.5
+              "rate": 35.7
             },
             {
               "champion": "Ezreal",
               "games": 2,
-              "rate": 15.4
+              "rate": 14.3
+            },
+            {
+              "champion": "Corki",
+              "games": 1,
+              "rate": 7.1
             },
             {
               "champion": "Sylas",
               "games": 1,
-              "rate": 7.7
+              "rate": 7.1
             }
           ]
         },
@@ -355,6 +360,11 @@
               "champion": "Nautilus",
               "games": 4,
               "rate": 13.3
+            },
+            {
+              "champion": "Zed",
+              "games": 3,
+              "rate": 10.0
             },
             {
               "champion": "Alistar",
@@ -373,11 +383,6 @@
             },
             {
               "champion": "Neeko",
-              "games": 2,
-              "rate": 6.7
-            },
-            {
-              "champion": "Zed",
               "games": 2,
               "rate": 6.7
             },
@@ -407,11 +412,6 @@
               "rate": 3.3
             },
             {
-              "champion": "Thresh",
-              "games": 1,
-              "rate": 3.3
-            },
-            {
               "champion": "Yuumi",
               "games": 1,
               "rate": 3.3
@@ -422,12 +422,12 @@
     },
     "JUNGLE": {
       "players": 1,
-      "mainLaneGames": 37,
+      "mainLaneGames": 38,
       "mainLaneNext": [
         {
           "champion": "Lillia",
-          "games": 5,
-          "rate": 13.5
+          "games": 2,
+          "rate": 5.3
         }
       ],
       "offLanes": {
@@ -436,17 +436,17 @@
           "picks": []
         },
         "MID": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Ekko",
-              "games": 2,
-              "rate": 66.7
+              "games": 1,
+              "rate": 50.0
             },
             {
               "champion": "Zed",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             }
           ]
         },

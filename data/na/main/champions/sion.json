@@ -3,79 +3,69 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Sion",
-  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
-  "mainLane": "JUNGLE",
+  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "mainLane": "TOP",
   "players": 2,
-  "mainLaneGames": 71,
+  "mainLaneGames": 70,
   "mainLaneNext": [
     {
-      "champion": "Diana",
-      "games": 6,
-      "rate": 8.5
-    },
-    {
-      "champion": "Viego",
-      "games": 4,
-      "rate": 5.6
-    },
-    {
-      "champion": "Pantheon",
+      "champion": "Ornn",
       "games": 3,
-      "rate": 4.2
+      "rate": 4.3
     },
     {
-      "champion": "Sylas",
-      "games": 3,
-      "rate": 4.2
+      "champion": "Ambessa",
+      "games": 2,
+      "rate": 2.9
     },
     {
       "champion": "Chogath",
       "games": 2,
-      "rate": 2.8
+      "rate": 2.9
     },
     {
-      "champion": "Kindred",
+      "champion": "KSante",
       "games": 2,
-      "rate": 2.8
+      "rate": 2.9
     },
     {
-      "champion": "Naafiri",
+      "champion": "Malphite",
       "games": 2,
-      "rate": 2.8
+      "rate": 2.9
     },
     {
-      "champion": "Vi",
+      "champion": "Pantheon",
       "games": 2,
-      "rate": 2.8
+      "rate": 2.9
     },
     {
-      "champion": "JarvanIV",
+      "champion": "Trundle",
+      "games": 2,
+      "rate": 2.9
+    },
+    {
+      "champion": "Jax",
       "games": 1,
       "rate": 1.4
     },
     {
-      "champion": "Nocturne",
+      "champion": "Renekton",
       "games": 1,
       "rate": 1.4
     },
     {
-      "champion": "Shyvana",
+      "champion": "Rumble",
+      "games": 1,
+      "rate": 1.4
+    },
+    {
+      "champion": "Singed",
       "games": 1,
       "rate": 1.4
     }
   ],
   "offLanes": {
-    "TOP": {
-      "games": 1,
-      "picks": [
-        {
-          "champion": "Chogath",
-          "games": 1,
-          "rate": 100.0
-        }
-      ]
-    },
-    "MID": {
+    "JUNGLE": {
       "games": 1,
       "picks": [
         {
@@ -85,154 +75,60 @@
         }
       ]
     },
-    "BOTTOM": {
-      "games": 5,
+    "MID": {
+      "games": 4,
       "picks": [
         {
-          "champion": "Xerath",
-          "games": 4,
-          "rate": 80.0
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 25.0
         },
         {
-          "champion": "Ezreal",
+          "champion": "KSante",
           "games": 1,
-          "rate": 20.0
+          "rate": 25.0
+        },
+        {
+          "champion": "Ornn",
+          "games": 1,
+          "rate": 25.0
+        },
+        {
+          "champion": "Sejuani",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     },
+    "BOTTOM": {
+      "games": 0,
+      "picks": []
+    },
     "UTILITY": {
-      "games": 2,
+      "games": 5,
       "picks": [
+        {
+          "champion": "Nautilus",
+          "games": 3,
+          "rate": 60.0
+        },
+        {
+          "champion": "Braum",
+          "games": 1,
+          "rate": 20.0
+        },
         {
           "champion": "Leona",
           "games": 1,
-          "rate": 50.0
-        },
-        {
-          "champion": "Nautilus",
-          "games": 1,
-          "rate": 50.0
+          "rate": 20.0
         }
       ]
     }
   },
   "byMainLane": {
-    "JUNGLE": {
-      "players": 2,
-      "mainLaneGames": 71,
-      "mainLaneNext": [
-        {
-          "champion": "Diana",
-          "games": 6,
-          "rate": 8.5
-        },
-        {
-          "champion": "Viego",
-          "games": 4,
-          "rate": 5.6
-        },
-        {
-          "champion": "Pantheon",
-          "games": 3,
-          "rate": 4.2
-        },
-        {
-          "champion": "Sylas",
-          "games": 3,
-          "rate": 4.2
-        },
-        {
-          "champion": "Chogath",
-          "games": 2,
-          "rate": 2.8
-        },
-        {
-          "champion": "Kindred",
-          "games": 2,
-          "rate": 2.8
-        },
-        {
-          "champion": "Naafiri",
-          "games": 2,
-          "rate": 2.8
-        },
-        {
-          "champion": "Vi",
-          "games": 2,
-          "rate": 2.8
-        },
-        {
-          "champion": "JarvanIV",
-          "games": 1,
-          "rate": 1.4
-        },
-        {
-          "champion": "Nocturne",
-          "games": 1,
-          "rate": 1.4
-        },
-        {
-          "champion": "Shyvana",
-          "games": 1,
-          "rate": 1.4
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Chogath",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Sion",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Xerath",
-              "games": 4,
-              "rate": 80.0
-            },
-            {
-              "champion": "Ezreal",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Leona",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Nautilus",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        }
-      }
-    },
     "TOP": {
       "players": 2,
-      "mainLaneGames": 69,
+      "mainLaneGames": 70,
       "mainLaneNext": [
         {
           "champion": "Ornn",
@@ -292,48 +188,43 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "MID": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Chogath",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "KSante",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Ornn",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Sejuani",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Sion",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "BOTTOM": {
           "games": 1,
           "picks": [
             {
-              "champion": "Swain",
+              "champion": "Sion",
               "games": 1,
               "rate": 100.0
             }
           ]
+        },
+        "MID": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Chogath",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "KSante",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Ornn",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Sejuani",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
         },
         "UTILITY": {
           "games": 5,
@@ -352,6 +243,66 @@
               "champion": "Leona",
               "games": 1,
               "rate": 20.0
+            }
+          ]
+        }
+      }
+    },
+    "JUNGLE": {
+      "players": 1,
+      "mainLaneGames": 38,
+      "mainLaneNext": [
+        {
+          "champion": "Pantheon",
+          "games": 5,
+          "rate": 13.2
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 3,
+          "rate": 7.9
+        },
+        {
+          "champion": "Viego",
+          "games": 3,
+          "rate": 7.9
+        },
+        {
+          "champion": "Naafiri",
+          "games": 2,
+          "rate": 5.3
+        },
+        {
+          "champion": "Sylas",
+          "games": 1,
+          "rate": 2.6
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 0,
+          "picks": []
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         }

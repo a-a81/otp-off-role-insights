@@ -3,23 +3,28 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rakan",
-  "updatedAt": "2026-11-24T21:34:23.227422+00:00",
+  "updatedAt": "2026-11-25T21:30:23.803413+00:00",
   "mainLane": "UTILITY",
   "players": 3,
-  "mainLaneGames": 112,
+  "mainLaneGames": 110,
   "mainLaneNext": [
-    {
-      "champion": "Leona",
-      "games": 9,
-      "rate": 8.0
-    },
     {
       "champion": "Seraphine",
       "games": 9,
-      "rate": 8.0
+      "rate": 8.2
     },
     {
-      "champion": "Nautilus",
+      "champion": "Leona",
+      "games": 7,
+      "rate": 6.4
+    },
+    {
+      "champion": "Neeko",
+      "games": 4,
+      "rate": 3.6
+    },
+    {
+      "champion": "Karma",
       "games": 3,
       "rate": 2.7
     },
@@ -34,32 +39,22 @@
       "rate": 1.8
     },
     {
-      "champion": "Galio",
-      "games": 2,
-      "rate": 1.8
-    },
-    {
-      "champion": "Karma",
-      "games": 2,
-      "rate": 1.8
-    },
-    {
-      "champion": "Neeko",
-      "games": 2,
-      "rate": 1.8
-    },
-    {
-      "champion": "Renata",
-      "games": 2,
-      "rate": 1.8
-    },
-    {
-      "champion": "Alistar",
-      "games": 1,
-      "rate": 0.9
-    },
-    {
       "champion": "Lulu",
+      "games": 2,
+      "rate": 1.8
+    },
+    {
+      "champion": "Nautilus",
+      "games": 2,
+      "rate": 1.8
+    },
+    {
+      "champion": "Rell",
+      "games": 2,
+      "rate": 1.8
+    },
+    {
+      "champion": "Galio",
       "games": 1,
       "rate": 0.9
     },
@@ -74,7 +69,7 @@
       "rate": 0.9
     },
     {
-      "champion": "Rell",
+      "champion": "Renata",
       "games": 1,
       "rate": 0.9
     },
@@ -100,32 +95,42 @@
       "picks": []
     },
     "MID": {
-      "games": 3,
+      "games": 4,
       "picks": [
         {
           "champion": "DrMundo",
           "games": 2,
-          "rate": 66.7
+          "rate": 50.0
         },
         {
           "champion": "Annie",
           "games": 1,
-          "rate": 33.3
-        }
-      ]
-    },
-    "BOTTOM": {
-      "games": 2,
-      "picks": [
-        {
-          "champion": "Jhin",
-          "games": 1,
-          "rate": 50.0
+          "rate": 25.0
         },
         {
           "champion": "Viktor",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
+        }
+      ]
+    },
+    "BOTTOM": {
+      "games": 3,
+      "picks": [
+        {
+          "champion": "Jhin",
+          "games": 1,
+          "rate": 33.3
+        },
+        {
+          "champion": "Varus",
+          "games": 1,
+          "rate": 33.3
+        },
+        {
+          "champion": "Viktor",
+          "games": 1,
+          "rate": 33.3
         }
       ]
     }
@@ -133,20 +138,25 @@
   "byMainLane": {
     "UTILITY": {
       "players": 3,
-      "mainLaneGames": 112,
+      "mainLaneGames": 110,
       "mainLaneNext": [
-        {
-          "champion": "Leona",
-          "games": 9,
-          "rate": 8.0
-        },
         {
           "champion": "Seraphine",
           "games": 9,
-          "rate": 8.0
+          "rate": 8.2
         },
         {
-          "champion": "Nautilus",
+          "champion": "Leona",
+          "games": 7,
+          "rate": 6.4
+        },
+        {
+          "champion": "Neeko",
+          "games": 4,
+          "rate": 3.6
+        },
+        {
+          "champion": "Karma",
           "games": 3,
           "rate": 2.7
         },
@@ -161,32 +171,22 @@
           "rate": 1.8
         },
         {
-          "champion": "Galio",
-          "games": 2,
-          "rate": 1.8
-        },
-        {
-          "champion": "Karma",
-          "games": 2,
-          "rate": 1.8
-        },
-        {
-          "champion": "Neeko",
-          "games": 2,
-          "rate": 1.8
-        },
-        {
-          "champion": "Renata",
-          "games": 2,
-          "rate": 1.8
-        },
-        {
-          "champion": "Alistar",
-          "games": 1,
-          "rate": 0.9
-        },
-        {
           "champion": "Lulu",
+          "games": 2,
+          "rate": 1.8
+        },
+        {
+          "champion": "Nautilus",
+          "games": 2,
+          "rate": 1.8
+        },
+        {
+          "champion": "Rell",
+          "games": 2,
+          "rate": 1.8
+        },
+        {
+          "champion": "Galio",
           "games": 1,
           "rate": 0.9
         },
@@ -201,7 +201,7 @@
           "rate": 0.9
         },
         {
-          "champion": "Rell",
+          "champion": "Renata",
           "games": 1,
           "rate": 0.9
         },
@@ -227,32 +227,42 @@
           "picks": []
         },
         "MID": {
-          "games": 3,
+          "games": 4,
           "picks": [
             {
               "champion": "DrMundo",
               "games": 2,
-              "rate": 66.7
+              "rate": 50.0
             },
             {
               "champion": "Annie",
               "games": 1,
-              "rate": 33.3
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Jhin",
-              "games": 1,
-              "rate": 50.0
+              "rate": 25.0
             },
             {
               "champion": "Viktor",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Jhin",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Varus",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Viktor",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         }

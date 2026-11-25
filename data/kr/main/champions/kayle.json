@@ -3,7 +3,7 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Kayle",
-  "updatedAt": "2026-11-24T21:34:23.227422+00:00",
+  "updatedAt": "2026-11-25T21:30:23.803413+00:00",
   "mainLane": "MID",
   "players": 1,
   "mainLaneGames": 36,
@@ -103,6 +103,93 @@
               "champion": "Yuumi",
               "games": 1,
               "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 30,
+      "mainLaneNext": [
+        {
+          "champion": "Darius",
+          "games": 12,
+          "rate": 40.0
+        },
+        {
+          "champion": "Camille",
+          "games": 1,
+          "rate": 3.3
+        },
+        {
+          "champion": "Gnar",
+          "games": 1,
+          "rate": 3.3
+        },
+        {
+          "champion": "Kassadin",
+          "games": 1,
+          "rate": 3.3
+        },
+        {
+          "champion": "Veigar",
+          "games": 1,
+          "rate": 3.3
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Darius",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Jax",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Darius",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Kayle",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Zilean",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         }

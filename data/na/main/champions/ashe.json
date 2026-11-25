@@ -3,80 +3,90 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ashe",
-  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
+  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
   "mainLane": "BOTTOM",
   "players": 2,
-  "mainLaneGames": 45,
+  "mainLaneGames": 48,
   "mainLaneNext": [
     {
       "champion": "Varus",
       "games": 7,
-      "rate": 15.6
+      "rate": 14.6
     },
     {
       "champion": "Lucian",
       "games": 5,
-      "rate": 11.1
-    },
-    {
-      "champion": "Syndra",
-      "games": 3,
-      "rate": 6.7
+      "rate": 10.4
     },
     {
       "champion": "Twitch",
       "games": 3,
-      "rate": 6.7
-    },
-    {
-      "champion": "Zeri",
-      "games": 3,
-      "rate": 6.7
+      "rate": 6.2
     },
     {
       "champion": "Smolder",
       "games": 2,
-      "rate": 4.4
+      "rate": 4.2
+    },
+    {
+      "champion": "Syndra",
+      "games": 2,
+      "rate": 4.2
+    },
+    {
+      "champion": "Caitlyn",
+      "games": 1,
+      "rate": 2.1
     },
     {
       "champion": "Draven",
       "games": 1,
-      "rate": 2.2
+      "rate": 2.1
+    },
+    {
+      "champion": "Ezreal",
+      "games": 1,
+      "rate": 2.1
     },
     {
       "champion": "Hwei",
       "games": 1,
-      "rate": 2.2
+      "rate": 2.1
+    },
+    {
+      "champion": "Kaisa",
+      "games": 1,
+      "rate": 2.1
     },
     {
       "champion": "Mel",
       "games": 1,
-      "rate": 2.2
+      "rate": 2.1
+    },
+    {
+      "champion": "Zeri",
+      "games": 1,
+      "rate": 2.1
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 18,
+      "games": 19,
       "picks": [
         {
           "champion": "Ornn",
-          "games": 14,
-          "rate": 77.8
+          "games": 16,
+          "rate": 84.2
         },
         {
           "champion": "Sett",
           "games": 2,
-          "rate": 11.1
+          "rate": 10.5
         },
         {
           "champion": "Teemo",
           "games": 1,
-          "rate": 5.6
-        },
-        {
-          "champion": "Zeri",
-          "games": 1,
-          "rate": 5.6
+          "rate": 5.3
         }
       ]
     },
@@ -106,37 +116,32 @@
       ]
     },
     "UTILITY": {
-      "games": 8,
+      "games": 5,
       "picks": [
-        {
-          "champion": "Rell",
-          "games": 2,
-          "rate": 25.0
-        },
-        {
-          "champion": "Seraphine",
-          "games": 2,
-          "rate": 25.0
-        },
         {
           "champion": "Braum",
           "games": 1,
-          "rate": 12.5
+          "rate": 20.0
         },
         {
           "champion": "Camille",
           "games": 1,
-          "rate": 12.5
-        },
-        {
-          "champion": "Poppy",
-          "games": 1,
-          "rate": 12.5
+          "rate": 20.0
         },
         {
           "champion": "Rakan",
           "games": 1,
-          "rate": 12.5
+          "rate": 20.0
+        },
+        {
+          "champion": "Rell",
+          "games": 1,
+          "rate": 20.0
+        },
+        {
+          "champion": "Seraphine",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     }
@@ -144,77 +149,87 @@
   "byMainLane": {
     "BOTTOM": {
       "players": 2,
-      "mainLaneGames": 45,
+      "mainLaneGames": 48,
       "mainLaneNext": [
         {
           "champion": "Varus",
           "games": 7,
-          "rate": 15.6
+          "rate": 14.6
         },
         {
           "champion": "Lucian",
           "games": 5,
-          "rate": 11.1
-        },
-        {
-          "champion": "Syndra",
-          "games": 3,
-          "rate": 6.7
+          "rate": 10.4
         },
         {
           "champion": "Twitch",
           "games": 3,
-          "rate": 6.7
-        },
-        {
-          "champion": "Zeri",
-          "games": 3,
-          "rate": 6.7
+          "rate": 6.2
         },
         {
           "champion": "Smolder",
           "games": 2,
-          "rate": 4.4
+          "rate": 4.2
+        },
+        {
+          "champion": "Syndra",
+          "games": 2,
+          "rate": 4.2
+        },
+        {
+          "champion": "Caitlyn",
+          "games": 1,
+          "rate": 2.1
         },
         {
           "champion": "Draven",
           "games": 1,
-          "rate": 2.2
+          "rate": 2.1
+        },
+        {
+          "champion": "Ezreal",
+          "games": 1,
+          "rate": 2.1
         },
         {
           "champion": "Hwei",
           "games": 1,
-          "rate": 2.2
+          "rate": 2.1
+        },
+        {
+          "champion": "Kaisa",
+          "games": 1,
+          "rate": 2.1
         },
         {
           "champion": "Mel",
           "games": 1,
-          "rate": 2.2
+          "rate": 2.1
+        },
+        {
+          "champion": "Zeri",
+          "games": 1,
+          "rate": 2.1
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 18,
+          "games": 19,
           "picks": [
             {
               "champion": "Ornn",
-              "games": 14,
-              "rate": 77.8
+              "games": 16,
+              "rate": 84.2
             },
             {
               "champion": "Sett",
               "games": 2,
-              "rate": 11.1
+              "rate": 10.5
             },
             {
               "champion": "Teemo",
               "games": 1,
-              "rate": 5.6
-            },
-            {
-              "champion": "Zeri",
-              "games": 1,
-              "rate": 5.6
+              "rate": 5.3
             }
           ]
         },
@@ -244,37 +259,32 @@
           ]
         },
         "UTILITY": {
-          "games": 8,
+          "games": 5,
           "picks": [
-            {
-              "champion": "Rell",
-              "games": 2,
-              "rate": 25.0
-            },
-            {
-              "champion": "Seraphine",
-              "games": 2,
-              "rate": 25.0
-            },
             {
               "champion": "Braum",
               "games": 1,
-              "rate": 12.5
+              "rate": 20.0
             },
             {
               "champion": "Camille",
               "games": 1,
-              "rate": 12.5
-            },
-            {
-              "champion": "Poppy",
-              "games": 1,
-              "rate": 12.5
+              "rate": 20.0
             },
             {
               "champion": "Rakan",
               "games": 1,
-              "rate": 12.5
+              "rate": 20.0
+            },
+            {
+              "champion": "Rell",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Seraphine",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         }

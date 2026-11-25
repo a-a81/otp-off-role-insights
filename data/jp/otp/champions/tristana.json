@@ -3,30 +3,35 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Tristana",
-  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
+  "updatedAt": "2026-11-25T20:49:40.985115+00:00",
   "mainLane": "BOTTOM",
-  "players": 2,
-  "mainLaneGames": 58,
+  "players": 3,
+  "mainLaneGames": 79,
   "mainLaneNext": [
+    {
+      "champion": "Yunara",
+      "games": 4,
+      "rate": 5.1
+    },
     {
       "champion": "MissFortune",
       "games": 3,
-      "rate": 5.2
-    },
-    {
-      "champion": "Yunara",
-      "games": 3,
-      "rate": 5.2
+      "rate": 3.8
     },
     {
       "champion": "Jhin",
       "games": 1,
-      "rate": 1.7
+      "rate": 1.3
     },
     {
       "champion": "Smolder",
       "games": 1,
-      "rate": 1.7
+      "rate": 1.3
+    },
+    {
+      "champion": "Vayne",
+      "games": 1,
+      "rate": 1.3
     }
   ],
   "offLanes": {
@@ -39,70 +44,90 @@
       "picks": []
     },
     "MID": {
-      "games": 2,
+      "games": 18,
       "picks": [
         {
           "champion": "Zoe",
-          "games": 2,
-          "rate": 100.0
+          "games": 10,
+          "rate": 55.6
+        },
+        {
+          "champion": "Yone",
+          "games": 6,
+          "rate": 33.3
+        },
+        {
+          "champion": "Fizz",
+          "games": 1,
+          "rate": 5.6
+        },
+        {
+          "champion": "Tristana",
+          "games": 1,
+          "rate": 5.6
         }
       ]
     },
     "UTILITY": {
-      "games": 19,
+      "games": 22,
       "picks": [
         {
           "champion": "Thresh",
-          "games": 7,
-          "rate": 36.8
+          "games": 10,
+          "rate": 45.5
         },
         {
           "champion": "Leona",
           "games": 6,
-          "rate": 31.6
+          "rate": 27.3
         },
         {
           "champion": "Lulu",
           "games": 3,
-          "rate": 15.8
+          "rate": 13.6
         },
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 10.5
+          "rate": 9.1
         },
         {
           "champion": "Seraphine",
           "games": 1,
-          "rate": 5.3
+          "rate": 4.5
         }
       ]
     }
   },
   "byMainLane": {
     "BOTTOM": {
-      "players": 2,
-      "mainLaneGames": 58,
+      "players": 3,
+      "mainLaneGames": 79,
       "mainLaneNext": [
+        {
+          "champion": "Yunara",
+          "games": 4,
+          "rate": 5.1
+        },
         {
           "champion": "MissFortune",
           "games": 3,
-          "rate": 5.2
-        },
-        {
-          "champion": "Yunara",
-          "games": 3,
-          "rate": 5.2
+          "rate": 3.8
         },
         {
           "champion": "Jhin",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.3
         },
         {
           "champion": "Smolder",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.3
+        },
+        {
+          "champion": "Vayne",
+          "games": 1,
+          "rate": 1.3
         }
       ],
       "offLanes": {
@@ -115,42 +140,57 @@
           "picks": []
         },
         "MID": {
-          "games": 2,
+          "games": 18,
           "picks": [
             {
               "champion": "Zoe",
-              "games": 2,
-              "rate": 100.0
+              "games": 10,
+              "rate": 55.6
+            },
+            {
+              "champion": "Yone",
+              "games": 6,
+              "rate": 33.3
+            },
+            {
+              "champion": "Fizz",
+              "games": 1,
+              "rate": 5.6
+            },
+            {
+              "champion": "Tristana",
+              "games": 1,
+              "rate": 5.6
             }
           ]
         },
         "UTILITY": {
-          "games": 19,
+          "games": 22,
           "picks": [
             {
               "champion": "Thresh",
-              "games": 7,
-              "rate": 36.8
+              "games": 10,
+              "rate": 45.5
             },
             {
               "champion": "Leona",
               "games": 6,
-              "rate": 31.6
+              "rate": 27.3
             },
             {
               "champion": "Lulu",
               "games": 3,
-              "rate": 15.8
+              "rate": 13.6
             },
             {
               "champion": "Nautilus",
               "games": 2,
-              "rate": 10.5
+              "rate": 9.1
             },
             {
               "champion": "Seraphine",
               "games": 1,
-              "rate": 5.3
+              "rate": 4.5
             }
           ]
         }

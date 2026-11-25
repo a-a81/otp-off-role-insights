@@ -3,10 +3,10 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rakan",
-  "updatedAt": "2026-11-24T19:42:57.286380+00:00",
+  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
   "mainLane": "UTILITY",
   "players": 4,
-  "mainLaneGames": 144,
+  "mainLaneGames": 142,
   "mainLaneNext": [
     {
       "champion": "Braum",
@@ -31,12 +31,17 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 1,
+      "games": 2,
       "picks": [
+        {
+          "champion": "KSante",
+          "games": 1,
+          "rate": 50.0
+        },
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
         }
       ]
     },
@@ -56,22 +61,22 @@
       ]
     },
     "MID": {
-      "games": 5,
+      "games": 6,
       "picks": [
         {
           "champion": "Galio",
           "games": 3,
-          "rate": 60.0
+          "rate": 50.0
+        },
+        {
+          "champion": "KSante",
+          "games": 2,
+          "rate": 33.3
         },
         {
           "champion": "Ekko",
           "games": 1,
-          "rate": 20.0
-        },
-        {
-          "champion": "KSante",
-          "games": 1,
-          "rate": 20.0
+          "rate": 16.7
         }
       ]
     },
@@ -83,7 +88,7 @@
   "byMainLane": {
     "UTILITY": {
       "players": 4,
-      "mainLaneGames": 144,
+      "mainLaneGames": 142,
       "mainLaneNext": [
         {
           "champion": "Braum",
@@ -108,12 +113,17 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 1,
+          "games": 2,
           "picks": [
+            {
+              "champion": "KSante",
+              "games": 1,
+              "rate": 50.0
+            },
             {
               "champion": "Sion",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
             }
           ]
         },
@@ -133,22 +143,22 @@
           ]
         },
         "MID": {
-          "games": 5,
+          "games": 6,
           "picks": [
             {
               "champion": "Galio",
               "games": 3,
-              "rate": 60.0
+              "rate": 50.0
+            },
+            {
+              "champion": "KSante",
+              "games": 2,
+              "rate": 33.3
             },
             {
               "champion": "Ekko",
               "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "KSante",
-              "games": 1,
-              "rate": 20.0
+              "rate": 16.7
             }
           ]
         },

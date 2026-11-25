@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Hwei",
-  "updatedAt": "2026-11-24T20:45:02.712157+00:00",
+  "updatedAt": "2026-11-25T20:49:40.985115+00:00",
   "mainLane": "MID",
   "players": 6,
   "mainLaneGames": 164,
@@ -513,12 +513,12 @@
     },
     "BOTTOM": {
       "players": 1,
-      "mainLaneGames": 30,
+      "mainLaneGames": 29,
       "mainLaneNext": [
         {
           "champion": "Jhin",
           "games": 1,
-          "rate": 3.3
+          "rate": 3.4
         }
       ],
       "offLanes": {
@@ -527,12 +527,17 @@
           "picks": []
         },
         "JUNGLE": {
-          "games": 1,
+          "games": 2,
           "picks": [
+            {
+              "champion": "Taliyah",
+              "games": 1,
+              "rate": 50.0
+            },
             {
               "champion": "Vi",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
             }
           ]
         },
