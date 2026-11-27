@@ -3,120 +3,119 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gragas",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
-  "mainLane": "MID",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
+  "mainLane": "TOP",
   "players": 1,
-  "mainLaneGames": 19,
-  "mainLaneNext": [
-    {
-      "champion": "Katarina",
-      "games": 1,
-      "rate": 5.3
-    },
-    {
-      "champion": "Leblanc",
-      "games": 1,
-      "rate": 5.3
-    },
-    {
-      "champion": "Naafiri",
-      "games": 1,
-      "rate": 5.3
-    },
-    {
-      "champion": "Pantheon",
-      "games": 1,
-      "rate": 5.3
-    }
-  ],
+  "mainLaneGames": 20,
+  "mainLaneNext": [],
   "offLanes": {
-    "TOP": {
-      "games": 9,
+    "JUNGLE": {
+      "games": 2,
       "picks": [
         {
+          "champion": "DrMundo",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
           "champion": "Gragas",
-          "games": 6,
-          "rate": 66.7
-        },
-        {
-          "champion": "Camille",
           "games": 1,
-          "rate": 11.1
-        },
-        {
-          "champion": "Garen",
-          "games": 1,
-          "rate": 11.1
-        },
-        {
-          "champion": "Rumble",
-          "games": 1,
-          "rate": 11.1
+          "rate": 50.0
         }
       ]
     },
-    "JUNGLE": {
-      "games": 4,
+    "MID": {
+      "games": 16,
       "picks": [
         {
           "champion": "Gragas",
-          "games": 3,
-          "rate": 75.0
+          "games": 15,
+          "rate": 93.8
         },
         {
-          "champion": "Locke",
+          "champion": "Pantheon",
           "games": 1,
-          "rate": 25.0
+          "rate": 6.2
         }
       ]
     },
     "BOTTOM": {
-      "games": 4,
-      "picks": [
-        {
-          "champion": "Draven",
-          "games": 1,
-          "rate": 25.0
-        },
-        {
-          "champion": "Kaisa",
-          "games": 1,
-          "rate": 25.0
-        },
-        {
-          "champion": "Lux",
-          "games": 1,
-          "rate": 25.0
-        },
-        {
-          "champion": "Zyra",
-          "games": 1,
-          "rate": 25.0
-        }
-      ]
+      "games": 0,
+      "picks": []
     },
     "UTILITY": {
-      "games": 3,
+      "games": 2,
       "picks": [
         {
           "champion": "Gragas",
           "games": 1,
-          "rate": 33.3
+          "rate": 50.0
         },
         {
-          "champion": "Karma",
+          "champion": "Nautilus",
           "games": 1,
-          "rate": 33.3
-        },
-        {
-          "champion": "Poppy",
-          "games": 1,
-          "rate": 33.3
+          "rate": 50.0
         }
       ]
     }
   },
   "byMainLane": {
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 20,
+      "mainLaneNext": [],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "DrMundo",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Gragas",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 16,
+          "picks": [
+            {
+              "champion": "Gragas",
+              "games": 15,
+              "rate": 93.8
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 6.2
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Gragas",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        }
+      }
+    },
     "MID": {
       "players": 1,
       "mainLaneGames": 19,
@@ -225,62 +224,6 @@
               "champion": "Poppy",
               "games": 1,
               "rate": 33.3
-            }
-          ]
-        }
-      }
-    },
-    "TOP": {
-      "players": 1,
-      "mainLaneGames": 19,
-      "mainLaneNext": [],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "DrMundo",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Gragas",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 17,
-          "picks": [
-            {
-              "champion": "Gragas",
-              "games": 16,
-              "rate": 94.1
-            },
-            {
-              "champion": "Pantheon",
-              "games": 1,
-              "rate": 5.9
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Gragas",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Nautilus",
-              "games": 1,
-              "rate": 50.0
             }
           ]
         }

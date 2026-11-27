@@ -3,25 +3,30 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Udyr",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
   "mainLane": "JUNGLE",
   "players": 3,
-  "mainLaneGames": 107,
+  "mainLaneGames": 104,
   "mainLaneNext": [
     {
-      "champion": "Hecarim",
-      "games": 14,
-      "rate": 13.1
+      "champion": "JarvanIV",
+      "games": 13,
+      "rate": 12.5
     },
     {
-      "champion": "JarvanIV",
-      "games": 14,
-      "rate": 13.1
+      "champion": "Hecarim",
+      "games": 10,
+      "rate": 9.6
     },
     {
       "champion": "Khazix",
       "games": 4,
-      "rate": 3.7
+      "rate": 3.8
+    },
+    {
+      "champion": "Taliyah",
+      "games": 4,
+      "rate": 3.8
     },
     {
       "champion": "Graves",
@@ -29,80 +34,122 @@
       "rate": 1.9
     },
     {
+      "champion": "Ambessa",
+      "games": 1,
+      "rate": 1.0
+    },
+    {
       "champion": "Ekko",
       "games": 1,
-      "rate": 0.9
+      "rate": 1.0
+    },
+    {
+      "champion": "Elise",
+      "games": 1,
+      "rate": 1.0
+    },
+    {
+      "champion": "LeeSin",
+      "games": 1,
+      "rate": 1.0
     },
     {
       "champion": "Lillia",
       "games": 1,
-      "rate": 0.9
+      "rate": 1.0
+    },
+    {
+      "champion": "Nidalee",
+      "games": 1,
+      "rate": 1.0
+    },
+    {
+      "champion": "Sylas",
+      "games": 1,
+      "rate": 1.0
     },
     {
       "champion": "Talon",
       "games": 1,
-      "rate": 0.9
+      "rate": 1.0
     }
   ],
   "offLanes": {
     "TOP": {
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Gragas",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Udyr",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 9,
+      "picks": [
+        {
+          "champion": "Annie",
+          "games": 6,
+          "rate": 66.7
+        },
+        {
+          "champion": "Fizz",
+          "games": 3,
+          "rate": 33.3
+        }
+      ]
+    },
+    "BOTTOM": {
       "games": 1,
       "picks": [
         {
-          "champion": "Udyr",
+          "champion": "Jhin",
           "games": 1,
           "rate": 100.0
         }
       ]
     },
-    "MID": {
-      "games": 10,
+    "UTILITY": {
+      "games": 1,
       "picks": [
         {
-          "champion": "Annie",
-          "games": 6,
-          "rate": 60.0
-        },
-        {
-          "champion": "Fizz",
-          "games": 3,
-          "rate": 30.0
-        },
-        {
-          "champion": "JarvanIV",
+          "champion": "Rell",
           "games": 1,
-          "rate": 10.0
+          "rate": 100.0
         }
       ]
-    },
-    "BOTTOM": {
-      "games": 0,
-      "picks": []
-    },
-    "UTILITY": {
-      "games": 0,
-      "picks": []
     }
   },
   "byMainLane": {
     "JUNGLE": {
       "players": 3,
-      "mainLaneGames": 107,
+      "mainLaneGames": 104,
       "mainLaneNext": [
         {
-          "champion": "Hecarim",
-          "games": 14,
-          "rate": 13.1
+          "champion": "JarvanIV",
+          "games": 13,
+          "rate": 12.5
         },
         {
-          "champion": "JarvanIV",
-          "games": 14,
-          "rate": 13.1
+          "champion": "Hecarim",
+          "games": 10,
+          "rate": 9.6
         },
         {
           "champion": "Khazix",
           "games": 4,
-          "rate": 3.7
+          "rate": 3.8
+        },
+        {
+          "champion": "Taliyah",
+          "games": 4,
+          "rate": 3.8
         },
         {
           "champion": "Graves",
@@ -110,59 +157,96 @@
           "rate": 1.9
         },
         {
+          "champion": "Ambessa",
+          "games": 1,
+          "rate": 1.0
+        },
+        {
           "champion": "Ekko",
           "games": 1,
-          "rate": 0.9
+          "rate": 1.0
+        },
+        {
+          "champion": "Elise",
+          "games": 1,
+          "rate": 1.0
+        },
+        {
+          "champion": "LeeSin",
+          "games": 1,
+          "rate": 1.0
         },
         {
           "champion": "Lillia",
           "games": 1,
-          "rate": 0.9
+          "rate": 1.0
+        },
+        {
+          "champion": "Nidalee",
+          "games": 1,
+          "rate": 1.0
+        },
+        {
+          "champion": "Sylas",
+          "games": 1,
+          "rate": 1.0
         },
         {
           "champion": "Talon",
           "games": 1,
-          "rate": 0.9
+          "rate": 1.0
         }
       ],
       "offLanes": {
         "TOP": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Gragas",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Udyr",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "Annie",
+              "games": 6,
+              "rate": 66.7
+            },
+            {
+              "champion": "Fizz",
+              "games": 3,
+              "rate": 33.3
+            }
+          ]
+        },
+        "BOTTOM": {
           "games": 1,
           "picks": [
             {
-              "champion": "Udyr",
+              "champion": "Jhin",
               "games": 1,
               "rate": 100.0
             }
           ]
         },
-        "MID": {
-          "games": 10,
+        "UTILITY": {
+          "games": 1,
           "picks": [
             {
-              "champion": "Annie",
-              "games": 6,
-              "rate": 60.0
-            },
-            {
-              "champion": "Fizz",
-              "games": 3,
-              "rate": 30.0
-            },
-            {
-              "champion": "JarvanIV",
+              "champion": "Rell",
               "games": 1,
-              "rate": 10.0
+              "rate": 100.0
             }
           ]
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 0,
-          "picks": []
         }
       }
     }

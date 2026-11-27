@@ -3,55 +3,45 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Morgana",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
   "mainLane": "UTILITY",
   "players": 1,
-  "mainLaneGames": 32,
+  "mainLaneGames": 30,
   "mainLaneNext": [
     {
       "champion": "Karma",
       "games": 5,
-      "rate": 15.6
-    },
-    {
-      "champion": "Sona",
-      "games": 4,
-      "rate": 12.5
+      "rate": 16.7
     },
     {
       "champion": "Nami",
       "games": 3,
-      "rate": 9.4
+      "rate": 10.0
+    },
+    {
+      "champion": "Sona",
+      "games": 3,
+      "rate": 10.0
     },
     {
       "champion": "Seraphine",
       "games": 2,
-      "rate": 6.2
+      "rate": 6.7
     },
     {
       "champion": "Janna",
       "games": 1,
-      "rate": 3.1
+      "rate": 3.3
     },
     {
       "champion": "Lulu",
       "games": 1,
-      "rate": 3.1
+      "rate": 3.3
     },
     {
       "champion": "Renata",
       "games": 1,
-      "rate": 3.1
-    },
-    {
-      "champion": "Senna",
-      "games": 1,
-      "rate": 3.1
-    },
-    {
-      "champion": "Trundle",
-      "games": 1,
-      "rate": 3.1
+      "rate": 3.3
     }
   ],
   "offLanes": {
@@ -80,11 +70,11 @@
       "picks": []
     },
     "MID": {
-      "games": 4,
+      "games": 6,
       "picks": [
         {
           "champion": "Morgana",
-          "games": 4,
+          "games": 6,
           "rate": 100.0
         }
       ]
@@ -97,52 +87,42 @@
   "byMainLane": {
     "UTILITY": {
       "players": 1,
-      "mainLaneGames": 32,
+      "mainLaneGames": 30,
       "mainLaneNext": [
         {
           "champion": "Karma",
           "games": 5,
-          "rate": 15.6
-        },
-        {
-          "champion": "Sona",
-          "games": 4,
-          "rate": 12.5
+          "rate": 16.7
         },
         {
           "champion": "Nami",
           "games": 3,
-          "rate": 9.4
+          "rate": 10.0
+        },
+        {
+          "champion": "Sona",
+          "games": 3,
+          "rate": 10.0
         },
         {
           "champion": "Seraphine",
           "games": 2,
-          "rate": 6.2
+          "rate": 6.7
         },
         {
           "champion": "Janna",
           "games": 1,
-          "rate": 3.1
+          "rate": 3.3
         },
         {
           "champion": "Lulu",
           "games": 1,
-          "rate": 3.1
+          "rate": 3.3
         },
         {
           "champion": "Renata",
           "games": 1,
-          "rate": 3.1
-        },
-        {
-          "champion": "Senna",
-          "games": 1,
-          "rate": 3.1
-        },
-        {
-          "champion": "Trundle",
-          "games": 1,
-          "rate": 3.1
+          "rate": 3.3
         }
       ],
       "offLanes": {
@@ -171,11 +151,11 @@
           "picks": []
         },
         "MID": {
-          "games": 4,
+          "games": 6,
           "picks": [
             {
               "champion": "Morgana",
-              "games": 4,
+              "games": 6,
               "rate": 100.0
             }
           ]
@@ -188,22 +168,22 @@
     },
     "JUNGLE": {
       "players": 1,
-      "mainLaneGames": 31,
+      "mainLaneGames": 28,
       "mainLaneNext": [
-        {
-          "champion": "Gwen",
-          "games": 10,
-          "rate": 32.3
-        },
         {
           "champion": "Ambessa",
           "games": 8,
-          "rate": 25.8
+          "rate": 28.6
+        },
+        {
+          "champion": "Gwen",
+          "games": 7,
+          "rate": 25.0
         },
         {
           "champion": "Qiyana",
-          "games": 2,
-          "rate": 6.5
+          "games": 3,
+          "rate": 10.7
         }
       ],
       "offLanes": {
@@ -216,27 +196,37 @@
           "picks": []
         },
         "BOTTOM": {
-          "games": 8,
+          "games": 9,
           "picks": [
             {
               "champion": "Zeri",
-              "games": 6,
-              "rate": 75.0
+              "games": 5,
+              "rate": 55.6
             },
             {
               "champion": "Yunara",
-              "games": 2,
-              "rate": 25.0
+              "games": 3,
+              "rate": 33.3
+            },
+            {
+              "champion": "Kaisa",
+              "games": 1,
+              "rate": 11.1
             }
           ]
         },
         "UTILITY": {
-          "games": 1,
+          "games": 3,
           "picks": [
+            {
+              "champion": "Morgana",
+              "games": 2,
+              "rate": 66.7
+            },
             {
               "champion": "Sona",
               "games": 1,
-              "rate": 100.0
+              "rate": 33.3
             }
           ]
         }

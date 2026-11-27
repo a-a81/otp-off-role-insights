@@ -3,38 +3,79 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Irelia",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
   "mainLane": "TOP",
-  "players": 1,
-  "mainLaneGames": 37,
+  "players": 2,
+  "mainLaneGames": 72,
   "mainLaneNext": [
     {
       "champion": "Camille",
       "games": 8,
-      "rate": 21.6
+      "rate": 11.1
+    },
+    {
+      "champion": "Riven",
+      "games": 8,
+      "rate": 11.1
+    },
+    {
+      "champion": "Vayne",
+      "games": 4,
+      "rate": 5.6
+    },
+    {
+      "champion": "Kennen",
+      "games": 3,
+      "rate": 4.2
     },
     {
       "champion": "Sion",
+      "games": 3,
+      "rate": 4.2
+    },
+    {
+      "champion": "Kayle",
       "games": 2,
-      "rate": 5.4
+      "rate": 2.8
+    },
+    {
+      "champion": "Leblanc",
+      "games": 2,
+      "rate": 2.8
+    },
+    {
+      "champion": "Fiora",
+      "games": 1,
+      "rate": 1.4
+    },
+    {
+      "champion": "Jayce",
+      "games": 1,
+      "rate": 1.4
+    },
+    {
+      "champion": "Malphite",
+      "games": 1,
+      "rate": 1.4
+    },
+    {
+      "champion": "Zed",
+      "games": 1,
+      "rate": 1.4
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 0,
-      "picks": []
-    },
-    "MID": {
       "games": 1,
       "picks": [
         {
-          "champion": "Irelia",
+          "champion": "MonkeyKing",
           "games": 1,
           "rate": 100.0
         }
       ]
     },
-    "BOTTOM": {
+    "MID": {
       "games": 2,
       "picks": [
         {
@@ -43,49 +84,116 @@
           "rate": 50.0
         },
         {
-          "champion": "Sion",
+          "champion": "Riven",
           "games": 1,
           "rate": 50.0
         }
       ]
     },
+    "BOTTOM": {
+      "games": 3,
+      "picks": [
+        {
+          "champion": "Irelia",
+          "games": 2,
+          "rate": 66.7
+        },
+        {
+          "champion": "Sion",
+          "games": 1,
+          "rate": 33.3
+        }
+      ]
+    },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Braum",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Zilean",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 1,
-      "mainLaneGames": 37,
+      "players": 2,
+      "mainLaneGames": 72,
       "mainLaneNext": [
         {
           "champion": "Camille",
           "games": 8,
-          "rate": 21.6
+          "rate": 11.1
+        },
+        {
+          "champion": "Riven",
+          "games": 8,
+          "rate": 11.1
+        },
+        {
+          "champion": "Vayne",
+          "games": 4,
+          "rate": 5.6
+        },
+        {
+          "champion": "Kennen",
+          "games": 3,
+          "rate": 4.2
         },
         {
           "champion": "Sion",
+          "games": 3,
+          "rate": 4.2
+        },
+        {
+          "champion": "Kayle",
           "games": 2,
-          "rate": 5.4
+          "rate": 2.8
+        },
+        {
+          "champion": "Leblanc",
+          "games": 2,
+          "rate": 2.8
+        },
+        {
+          "champion": "Fiora",
+          "games": 1,
+          "rate": 1.4
+        },
+        {
+          "champion": "Jayce",
+          "games": 1,
+          "rate": 1.4
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 1.4
+        },
+        {
+          "champion": "Zed",
+          "games": 1,
+          "rate": 1.4
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "MID": {
           "games": 1,
           "picks": [
             {
-              "champion": "Irelia",
+              "champion": "MonkeyKing",
               "games": 1,
               "rate": 100.0
             }
           ]
         },
-        "BOTTOM": {
+        "MID": {
           "games": 2,
           "picks": [
             {
@@ -94,15 +202,41 @@
               "rate": 50.0
             },
             {
-              "champion": "Sion",
+              "champion": "Riven",
               "games": 1,
               "rate": 50.0
             }
           ]
         },
+        "BOTTOM": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Irelia",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Sion",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Zilean",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
         }
       }
     },

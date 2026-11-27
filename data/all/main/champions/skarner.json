@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Skarner",
-  "updatedAt": "2026-11-25T21:30:27.466725+00:00",
+  "updatedAt": "2026-11-27T11:21:02.055661+00:00",
   "mainLane": "JUNGLE",
   "players": 14,
   "mainLaneGames": 381,
@@ -345,8 +345,8 @@
         },
         {
           "champion": "Yuumi",
-          "games": 6,
-          "rate": 9.0
+          "games": 7,
+          "rate": 10.4
         },
         {
           "champion": "Shen",
@@ -430,11 +430,6 @@
         },
         {
           "champion": "Soraka",
-          "games": 1,
-          "rate": 1.5
-        },
-        {
-          "champion": "Taric",
           "games": 1,
           "rate": 1.5
         }
@@ -783,8 +778,8 @@
             },
             {
               "champion": "Yuumi",
-              "games": 6,
-              "rate": 9.0
+              "games": 7,
+              "rate": 10.4
             },
             {
               "champion": "Shen",
@@ -870,11 +865,6 @@
               "champion": "Soraka",
               "games": 1,
               "rate": 1.5
-            },
-            {
-              "champion": "Taric",
-              "games": 1,
-              "rate": 1.5
             }
           ]
         }
@@ -882,7 +872,7 @@
     },
     "UTILITY": {
       "players": 7,
-      "mainLaneGames": 251,
+      "mainLaneGames": 249,
       "mainLaneNext": [
         {
           "champion": "Poppy",
@@ -895,17 +885,12 @@
           "rate": 0.8
         },
         {
-          "champion": "Nautilus",
-          "games": 2,
-          "rate": 0.8
-        },
-        {
           "champion": "Pyke",
           "games": 2,
           "rate": 0.8
         },
         {
-          "champion": "Karma",
+          "champion": "Nautilus",
           "games": 1,
           "rate": 0.4
         },
@@ -926,6 +911,11 @@
         },
         {
           "champion": "Yuumi",
+          "games": 1,
+          "rate": 0.4
+        },
+        {
+          "champion": "Zilean",
           "games": 1,
           "rate": 0.4
         }
@@ -952,37 +942,32 @@
           ]
         },
         "JUNGLE": {
-          "games": 19,
+          "games": 20,
           "picks": [
             {
               "champion": "Skarner",
               "games": 12,
-              "rate": 63.2
-            },
-            {
-              "champion": "Elise",
-              "games": 3,
-              "rate": 15.8
+              "rate": 60.0
             },
             {
               "champion": "Hecarim",
-              "games": 1,
-              "rate": 5.3
+              "games": 4,
+              "rate": 20.0
             },
             {
-              "champion": "Nocturne",
-              "games": 1,
-              "rate": 5.3
+              "champion": "Elise",
+              "games": 2,
+              "rate": 10.0
             },
             {
               "champion": "Pantheon",
               "games": 1,
-              "rate": 5.3
+              "rate": 5.0
             },
             {
               "champion": "RekSai",
               "games": 1,
-              "rate": 5.3
+              "rate": 5.0
             }
           ]
         },
@@ -1002,14 +987,20 @@
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Kaisa",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         }
       }
     },
     "TOP": {
       "players": 2,
-      "mainLaneGames": 64,
+      "mainLaneGames": 63,
       "mainLaneNext": [
         {
           "champion": "Malphite",
@@ -1019,22 +1010,27 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 10,
+          "games": 12,
           "picks": [
             {
               "champion": "Skarner",
-              "games": 7,
-              "rate": 70.0
+              "games": 8,
+              "rate": 66.7
             },
             {
               "champion": "Zac",
               "games": 2,
-              "rate": 20.0
+              "rate": 16.7
+            },
+            {
+              "champion": "Diana",
+              "games": 1,
+              "rate": 8.3
             },
             {
               "champion": "Lillia",
               "games": 1,
-              "rate": 10.0
+              "rate": 8.3
             }
           ]
         },
@@ -1060,7 +1056,7 @@
               "rate": 25.0
             },
             {
-              "champion": "Soraka",
+              "champion": "Skarner",
               "games": 1,
               "rate": 25.0
             }

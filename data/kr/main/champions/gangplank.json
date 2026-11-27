@@ -3,15 +3,20 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gangplank",
-  "updatedAt": "2026-11-25T21:30:23.803413+00:00",
+  "updatedAt": "2026-11-27T11:20:57.145197+00:00",
   "mainLane": "TOP",
   "players": 6,
-  "mainLaneGames": 193,
+  "mainLaneGames": 189,
   "mainLaneNext": [
     {
       "champion": "Camille",
-      "games": 5,
-      "rate": 2.6
+      "games": 6,
+      "rate": 3.2
+    },
+    {
+      "champion": "Gragas",
+      "games": 4,
+      "rate": 2.1
     },
     {
       "champion": "Kennen",
@@ -24,34 +29,29 @@
       "rate": 1.6
     },
     {
-      "champion": "Renekton",
-      "games": 3,
-      "rate": 1.6
-    },
-    {
-      "champion": "Gragas",
-      "games": 2,
-      "rate": 1.0
-    },
-    {
       "champion": "Jax",
       "games": 2,
-      "rate": 1.0
+      "rate": 1.1
     },
     {
       "champion": "Jayce",
       "games": 2,
-      "rate": 1.0
+      "rate": 1.1
     },
     {
       "champion": "Ornn",
       "games": 2,
-      "rate": 1.0
+      "rate": 1.1
     },
     {
       "champion": "Pantheon",
       "games": 2,
-      "rate": 1.0
+      "rate": 1.1
+    },
+    {
+      "champion": "Renekton",
+      "games": 2,
+      "rate": 1.1
     },
     {
       "champion": "Akali",
@@ -74,12 +74,12 @@
       "rate": 0.5
     },
     {
-      "champion": "Malphite",
+      "champion": "Mordekaiser",
       "games": 1,
       "rate": 0.5
     },
     {
-      "champion": "Mordekaiser",
+      "champion": "Olaf",
       "games": 1,
       "rate": 0.5
     },
@@ -111,42 +111,42 @@
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 12,
+      "games": 13,
       "picks": [
         {
           "champion": "Pantheon",
-          "games": 3,
-          "rate": 25.0
+          "games": 4,
+          "rate": 30.8
         },
         {
           "champion": "Graves",
           "games": 2,
-          "rate": 16.7
+          "rate": 15.4
         },
         {
           "champion": "LeeSin",
           "games": 2,
-          "rate": 16.7
+          "rate": 15.4
         },
         {
           "champion": "XinZhao",
           "games": 2,
-          "rate": 16.7
+          "rate": 15.4
         },
         {
           "champion": "Elise",
           "games": 1,
-          "rate": 8.3
+          "rate": 7.7
         },
         {
           "champion": "JarvanIV",
           "games": 1,
-          "rate": 8.3
+          "rate": 7.7
         },
         {
           "champion": "Lillia",
           "games": 1,
-          "rate": 8.3
+          "rate": 7.7
         }
       ]
     },
@@ -159,7 +159,7 @@
           "rate": 80.0
         },
         {
-          "champion": "Galio",
+          "champion": "Anivia",
           "games": 1,
           "rate": 6.7
         },
@@ -176,36 +176,47 @@
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Corki",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Gangplank",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
     },
     "UTILITY": {
-      "games": 19,
+      "games": 20,
       "picks": [
         {
           "champion": "Pantheon",
           "games": 7,
-          "rate": 36.8
+          "rate": 35.0
         },
         {
           "champion": "Nautilus",
           "games": 6,
-          "rate": 31.6
+          "rate": 30.0
         },
         {
           "champion": "Leona",
-          "games": 4,
-          "rate": 21.1
+          "games": 5,
+          "rate": 25.0
         },
         {
           "champion": "Amumu",
           "games": 1,
-          "rate": 5.3
+          "rate": 5.0
         },
         {
           "champion": "Brand",
           "games": 1,
-          "rate": 5.3
+          "rate": 5.0
         }
       ]
     }
@@ -213,12 +224,17 @@
   "byMainLane": {
     "TOP": {
       "players": 6,
-      "mainLaneGames": 193,
+      "mainLaneGames": 189,
       "mainLaneNext": [
         {
           "champion": "Camille",
-          "games": 5,
-          "rate": 2.6
+          "games": 6,
+          "rate": 3.2
+        },
+        {
+          "champion": "Gragas",
+          "games": 4,
+          "rate": 2.1
         },
         {
           "champion": "Kennen",
@@ -231,34 +247,29 @@
           "rate": 1.6
         },
         {
-          "champion": "Renekton",
-          "games": 3,
-          "rate": 1.6
-        },
-        {
-          "champion": "Gragas",
-          "games": 2,
-          "rate": 1.0
-        },
-        {
           "champion": "Jax",
           "games": 2,
-          "rate": 1.0
+          "rate": 1.1
         },
         {
           "champion": "Jayce",
           "games": 2,
-          "rate": 1.0
+          "rate": 1.1
         },
         {
           "champion": "Ornn",
           "games": 2,
-          "rate": 1.0
+          "rate": 1.1
         },
         {
           "champion": "Pantheon",
           "games": 2,
-          "rate": 1.0
+          "rate": 1.1
+        },
+        {
+          "champion": "Renekton",
+          "games": 2,
+          "rate": 1.1
         },
         {
           "champion": "Akali",
@@ -281,12 +292,12 @@
           "rate": 0.5
         },
         {
-          "champion": "Malphite",
+          "champion": "Mordekaiser",
           "games": 1,
           "rate": 0.5
         },
         {
-          "champion": "Mordekaiser",
+          "champion": "Olaf",
           "games": 1,
           "rate": 0.5
         },
@@ -318,42 +329,42 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 12,
+          "games": 13,
           "picks": [
             {
               "champion": "Pantheon",
-              "games": 3,
-              "rate": 25.0
+              "games": 4,
+              "rate": 30.8
             },
             {
               "champion": "Graves",
               "games": 2,
-              "rate": 16.7
+              "rate": 15.4
             },
             {
               "champion": "LeeSin",
               "games": 2,
-              "rate": 16.7
+              "rate": 15.4
             },
             {
               "champion": "XinZhao",
               "games": 2,
-              "rate": 16.7
+              "rate": 15.4
             },
             {
               "champion": "Elise",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.7
             },
             {
               "champion": "JarvanIV",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.7
             },
             {
               "champion": "Lillia",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.7
             }
           ]
         },
@@ -366,7 +377,7 @@
               "rate": 80.0
             },
             {
-              "champion": "Galio",
+              "champion": "Anivia",
               "games": 1,
               "rate": 6.7
             },
@@ -383,36 +394,47 @@
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Corki",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Gangplank",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
         },
         "UTILITY": {
-          "games": 19,
+          "games": 20,
           "picks": [
             {
               "champion": "Pantheon",
               "games": 7,
-              "rate": 36.8
+              "rate": 35.0
             },
             {
               "champion": "Nautilus",
               "games": 6,
-              "rate": 31.6
+              "rate": 30.0
             },
             {
               "champion": "Leona",
-              "games": 4,
-              "rate": 21.1
+              "games": 5,
+              "rate": 25.0
             },
             {
               "champion": "Amumu",
               "games": 1,
-              "rate": 5.3
+              "rate": 5.0
             },
             {
               "champion": "Brand",
               "games": 1,
-              "rate": 5.3
+              "rate": 5.0
             }
           ]
         }

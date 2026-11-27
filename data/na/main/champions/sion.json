@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Sion",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
   "mainLane": "TOP",
   "players": 2,
   "mainLaneGames": 70,
@@ -34,22 +34,12 @@
       "rate": 2.9
     },
     {
-      "champion": "Pantheon",
-      "games": 2,
-      "rate": 2.9
-    },
-    {
       "champion": "Trundle",
       "games": 2,
       "rate": 2.9
     },
     {
       "champion": "Jax",
-      "games": 1,
-      "rate": 1.4
-    },
-    {
-      "champion": "Renekton",
       "games": 1,
       "rate": 1.4
     },
@@ -62,16 +52,26 @@
       "champion": "Singed",
       "games": 1,
       "rate": 1.4
+    },
+    {
+      "champion": "Yorick",
+      "games": 1,
+      "rate": 1.4
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 1,
+      "games": 2,
       "picks": [
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
+        },
+        {
+          "champion": "Skarner",
+          "games": 1,
+          "rate": 50.0
         }
       ]
     },
@@ -101,26 +101,27 @@
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Sion",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "UTILITY": {
-      "games": 5,
+      "games": 3,
       "picks": [
         {
           "champion": "Nautilus",
-          "games": 3,
-          "rate": 60.0
+          "games": 2,
+          "rate": 66.7
         },
         {
           "champion": "Braum",
           "games": 1,
-          "rate": 20.0
-        },
-        {
-          "champion": "Leona",
-          "games": 1,
-          "rate": 20.0
+          "rate": 33.3
         }
       ]
     }
@@ -156,22 +157,12 @@
           "rate": 2.9
         },
         {
-          "champion": "Pantheon",
-          "games": 2,
-          "rate": 2.9
-        },
-        {
           "champion": "Trundle",
           "games": 2,
           "rate": 2.9
         },
         {
           "champion": "Jax",
-          "games": 1,
-          "rate": 1.4
-        },
-        {
-          "champion": "Renekton",
           "games": 1,
           "rate": 1.4
         },
@@ -184,16 +175,26 @@
           "champion": "Singed",
           "games": 1,
           "rate": 1.4
+        },
+        {
+          "champion": "Yorick",
+          "games": 1,
+          "rate": 1.4
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Sion",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
+            },
+            {
+              "champion": "Skarner",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         },
@@ -223,26 +224,27 @@
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Sion",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "UTILITY": {
-          "games": 5,
+          "games": 3,
           "picks": [
             {
               "champion": "Nautilus",
-              "games": 3,
-              "rate": 60.0
+              "games": 2,
+              "rate": 66.7
             },
             {
               "champion": "Braum",
               "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Leona",
-              "games": 1,
-              "rate": 20.0
+              "rate": 33.3
             }
           ]
         }

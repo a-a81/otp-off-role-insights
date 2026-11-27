@@ -3,20 +3,35 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Sona",
-  "updatedAt": "2026-11-25T21:30:27.466725+00:00",
+  "updatedAt": "2026-11-27T11:21:02.055661+00:00",
   "mainLane": "UTILITY",
-  "players": 7,
-  "mainLaneGames": 237,
+  "players": 8,
+  "mainLaneGames": 257,
   "mainLaneNext": [
     {
       "champion": "Janna",
-      "games": 6,
-      "rate": 2.5
+      "games": 8,
+      "rate": 3.1
     },
     {
       "champion": "Leona",
       "games": 4,
-      "rate": 1.7
+      "rate": 1.6
+    },
+    {
+      "champion": "Senna",
+      "games": 3,
+      "rate": 1.2
+    },
+    {
+      "champion": "Soraka",
+      "games": 2,
+      "rate": 0.8
+    },
+    {
+      "champion": "Braum",
+      "games": 1,
+      "rate": 0.4
     },
     {
       "champion": "Pantheon",
@@ -25,11 +40,6 @@
     },
     {
       "champion": "Seraphine",
-      "games": 1,
-      "rate": 0.4
-    },
-    {
-      "champion": "Soraka",
       "games": 1,
       "rate": 0.4
     },
@@ -50,8 +60,13 @@
         },
         {
           "champion": "Kled",
-          "games": 3,
-          "rate": 25.0
+          "games": 2,
+          "rate": 16.7
+        },
+        {
+          "champion": "Mordekaiser",
+          "games": 1,
+          "rate": 8.3
         },
         {
           "champion": "Sona",
@@ -66,80 +81,125 @@
       ]
     },
     "JUNGLE": {
-      "games": 14,
+      "games": 19,
       "picks": [
         {
           "champion": "Graves",
           "games": 8,
-          "rate": 57.1
+          "rate": 42.1
+        },
+        {
+          "champion": "Evelynn",
+          "games": 4,
+          "rate": 21.1
         },
         {
           "champion": "Kindred",
           "games": 4,
-          "rate": 28.6
+          "rate": 21.1
         },
         {
           "champion": "LeeSin",
           "games": 2,
-          "rate": 14.3
+          "rate": 10.5
+        },
+        {
+          "champion": "FiddleSticks",
+          "games": 1,
+          "rate": 5.3
         }
       ]
     },
     "MID": {
-      "games": 13,
+      "games": 21,
       "picks": [
         {
           "champion": "Garen",
           "games": 7,
-          "rate": 53.8
+          "rate": 33.3
+        },
+        {
+          "champion": "Lissandra",
+          "games": 5,
+          "rate": 23.8
         },
         {
           "champion": "Mel",
-          "games": 2,
-          "rate": 15.4
+          "games": 5,
+          "rate": 23.8
         },
         {
           "champion": "TwistedFate",
           "games": 2,
-          "rate": 15.4
+          "rate": 9.5
         },
         {
           "champion": "Sona",
           "games": 1,
-          "rate": 7.7
+          "rate": 4.8
         },
         {
           "champion": "Vladimir",
           "games": 1,
-          "rate": 7.7
+          "rate": 4.8
         }
       ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 7,
       "picks": [
+        {
+          "champion": "MissFortune",
+          "games": 3,
+          "rate": 42.9
+        },
         {
           "champion": "Sona",
           "games": 2,
-          "rate": 100.0
+          "rate": 28.6
+        },
+        {
+          "champion": "Caitlyn",
+          "games": 1,
+          "rate": 14.3
+        },
+        {
+          "champion": "Lux",
+          "games": 1,
+          "rate": 14.3
         }
       ]
     }
   },
   "byMainLane": {
     "UTILITY": {
-      "players": 7,
-      "mainLaneGames": 237,
+      "players": 8,
+      "mainLaneGames": 257,
       "mainLaneNext": [
         {
           "champion": "Janna",
-          "games": 6,
-          "rate": 2.5
+          "games": 8,
+          "rate": 3.1
         },
         {
           "champion": "Leona",
           "games": 4,
-          "rate": 1.7
+          "rate": 1.6
+        },
+        {
+          "champion": "Senna",
+          "games": 3,
+          "rate": 1.2
+        },
+        {
+          "champion": "Soraka",
+          "games": 2,
+          "rate": 0.8
+        },
+        {
+          "champion": "Braum",
+          "games": 1,
+          "rate": 0.4
         },
         {
           "champion": "Pantheon",
@@ -148,11 +208,6 @@
         },
         {
           "champion": "Seraphine",
-          "games": 1,
-          "rate": 0.4
-        },
-        {
-          "champion": "Soraka",
           "games": 1,
           "rate": 0.4
         },
@@ -173,8 +228,13 @@
             },
             {
               "champion": "Kled",
-              "games": 3,
-              "rate": 25.0
+              "games": 2,
+              "rate": 16.7
+            },
+            {
+              "champion": "Mordekaiser",
+              "games": 1,
+              "rate": 8.3
             },
             {
               "champion": "Sona",
@@ -189,62 +249,92 @@
           ]
         },
         "JUNGLE": {
-          "games": 14,
+          "games": 19,
           "picks": [
             {
               "champion": "Graves",
               "games": 8,
-              "rate": 57.1
+              "rate": 42.1
+            },
+            {
+              "champion": "Evelynn",
+              "games": 4,
+              "rate": 21.1
             },
             {
               "champion": "Kindred",
               "games": 4,
-              "rate": 28.6
+              "rate": 21.1
             },
             {
               "champion": "LeeSin",
               "games": 2,
-              "rate": 14.3
+              "rate": 10.5
+            },
+            {
+              "champion": "FiddleSticks",
+              "games": 1,
+              "rate": 5.3
             }
           ]
         },
         "MID": {
-          "games": 13,
+          "games": 21,
           "picks": [
             {
               "champion": "Garen",
               "games": 7,
-              "rate": 53.8
+              "rate": 33.3
+            },
+            {
+              "champion": "Lissandra",
+              "games": 5,
+              "rate": 23.8
             },
             {
               "champion": "Mel",
-              "games": 2,
-              "rate": 15.4
+              "games": 5,
+              "rate": 23.8
             },
             {
               "champion": "TwistedFate",
               "games": 2,
-              "rate": 15.4
+              "rate": 9.5
             },
             {
               "champion": "Sona",
               "games": 1,
-              "rate": 7.7
+              "rate": 4.8
             },
             {
               "champion": "Vladimir",
               "games": 1,
-              "rate": 7.7
+              "rate": 4.8
             }
           ]
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 7,
           "picks": [
+            {
+              "champion": "MissFortune",
+              "games": 3,
+              "rate": 42.9
+            },
             {
               "champion": "Sona",
               "games": 2,
-              "rate": 100.0
+              "rate": 28.6
+            },
+            {
+              "champion": "Caitlyn",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Lux",
+              "games": 1,
+              "rate": 14.3
             }
           ]
         }

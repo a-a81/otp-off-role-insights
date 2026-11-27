@@ -3,54 +3,75 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Karthus",
-  "updatedAt": "2026-11-25T21:30:23.803413+00:00",
+  "updatedAt": "2026-11-27T11:20:57.145197+00:00",
   "mainLane": "BOTTOM",
   "players": 2,
-  "mainLaneGames": 56,
-  "mainLaneNext": [],
+  "mainLaneGames": 54,
+  "mainLaneNext": [
+    {
+      "champion": "Velkoz",
+      "games": 1,
+      "rate": 1.9
+    }
+  ],
   "offLanes": {
     "TOP": {
-      "games": 8,
+      "games": 9,
       "picks": [
         {
           "champion": "Kled",
           "games": 8,
-          "rate": 100.0
+          "rate": 88.9
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 11.1
         }
       ]
     },
     "JUNGLE": {
-      "games": 4,
+      "games": 5,
       "picks": [
         {
           "champion": "Karthus",
-          "games": 4,
+          "games": 5,
           "rate": 100.0
         }
       ]
     },
     "MID": {
-      "games": 2,
+      "games": 4,
       "picks": [
         {
           "champion": "Karthus",
           "games": 2,
-          "rate": 100.0
+          "rate": 50.0
+        },
+        {
+          "champion": "Kled",
+          "games": 1,
+          "rate": 25.0
+        },
+        {
+          "champion": "Xerath",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     },
     "UTILITY": {
-      "games": 10,
+      "games": 8,
       "picks": [
         {
           "champion": "Velkoz",
-          "games": 8,
-          "rate": 80.0
+          "games": 6,
+          "rate": 75.0
         },
         {
           "champion": "Karthus",
           "games": 2,
-          "rate": 20.0
+          "rate": 25.0
         }
       ]
     }
@@ -58,51 +79,72 @@
   "byMainLane": {
     "BOTTOM": {
       "players": 2,
-      "mainLaneGames": 56,
-      "mainLaneNext": [],
+      "mainLaneGames": 54,
+      "mainLaneNext": [
+        {
+          "champion": "Velkoz",
+          "games": 1,
+          "rate": 1.9
+        }
+      ],
       "offLanes": {
         "TOP": {
-          "games": 8,
+          "games": 9,
           "picks": [
             {
               "champion": "Kled",
               "games": 8,
-              "rate": 100.0
+              "rate": 88.9
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 11.1
             }
           ]
         },
         "JUNGLE": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "Karthus",
-              "games": 4,
+              "games": 5,
               "rate": 100.0
             }
           ]
         },
         "MID": {
-          "games": 2,
+          "games": 4,
           "picks": [
             {
               "champion": "Karthus",
               "games": 2,
-              "rate": 100.0
+              "rate": 50.0
+            },
+            {
+              "champion": "Kled",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Xerath",
+              "games": 1,
+              "rate": 25.0
             }
           ]
         },
         "UTILITY": {
-          "games": 10,
+          "games": 8,
           "picks": [
             {
               "champion": "Velkoz",
-              "games": 8,
-              "rate": 80.0
+              "games": 6,
+              "rate": 75.0
             },
             {
               "champion": "Karthus",
               "games": 2,
-              "rate": 20.0
+              "rate": 25.0
             }
           ]
         }

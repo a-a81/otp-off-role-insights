@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lillia",
-  "updatedAt": "2026-11-25T21:30:27.466725+00:00",
+  "updatedAt": "2026-11-27T11:21:02.055661+00:00",
   "mainLane": "JUNGLE",
   "players": 26,
   "mainLaneGames": 747,
@@ -15,16 +15,16 @@
     },
     {
       "champion": "Zyra",
-      "games": 24,
-      "rate": 3.2
+      "games": 28,
+      "rate": 3.7
     },
     {
       "champion": "LeeSin",
-      "games": 18,
-      "rate": 2.4
+      "games": 17,
+      "rate": 2.3
     },
     {
-      "champion": "Elise",
+      "champion": "Taliyah",
       "games": 16,
       "rate": 2.1
     },
@@ -34,7 +34,7 @@
       "rate": 2.1
     },
     {
-      "champion": "Taliyah",
+      "champion": "Elise",
       "games": 15,
       "rate": 2.0
     },
@@ -59,29 +59,19 @@
       "rate": 1.3
     },
     {
-      "champion": "Nidalee",
-      "games": 9,
-      "rate": 1.2
+      "champion": "Belveth",
+      "games": 8,
+      "rate": 1.1
     },
     {
       "champion": "Sylas",
-      "games": 9,
-      "rate": 1.2
+      "games": 8,
+      "rate": 1.1
     },
     {
       "champion": "XinZhao",
       "games": 8,
       "rate": 1.1
-    },
-    {
-      "champion": "Belveth",
-      "games": 7,
-      "rate": 0.9
-    },
-    {
-      "champion": "Graves",
-      "games": 7,
-      "rate": 0.9
     },
     {
       "champion": "JarvanIV",
@@ -92,6 +82,16 @@
       "champion": "Naafiri",
       "games": 7,
       "rate": 0.9
+    },
+    {
+      "champion": "Nidalee",
+      "games": 7,
+      "rate": 0.9
+    },
+    {
+      "champion": "Graves",
+      "games": 6,
+      "rate": 0.8
     },
     {
       "champion": "DrMundo",
@@ -114,7 +114,17 @@
       "rate": 0.7
     },
     {
+      "champion": "Kayn",
+      "games": 5,
+      "rate": 0.7
+    },
+    {
       "champion": "Nocturne",
+      "games": 5,
+      "rate": 0.7
+    },
+    {
+      "champion": "Viego",
       "games": 5,
       "rate": 0.7
     },
@@ -124,19 +134,9 @@
       "rate": 0.5
     },
     {
-      "champion": "Kayn",
-      "games": 4,
-      "rate": 0.5
-    },
-    {
-      "champion": "Viego",
-      "games": 4,
-      "rate": 0.5
-    },
-    {
       "champion": "Jayce",
-      "games": 3,
-      "rate": 0.4
+      "games": 4,
+      "rate": 0.5
     },
     {
       "champion": "Maokai",
@@ -349,6 +349,11 @@
           "rate": 6.6
         },
         {
+          "champion": "Syndra",
+          "games": 4,
+          "rate": 6.6
+        },
+        {
           "champion": "Taliyah",
           "games": 4,
           "rate": 6.6
@@ -359,22 +364,17 @@
           "rate": 4.9
         },
         {
-          "champion": "Syndra",
-          "games": 3,
-          "rate": 4.9
-        },
-        {
           "champion": "Viktor",
           "games": 3,
           "rate": 4.9
         },
         {
-          "champion": "Yone",
-          "games": 3,
-          "rate": 4.9
+          "champion": "Lissandra",
+          "games": 2,
+          "rate": 3.3
         },
         {
-          "champion": "Lissandra",
+          "champion": "Yone",
           "games": 2,
           "rate": 3.3
         },
@@ -421,32 +421,32 @@
       ]
     },
     "BOTTOM": {
-      "games": 75,
+      "games": 76,
       "picks": [
         {
           "champion": "Jhin",
           "games": 23,
-          "rate": 30.7
+          "rate": 30.3
         },
         {
           "champion": "Jinx",
-          "games": 14,
-          "rate": 18.7
+          "games": 12,
+          "rate": 15.8
+        },
+        {
+          "champion": "MissFortune",
+          "games": 7,
+          "rate": 9.2
+        },
+        {
+          "champion": "Corki",
+          "games": 5,
+          "rate": 6.6
         },
         {
           "champion": "Kaisa",
           "games": 5,
-          "rate": 6.7
-        },
-        {
-          "champion": "MissFortune",
-          "games": 5,
-          "rate": 6.7
-        },
-        {
-          "champion": "Corki",
-          "games": 4,
-          "rate": 5.3
+          "rate": 6.6
         },
         {
           "champion": "Yunara",
@@ -456,27 +456,27 @@
         {
           "champion": "Ashe",
           "games": 3,
-          "rate": 4.0
+          "rate": 3.9
         },
         {
           "champion": "Zeri",
           "games": 3,
-          "rate": 4.0
+          "rate": 3.9
         },
         {
           "champion": "Aphelios",
           "games": 2,
-          "rate": 2.7
+          "rate": 2.6
         },
         {
           "champion": "Smolder",
           "games": 2,
-          "rate": 2.7
+          "rate": 2.6
         },
         {
           "champion": "Varus",
           "games": 2,
-          "rate": 2.7
+          "rate": 2.6
         },
         {
           "champion": "Caitlyn",
@@ -521,47 +521,42 @@
       ]
     },
     "UTILITY": {
-      "games": 82,
+      "games": 81,
       "picks": [
         {
           "champion": "Blitzcrank",
           "games": 8,
-          "rate": 9.8
+          "rate": 9.9
         },
         {
           "champion": "Elise",
           "games": 8,
-          "rate": 9.8
+          "rate": 9.9
         },
         {
           "champion": "Neeko",
           "games": 6,
-          "rate": 7.3
+          "rate": 7.4
         },
         {
           "champion": "Rakan",
           "games": 6,
-          "rate": 7.3
+          "rate": 7.4
         },
         {
           "champion": "Nautilus",
           "games": 5,
-          "rate": 6.1
+          "rate": 6.2
         },
         {
           "champion": "Rell",
           "games": 5,
-          "rate": 6.1
+          "rate": 6.2
         },
         {
           "champion": "Thresh",
           "games": 5,
-          "rate": 6.1
-        },
-        {
-          "champion": "Karma",
-          "games": 4,
-          "rate": 4.9
+          "rate": 6.2
         },
         {
           "champion": "Nidalee",
@@ -570,6 +565,16 @@
         },
         {
           "champion": "Jax",
+          "games": 3,
+          "rate": 3.7
+        },
+        {
+          "champion": "Karma",
+          "games": 3,
+          "rate": 3.7
+        },
+        {
+          "champion": "Lulu",
           "games": 3,
           "rate": 3.7
         },
@@ -586,27 +591,17 @@
         {
           "champion": "Janna",
           "games": 2,
-          "rate": 2.4
-        },
-        {
-          "champion": "Lulu",
-          "games": 2,
-          "rate": 2.4
+          "rate": 2.5
         },
         {
           "champion": "Morgana",
           "games": 2,
-          "rate": 2.4
-        },
-        {
-          "champion": "Nami",
-          "games": 2,
-          "rate": 2.4
+          "rate": 2.5
         },
         {
           "champion": "Yuumi",
           "games": 2,
-          "rate": 2.4
+          "rate": 2.5
         },
         {
           "champion": "Alistar",
@@ -640,6 +635,11 @@
         },
         {
           "champion": "Milio",
+          "games": 1,
+          "rate": 1.2
+        },
+        {
+          "champion": "Nami",
           "games": 1,
           "rate": 1.2
         },
@@ -683,16 +683,16 @@
         },
         {
           "champion": "Zyra",
-          "games": 24,
-          "rate": 3.2
+          "games": 28,
+          "rate": 3.7
         },
         {
           "champion": "LeeSin",
-          "games": 18,
-          "rate": 2.4
+          "games": 17,
+          "rate": 2.3
         },
         {
-          "champion": "Elise",
+          "champion": "Taliyah",
           "games": 16,
           "rate": 2.1
         },
@@ -702,7 +702,7 @@
           "rate": 2.1
         },
         {
-          "champion": "Taliyah",
+          "champion": "Elise",
           "games": 15,
           "rate": 2.0
         },
@@ -727,29 +727,19 @@
           "rate": 1.3
         },
         {
-          "champion": "Nidalee",
-          "games": 9,
-          "rate": 1.2
+          "champion": "Belveth",
+          "games": 8,
+          "rate": 1.1
         },
         {
           "champion": "Sylas",
-          "games": 9,
-          "rate": 1.2
+          "games": 8,
+          "rate": 1.1
         },
         {
           "champion": "XinZhao",
           "games": 8,
           "rate": 1.1
-        },
-        {
-          "champion": "Belveth",
-          "games": 7,
-          "rate": 0.9
-        },
-        {
-          "champion": "Graves",
-          "games": 7,
-          "rate": 0.9
         },
         {
           "champion": "JarvanIV",
@@ -760,6 +750,16 @@
           "champion": "Naafiri",
           "games": 7,
           "rate": 0.9
+        },
+        {
+          "champion": "Nidalee",
+          "games": 7,
+          "rate": 0.9
+        },
+        {
+          "champion": "Graves",
+          "games": 6,
+          "rate": 0.8
         },
         {
           "champion": "DrMundo",
@@ -782,7 +782,17 @@
           "rate": 0.7
         },
         {
+          "champion": "Kayn",
+          "games": 5,
+          "rate": 0.7
+        },
+        {
           "champion": "Nocturne",
+          "games": 5,
+          "rate": 0.7
+        },
+        {
+          "champion": "Viego",
           "games": 5,
           "rate": 0.7
         },
@@ -792,19 +802,9 @@
           "rate": 0.5
         },
         {
-          "champion": "Kayn",
-          "games": 4,
-          "rate": 0.5
-        },
-        {
-          "champion": "Viego",
-          "games": 4,
-          "rate": 0.5
-        },
-        {
           "champion": "Jayce",
-          "games": 3,
-          "rate": 0.4
+          "games": 4,
+          "rate": 0.5
         },
         {
           "champion": "Maokai",
@@ -1017,6 +1017,11 @@
               "rate": 6.6
             },
             {
+              "champion": "Syndra",
+              "games": 4,
+              "rate": 6.6
+            },
+            {
               "champion": "Taliyah",
               "games": 4,
               "rate": 6.6
@@ -1027,22 +1032,17 @@
               "rate": 4.9
             },
             {
-              "champion": "Syndra",
-              "games": 3,
-              "rate": 4.9
-            },
-            {
               "champion": "Viktor",
               "games": 3,
               "rate": 4.9
             },
             {
-              "champion": "Yone",
-              "games": 3,
-              "rate": 4.9
+              "champion": "Lissandra",
+              "games": 2,
+              "rate": 3.3
             },
             {
-              "champion": "Lissandra",
+              "champion": "Yone",
               "games": 2,
               "rate": 3.3
             },
@@ -1089,32 +1089,32 @@
           ]
         },
         "BOTTOM": {
-          "games": 75,
+          "games": 76,
           "picks": [
             {
               "champion": "Jhin",
               "games": 23,
-              "rate": 30.7
+              "rate": 30.3
             },
             {
               "champion": "Jinx",
-              "games": 14,
-              "rate": 18.7
+              "games": 12,
+              "rate": 15.8
+            },
+            {
+              "champion": "MissFortune",
+              "games": 7,
+              "rate": 9.2
+            },
+            {
+              "champion": "Corki",
+              "games": 5,
+              "rate": 6.6
             },
             {
               "champion": "Kaisa",
               "games": 5,
-              "rate": 6.7
-            },
-            {
-              "champion": "MissFortune",
-              "games": 5,
-              "rate": 6.7
-            },
-            {
-              "champion": "Corki",
-              "games": 4,
-              "rate": 5.3
+              "rate": 6.6
             },
             {
               "champion": "Yunara",
@@ -1124,27 +1124,27 @@
             {
               "champion": "Ashe",
               "games": 3,
-              "rate": 4.0
+              "rate": 3.9
             },
             {
               "champion": "Zeri",
               "games": 3,
-              "rate": 4.0
+              "rate": 3.9
             },
             {
               "champion": "Aphelios",
               "games": 2,
-              "rate": 2.7
+              "rate": 2.6
             },
             {
               "champion": "Smolder",
               "games": 2,
-              "rate": 2.7
+              "rate": 2.6
             },
             {
               "champion": "Varus",
               "games": 2,
-              "rate": 2.7
+              "rate": 2.6
             },
             {
               "champion": "Caitlyn",
@@ -1189,47 +1189,42 @@
           ]
         },
         "UTILITY": {
-          "games": 82,
+          "games": 81,
           "picks": [
             {
               "champion": "Blitzcrank",
               "games": 8,
-              "rate": 9.8
+              "rate": 9.9
             },
             {
               "champion": "Elise",
               "games": 8,
-              "rate": 9.8
+              "rate": 9.9
             },
             {
               "champion": "Neeko",
               "games": 6,
-              "rate": 7.3
+              "rate": 7.4
             },
             {
               "champion": "Rakan",
               "games": 6,
-              "rate": 7.3
+              "rate": 7.4
             },
             {
               "champion": "Nautilus",
               "games": 5,
-              "rate": 6.1
+              "rate": 6.2
             },
             {
               "champion": "Rell",
               "games": 5,
-              "rate": 6.1
+              "rate": 6.2
             },
             {
               "champion": "Thresh",
               "games": 5,
-              "rate": 6.1
-            },
-            {
-              "champion": "Karma",
-              "games": 4,
-              "rate": 4.9
+              "rate": 6.2
             },
             {
               "champion": "Nidalee",
@@ -1238,6 +1233,16 @@
             },
             {
               "champion": "Jax",
+              "games": 3,
+              "rate": 3.7
+            },
+            {
+              "champion": "Karma",
+              "games": 3,
+              "rate": 3.7
+            },
+            {
+              "champion": "Lulu",
               "games": 3,
               "rate": 3.7
             },
@@ -1254,27 +1259,17 @@
             {
               "champion": "Janna",
               "games": 2,
-              "rate": 2.4
-            },
-            {
-              "champion": "Lulu",
-              "games": 2,
-              "rate": 2.4
+              "rate": 2.5
             },
             {
               "champion": "Morgana",
               "games": 2,
-              "rate": 2.4
-            },
-            {
-              "champion": "Nami",
-              "games": 2,
-              "rate": 2.4
+              "rate": 2.5
             },
             {
               "champion": "Yuumi",
               "games": 2,
-              "rate": 2.4
+              "rate": 2.5
             },
             {
               "champion": "Alistar",
@@ -1308,6 +1303,11 @@
             },
             {
               "champion": "Milio",
+              "games": 1,
+              "rate": 1.2
+            },
+            {
+              "champion": "Nami",
               "games": 1,
               "rate": 1.2
             },

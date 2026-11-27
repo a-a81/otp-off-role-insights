@@ -3,243 +3,95 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Syndra",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
-  "mainLane": "BOTTOM",
-  "players": 3,
-  "mainLaneGames": 71,
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
+  "mainLane": "MID",
+  "players": 2,
+  "mainLaneGames": 56,
   "mainLaneNext": [
     {
-      "champion": "Brand",
-      "games": 5,
-      "rate": 7.0
+      "champion": "Ahri",
+      "games": 4,
+      "rate": 7.1
     },
     {
-      "champion": "Hwei",
-      "games": 2,
-      "rate": 2.8
-    },
-    {
-      "champion": "Lucian",
-      "games": 2,
-      "rate": 2.8
-    },
-    {
-      "champion": "Kaisa",
+      "champion": "Lissandra",
       "games": 1,
-      "rate": 1.4
+      "rate": 1.8
+    },
+    {
+      "champion": "Sylas",
+      "games": 1,
+      "rate": 1.8
+    },
+    {
+      "champion": "Taliyah",
+      "games": 1,
+      "rate": 1.8
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 3,
-      "picks": [
-        {
-          "champion": "Anivia",
-          "games": 1,
-          "rate": 33.3
-        },
-        {
-          "champion": "Syndra",
-          "games": 1,
-          "rate": 33.3
-        },
-        {
-          "champion": "Zac",
-          "games": 1,
-          "rate": 33.3
-        }
-      ]
-    },
-    "JUNGLE": {
-      "games": 5,
-      "picks": [
-        {
-          "champion": "Evelynn",
-          "games": 2,
-          "rate": 40.0
-        },
-        {
-          "champion": "Shyvana",
-          "games": 2,
-          "rate": 40.0
-        },
-        {
-          "champion": "JarvanIV",
-          "games": 1,
-          "rate": 20.0
-        }
-      ]
-    },
-    "MID": {
       "games": 12,
       "picks": [
         {
           "champion": "Syndra",
-          "games": 8,
-          "rate": 66.7
+          "games": 10,
+          "rate": 83.3
         },
         {
-          "champion": "Lux",
-          "games": 3,
-          "rate": 25.0
+          "champion": "Gnar",
+          "games": 1,
+          "rate": 8.3
         },
         {
-          "champion": "Zac",
+          "champion": "Taliyah",
           "games": 1,
           "rate": 8.3
         }
       ]
     },
-    "UTILITY": {
-      "games": 28,
+    "JUNGLE": {
+      "games": 1,
       "picks": [
         {
-          "champion": "Sona",
-          "games": 8,
-          "rate": 28.6
-        },
-        {
-          "champion": "Seraphine",
-          "games": 7,
-          "rate": 25.0
-        },
-        {
-          "champion": "Elise",
-          "games": 6,
-          "rate": 21.4
-        },
-        {
-          "champion": "Nami",
-          "games": 6,
-          "rate": 21.4
-        },
-        {
-          "champion": "Pyke",
+          "champion": "Taliyah",
           "games": 1,
-          "rate": 3.6
+          "rate": 100.0
+        }
+      ]
+    },
+    "BOTTOM": {
+      "games": 9,
+      "picks": [
+        {
+          "champion": "Syndra",
+          "games": 8,
+          "rate": 88.9
+        },
+        {
+          "champion": "Lux",
+          "games": 1,
+          "rate": 11.1
+        }
+      ]
+    },
+    "UTILITY": {
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Blitzcrank",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Karma",
+          "games": 1,
+          "rate": 50.0
         }
       ]
     }
   },
   "byMainLane": {
-    "BOTTOM": {
-      "players": 3,
-      "mainLaneGames": 71,
-      "mainLaneNext": [
-        {
-          "champion": "Brand",
-          "games": 5,
-          "rate": 7.0
-        },
-        {
-          "champion": "Hwei",
-          "games": 2,
-          "rate": 2.8
-        },
-        {
-          "champion": "Lucian",
-          "games": 2,
-          "rate": 2.8
-        },
-        {
-          "champion": "Kaisa",
-          "games": 1,
-          "rate": 1.4
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Anivia",
-              "games": 1,
-              "rate": 33.3
-            },
-            {
-              "champion": "Syndra",
-              "games": 1,
-              "rate": 33.3
-            },
-            {
-              "champion": "Zac",
-              "games": 1,
-              "rate": 33.3
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Evelynn",
-              "games": 2,
-              "rate": 40.0
-            },
-            {
-              "champion": "Shyvana",
-              "games": 2,
-              "rate": 40.0
-            },
-            {
-              "champion": "JarvanIV",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 12,
-          "picks": [
-            {
-              "champion": "Syndra",
-              "games": 8,
-              "rate": 66.7
-            },
-            {
-              "champion": "Lux",
-              "games": 3,
-              "rate": 25.0
-            },
-            {
-              "champion": "Zac",
-              "games": 1,
-              "rate": 8.3
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 28,
-          "picks": [
-            {
-              "champion": "Sona",
-              "games": 8,
-              "rate": 28.6
-            },
-            {
-              "champion": "Seraphine",
-              "games": 7,
-              "rate": 25.0
-            },
-            {
-              "champion": "Elise",
-              "games": 6,
-              "rate": 21.4
-            },
-            {
-              "champion": "Nami",
-              "games": 6,
-              "rate": 21.4
-            },
-            {
-              "champion": "Pyke",
-              "games": 1,
-              "rate": 3.6
-            }
-          ]
-        }
-      }
-    },
     "MID": {
       "players": 2,
       "mainLaneGames": 56,
@@ -323,6 +175,99 @@
               "champion": "Karma",
               "games": 1,
               "rate": 50.0
+            }
+          ]
+        }
+      }
+    },
+    "BOTTOM": {
+      "players": 2,
+      "mainLaneGames": 53,
+      "mainLaneNext": [
+        {
+          "champion": "Brand",
+          "games": 5,
+          "rate": 9.4
+        },
+        {
+          "champion": "Lucian",
+          "games": 2,
+          "rate": 3.8
+        },
+        {
+          "champion": "Hwei",
+          "games": 1,
+          "rate": 1.9
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Zac",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Evelynn",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Shyvana",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "JarvanIV",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Syndra",
+              "games": 6,
+              "rate": 60.0
+            },
+            {
+              "champion": "Lux",
+              "games": 3,
+              "rate": 30.0
+            },
+            {
+              "champion": "Zac",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Elise",
+              "games": 6,
+              "rate": 60.0
+            },
+            {
+              "champion": "Sona",
+              "games": 3,
+              "rate": 30.0
+            },
+            {
+              "champion": "Pyke",
+              "games": 1,
+              "rate": 10.0
             }
           ]
         }

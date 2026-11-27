@@ -3,50 +3,60 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "KogMaw",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
   "mainLane": "BOTTOM",
   "players": 2,
-  "mainLaneGames": 50,
+  "mainLaneGames": 53,
   "mainLaneNext": [
     {
       "champion": "Jhin",
-      "games": 4,
-      "rate": 8.0
+      "games": 2,
+      "rate": 3.8
     },
     {
       "champion": "Aphelios",
       "games": 1,
-      "rate": 2.0
+      "rate": 1.9
+    },
+    {
+      "champion": "Smolder",
+      "games": 1,
+      "rate": 1.9
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 13,
+      "games": 10,
       "picks": [
         {
           "champion": "KogMaw",
-          "games": 11,
-          "rate": 84.6
+          "games": 8,
+          "rate": 80.0
         },
         {
           "champion": "Teemo",
           "games": 1,
-          "rate": 7.7
+          "rate": 10.0
         },
         {
           "champion": "Yorick",
           "games": 1,
-          "rate": 7.7
+          "rate": 10.0
         }
       ]
     },
     "JUNGLE": {
-      "games": 1,
+      "games": 2,
       "picks": [
+        {
+          "champion": "KogMaw",
+          "games": 1,
+          "rate": 50.0
+        },
         {
           "champion": "Naafiri",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
         }
       ]
     },
@@ -55,13 +65,8 @@
       "picks": [
         {
           "champion": "KogMaw",
-          "games": 4,
-          "rate": 66.7
-        },
-        {
-          "champion": "Leblanc",
-          "games": 1,
-          "rate": 16.7
+          "games": 5,
+          "rate": 83.3
         },
         {
           "champion": "Veigar",
@@ -71,12 +76,17 @@
       ]
     },
     "UTILITY": {
-      "games": 7,
+      "games": 6,
       "picks": [
         {
           "champion": "Bard",
-          "games": 7,
-          "rate": 100.0
+          "games": 5,
+          "rate": 83.3
+        },
+        {
+          "champion": "Leona",
+          "games": 1,
+          "rate": 16.7
         }
       ]
     }
@@ -84,47 +94,57 @@
   "byMainLane": {
     "BOTTOM": {
       "players": 2,
-      "mainLaneGames": 50,
+      "mainLaneGames": 53,
       "mainLaneNext": [
         {
           "champion": "Jhin",
-          "games": 4,
-          "rate": 8.0
+          "games": 2,
+          "rate": 3.8
         },
         {
           "champion": "Aphelios",
           "games": 1,
-          "rate": 2.0
+          "rate": 1.9
+        },
+        {
+          "champion": "Smolder",
+          "games": 1,
+          "rate": 1.9
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 13,
+          "games": 10,
           "picks": [
             {
               "champion": "KogMaw",
-              "games": 11,
-              "rate": 84.6
+              "games": 8,
+              "rate": 80.0
             },
             {
               "champion": "Teemo",
               "games": 1,
-              "rate": 7.7
+              "rate": 10.0
             },
             {
               "champion": "Yorick",
               "games": 1,
-              "rate": 7.7
+              "rate": 10.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 1,
+          "games": 2,
           "picks": [
+            {
+              "champion": "KogMaw",
+              "games": 1,
+              "rate": 50.0
+            },
             {
               "champion": "Naafiri",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
             }
           ]
         },
@@ -133,13 +153,8 @@
           "picks": [
             {
               "champion": "KogMaw",
-              "games": 4,
-              "rate": 66.7
-            },
-            {
-              "champion": "Leblanc",
-              "games": 1,
-              "rate": 16.7
+              "games": 5,
+              "rate": 83.3
             },
             {
               "champion": "Veigar",
@@ -149,12 +164,17 @@
           ]
         },
         "UTILITY": {
-          "games": 7,
+          "games": 6,
           "picks": [
             {
               "champion": "Bard",
-              "games": 7,
-              "rate": 100.0
+              "games": 5,
+              "rate": 83.3
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 16.7
             }
           ]
         }

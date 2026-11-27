@@ -3,143 +3,80 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Brand",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
-  "mainLane": "MID",
-  "players": 2,
-  "mainLaneGames": 48,
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
+  "mainLane": "BOTTOM",
+  "players": 1,
+  "mainLaneGames": 23,
   "mainLaneNext": [
     {
-      "champion": "TwistedFate",
-      "games": 5,
-      "rate": 10.4
+      "champion": "Jhin",
+      "games": 3,
+      "rate": 13.0
     },
     {
-      "champion": "Hwei",
+      "champion": "Draven",
       "games": 1,
-      "rate": 2.1
+      "rate": 4.3
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 10,
+      "games": 4,
       "picks": [
         {
-          "champion": "Brand",
-          "games": 8,
-          "rate": 80.0
+          "champion": "Olaf",
+          "games": 2,
+          "rate": 50.0
         },
         {
-          "champion": "Mordekaiser",
+          "champion": "Illaoi",
           "games": 1,
-          "rate": 10.0
+          "rate": 25.0
         },
         {
-          "champion": "Yorick",
+          "champion": "Ivern",
           "games": 1,
-          "rate": 10.0
+          "rate": 25.0
         }
       ]
     },
     "JUNGLE": {
-      "games": 1,
+      "games": 2,
       "picks": [
         {
-          "champion": "Brand",
-          "games": 1,
+          "champion": "Ivern",
+          "games": 2,
           "rate": 100.0
         }
       ]
     },
-    "BOTTOM": {
-      "games": 17,
+    "MID": {
+      "games": 9,
       "picks": [
         {
-          "champion": "Brand",
-          "games": 17,
-          "rate": 100.0
+          "champion": "Chogath",
+          "games": 8,
+          "rate": 88.9
+        },
+        {
+          "champion": "Annie",
+          "games": 1,
+          "rate": 11.1
         }
       ]
     },
     "UTILITY": {
-      "games": 4,
+      "games": 2,
       "picks": [
         {
-          "champion": "Brand",
-          "games": 4,
+          "champion": "Nautilus",
+          "games": 2,
           "rate": 100.0
         }
       ]
     }
   },
   "byMainLane": {
-    "MID": {
-      "players": 2,
-      "mainLaneGames": 48,
-      "mainLaneNext": [
-        {
-          "champion": "TwistedFate",
-          "games": 5,
-          "rate": 10.4
-        },
-        {
-          "champion": "Hwei",
-          "games": 1,
-          "rate": 2.1
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 10,
-          "picks": [
-            {
-              "champion": "Brand",
-              "games": 8,
-              "rate": 80.0
-            },
-            {
-              "champion": "Mordekaiser",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Yorick",
-              "games": 1,
-              "rate": 10.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Brand",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 17,
-          "picks": [
-            {
-              "champion": "Brand",
-              "games": 17,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "Brand",
-              "games": 4,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
     "BOTTOM": {
       "players": 1,
       "mainLaneGames": 23,
@@ -207,6 +144,47 @@
             {
               "champion": "Nautilus",
               "games": 2,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "MID": {
+      "players": 1,
+      "mainLaneGames": 23,
+      "mainLaneNext": [],
+      "offLanes": {
+        "TOP": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Brand",
+              "games": 4,
+              "rate": 100.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 12,
+          "picks": [
+            {
+              "champion": "Brand",
+              "games": 12,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Brand",
+              "games": 1,
               "rate": 100.0
             }
           ]

@@ -3,20 +3,15 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Senna",
-  "updatedAt": "2026-11-25T20:49:40.985115+00:00",
+  "updatedAt": "2026-11-27T10:34:08.096656+00:00",
   "mainLane": "UTILITY",
   "players": 10,
-  "mainLaneGames": 338,
+  "mainLaneGames": 336,
   "mainLaneNext": [
     {
       "champion": "Nami",
       "games": 6,
       "rate": 1.8
-    },
-    {
-      "champion": "Leona",
-      "games": 4,
-      "rate": 1.2
     },
     {
       "champion": "Nautilus",
@@ -25,6 +20,11 @@
     },
     {
       "champion": "Alistar",
+      "games": 3,
+      "rate": 0.9
+    },
+    {
+      "champion": "Leona",
       "games": 3,
       "rate": 0.9
     },
@@ -96,37 +96,32 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 7,
+      "games": 6,
       "picks": [
         {
           "champion": "Aatrox",
           "games": 2,
-          "rate": 28.6
+          "rate": 33.3
         },
         {
           "champion": "Gnar",
           "games": 1,
-          "rate": 14.3
+          "rate": 16.7
         },
         {
           "champion": "Kayle",
           "games": 1,
-          "rate": 14.3
+          "rate": 16.7
         },
         {
           "champion": "Poppy",
           "games": 1,
-          "rate": 14.3
+          "rate": 16.7
         },
         {
           "champion": "Shen",
           "games": 1,
-          "rate": 14.3
-        },
-        {
-          "champion": "Yorick",
-          "games": 1,
-          "rate": 14.3
+          "rate": 16.7
         }
       ]
     },
@@ -176,72 +171,77 @@
       ]
     },
     "BOTTOM": {
-      "games": 21,
+      "games": 24,
       "picks": [
         {
           "champion": "Zeri",
           "games": 4,
-          "rate": 19.0
+          "rate": 16.7
+        },
+        {
+          "champion": "Kaisa",
+          "games": 3,
+          "rate": 12.5
         },
         {
           "champion": "KogMaw",
           "games": 3,
-          "rate": 14.3
+          "rate": 12.5
         },
         {
-          "champion": "Kaisa",
+          "champion": "Jhin",
           "games": 2,
-          "rate": 9.5
+          "rate": 8.3
         },
         {
           "champion": "TahmKench",
           "games": 2,
-          "rate": 9.5
+          "rate": 8.3
         },
         {
           "champion": "Yunara",
           "games": 2,
-          "rate": 9.5
+          "rate": 8.3
+        },
+        {
+          "champion": "Caitlyn",
+          "games": 1,
+          "rate": 4.2
         },
         {
           "champion": "Ezreal",
           "games": 1,
-          "rate": 4.8
-        },
-        {
-          "champion": "Jhin",
-          "games": 1,
-          "rate": 4.8
+          "rate": 4.2
         },
         {
           "champion": "Jinx",
           "games": 1,
-          "rate": 4.8
+          "rate": 4.2
         },
         {
           "champion": "Karthus",
           "games": 1,
-          "rate": 4.8
+          "rate": 4.2
         },
         {
           "champion": "Senna",
           "games": 1,
-          "rate": 4.8
+          "rate": 4.2
         },
         {
           "champion": "Smolder",
           "games": 1,
-          "rate": 4.8
+          "rate": 4.2
         },
         {
           "champion": "Xayah",
           "games": 1,
-          "rate": 4.8
+          "rate": 4.2
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 4.8
+          "rate": 4.2
         }
       ]
     }
@@ -249,17 +249,12 @@
   "byMainLane": {
     "UTILITY": {
       "players": 10,
-      "mainLaneGames": 338,
+      "mainLaneGames": 336,
       "mainLaneNext": [
         {
           "champion": "Nami",
           "games": 6,
           "rate": 1.8
-        },
-        {
-          "champion": "Leona",
-          "games": 4,
-          "rate": 1.2
         },
         {
           "champion": "Nautilus",
@@ -268,6 +263,11 @@
         },
         {
           "champion": "Alistar",
+          "games": 3,
+          "rate": 0.9
+        },
+        {
+          "champion": "Leona",
           "games": 3,
           "rate": 0.9
         },
@@ -339,37 +339,32 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 7,
+          "games": 6,
           "picks": [
             {
               "champion": "Aatrox",
               "games": 2,
-              "rate": 28.6
+              "rate": 33.3
             },
             {
               "champion": "Gnar",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             },
             {
               "champion": "Kayle",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             },
             {
               "champion": "Poppy",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             },
             {
               "champion": "Shen",
               "games": 1,
-              "rate": 14.3
-            },
-            {
-              "champion": "Yorick",
-              "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             }
           ]
         },
@@ -419,72 +414,77 @@
           ]
         },
         "BOTTOM": {
-          "games": 21,
+          "games": 24,
           "picks": [
             {
               "champion": "Zeri",
               "games": 4,
-              "rate": 19.0
+              "rate": 16.7
+            },
+            {
+              "champion": "Kaisa",
+              "games": 3,
+              "rate": 12.5
             },
             {
               "champion": "KogMaw",
               "games": 3,
-              "rate": 14.3
+              "rate": 12.5
             },
             {
-              "champion": "Kaisa",
+              "champion": "Jhin",
               "games": 2,
-              "rate": 9.5
+              "rate": 8.3
             },
             {
               "champion": "TahmKench",
               "games": 2,
-              "rate": 9.5
+              "rate": 8.3
             },
             {
               "champion": "Yunara",
               "games": 2,
-              "rate": 9.5
+              "rate": 8.3
+            },
+            {
+              "champion": "Caitlyn",
+              "games": 1,
+              "rate": 4.2
             },
             {
               "champion": "Ezreal",
               "games": 1,
-              "rate": 4.8
-            },
-            {
-              "champion": "Jhin",
-              "games": 1,
-              "rate": 4.8
+              "rate": 4.2
             },
             {
               "champion": "Jinx",
               "games": 1,
-              "rate": 4.8
+              "rate": 4.2
             },
             {
               "champion": "Karthus",
               "games": 1,
-              "rate": 4.8
+              "rate": 4.2
             },
             {
               "champion": "Senna",
               "games": 1,
-              "rate": 4.8
+              "rate": 4.2
             },
             {
               "champion": "Smolder",
               "games": 1,
-              "rate": 4.8
+              "rate": 4.2
             },
             {
               "champion": "Xayah",
               "games": 1,
-              "rate": 4.8
+              "rate": 4.2
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 4.8
+              "rate": 4.2
             }
           ]
         }

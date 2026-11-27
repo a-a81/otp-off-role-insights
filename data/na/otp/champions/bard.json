@@ -3,21 +3,32 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Bard",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
   "mainLane": "UTILITY",
-  "players": 1,
-  "mainLaneGames": 37,
+  "players": 2,
+  "mainLaneGames": 57,
   "mainLaneNext": [
     {
       "champion": "Alistar",
+      "games": 2,
+      "rate": 3.5
+    },
+    {
+      "champion": "Nautilus",
       "games": 1,
-      "rate": 2.7
+      "rate": 1.8
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Ornn",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "JUNGLE": {
       "games": 1,
@@ -30,35 +41,72 @@
       ]
     },
     "MID": {
-      "games": 1,
+      "games": 16,
       "picks": [
+        {
+          "champion": "Syndra",
+          "games": 9,
+          "rate": 56.2
+        },
+        {
+          "champion": "Cassiopeia",
+          "games": 4,
+          "rate": 25.0
+        },
+        {
+          "champion": "Galio",
+          "games": 1,
+          "rate": 6.2
+        },
+        {
+          "champion": "Lissandra",
+          "games": 1,
+          "rate": 6.2
+        },
         {
           "champion": "Malzahar",
           "games": 1,
-          "rate": 100.0
+          "rate": 6.2
         }
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 4,
+      "picks": [
+        {
+          "champion": "Velkoz",
+          "games": 4,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "UTILITY": {
-      "players": 1,
-      "mainLaneGames": 37,
+      "players": 2,
+      "mainLaneGames": 57,
       "mainLaneNext": [
         {
           "champion": "Alistar",
+          "games": 2,
+          "rate": 3.5
+        },
+        {
+          "champion": "Nautilus",
           "games": 1,
-          "rate": 2.7
+          "rate": 1.8
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Ornn",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "JUNGLE": {
           "games": 1,
@@ -71,18 +119,44 @@
           ]
         },
         "MID": {
-          "games": 1,
+          "games": 16,
           "picks": [
+            {
+              "champion": "Syndra",
+              "games": 9,
+              "rate": 56.2
+            },
+            {
+              "champion": "Cassiopeia",
+              "games": 4,
+              "rate": 25.0
+            },
+            {
+              "champion": "Galio",
+              "games": 1,
+              "rate": 6.2
+            },
+            {
+              "champion": "Lissandra",
+              "games": 1,
+              "rate": 6.2
+            },
             {
               "champion": "Malzahar",
               "games": 1,
-              "rate": 100.0
+              "rate": 6.2
             }
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Velkoz",
+              "games": 4,
+              "rate": 100.0
+            }
+          ]
         }
       }
     }

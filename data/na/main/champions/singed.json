@@ -3,20 +3,15 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Singed",
-  "updatedAt": "2026-11-25T19:43:27.443517+00:00",
+  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
   "mainLane": "TOP",
   "players": 2,
-  "mainLaneGames": 74,
+  "mainLaneGames": 71,
   "mainLaneNext": [
-    {
-      "champion": "Karthus",
-      "games": 2,
-      "rate": 2.7
-    },
     {
       "champion": "Sion",
       "games": 2,
-      "rate": 2.7
+      "rate": 2.8
     },
     {
       "champion": "MasterYi",
@@ -36,8 +31,14 @@
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "MID": {
       "games": 3,
@@ -60,17 +61,22 @@
       ]
     },
     "UTILITY": {
-      "games": 2,
+      "games": 4,
       "picks": [
         {
-          "champion": "Bard",
-          "games": 1,
+          "champion": "Singed",
+          "games": 2,
           "rate": 50.0
         },
         {
-          "champion": "Singed",
+          "champion": "Bard",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
+        },
+        {
+          "champion": "Nami",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     }
@@ -78,17 +84,12 @@
   "byMainLane": {
     "TOP": {
       "players": 2,
-      "mainLaneGames": 74,
+      "mainLaneGames": 71,
       "mainLaneNext": [
-        {
-          "champion": "Karthus",
-          "games": 2,
-          "rate": 2.7
-        },
         {
           "champion": "Sion",
           "games": 2,
-          "rate": 2.7
+          "rate": 2.8
         },
         {
           "champion": "MasterYi",
@@ -108,8 +109,14 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Chogath",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "MID": {
           "games": 3,
@@ -132,17 +139,22 @@
           ]
         },
         "UTILITY": {
-          "games": 2,
+          "games": 4,
           "picks": [
             {
-              "champion": "Bard",
-              "games": 1,
+              "champion": "Singed",
+              "games": 2,
               "rate": 50.0
             },
             {
-              "champion": "Singed",
+              "champion": "Bard",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
+            },
+            {
+              "champion": "Nami",
+              "games": 1,
+              "rate": 25.0
             }
           ]
         }

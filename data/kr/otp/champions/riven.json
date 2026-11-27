@@ -3,21 +3,11 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Riven",
-  "updatedAt": "2026-11-25T21:30:23.803413+00:00",
-  "mainLane": "TOP",
+  "updatedAt": "2026-11-27T11:20:57.145197+00:00",
+  "mainLane": "MID",
   "players": 2,
   "mainLaneGames": 46,
   "mainLaneNext": [
-    {
-      "champion": "Fiora",
-      "games": 3,
-      "rate": 6.5
-    },
-    {
-      "champion": "MonkeyKing",
-      "games": 1,
-      "rate": 2.2
-    },
     {
       "champion": "Yasuo",
       "games": 1,
@@ -25,43 +15,47 @@
     }
   ],
   "offLanes": {
-    "JUNGLE": {
-      "games": 2,
-      "picks": [
-        {
-          "champion": "MonkeyKing",
-          "games": 2,
-          "rate": 100.0
-        }
-      ]
-    },
-    "MID": {
-      "games": 22,
+    "TOP": {
+      "games": 19,
       "picks": [
         {
           "champion": "Riven",
-          "games": 18,
-          "rate": 81.8
+          "games": 16,
+          "rate": 84.2
         },
         {
-          "champion": "TwistedFate",
-          "games": 3,
-          "rate": 13.6
+          "champion": "Akali",
+          "games": 1,
+          "rate": 5.3
+        },
+        {
+          "champion": "Fiora",
+          "games": 1,
+          "rate": 5.3
         },
         {
           "champion": "Yasuo",
           "games": 1,
-          "rate": 4.5
+          "rate": 5.3
         }
       ]
     },
+    "JUNGLE": {
+      "games": 0,
+      "picks": []
+    },
     "BOTTOM": {
-      "games": 1,
+      "games": 6,
       "picks": [
         {
           "champion": "Riven",
+          "games": 5,
+          "rate": 83.3
+        },
+        {
+          "champion": "Yasuo",
           "games": 1,
-          "rate": 100.0
+          "rate": 16.7
         }
       ]
     },
@@ -69,7 +63,7 @@
       "games": 9,
       "picks": [
         {
-          "champion": "Camille",
+          "champion": "Leblanc",
           "games": 3,
           "rate": 33.3
         },
@@ -79,9 +73,9 @@
           "rate": 22.2
         },
         {
-          "champion": "Alistar",
-          "games": 1,
-          "rate": 11.1
+          "champion": "Riven",
+          "games": 2,
+          "rate": 22.2
         },
         {
           "champion": "Braum",
@@ -92,34 +86,111 @@
           "champion": "Leona",
           "games": 1,
           "rate": 11.1
-        },
-        {
-          "champion": "Lulu",
-          "games": 1,
-          "rate": 11.1
         }
       ]
     }
   },
   "byMainLane": {
-    "TOP": {
+    "MID": {
       "players": 2,
       "mainLaneGames": 46,
       "mainLaneNext": [
         {
+          "champion": "Yasuo",
+          "games": 1,
+          "rate": 2.2
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 19,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 16,
+              "rate": 84.2
+            },
+            {
+              "champion": "Akali",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Fiora",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Yasuo",
+              "games": 1,
+              "rate": 5.3
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "Riven",
+              "games": 5,
+              "rate": 83.3
+            },
+            {
+              "champion": "Yasuo",
+              "games": 1,
+              "rate": 16.7
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "Leblanc",
+              "games": 3,
+              "rate": 33.3
+            },
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "rate": 22.2
+            },
+            {
+              "champion": "Riven",
+              "games": 2,
+              "rate": 22.2
+            },
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 11.1
+            }
+          ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 28,
+      "mainLaneNext": [
+        {
           "champion": "Fiora",
-          "games": 3,
-          "rate": 6.5
+          "games": 1,
+          "rate": 3.6
         },
         {
           "champion": "MonkeyKing",
           "games": 1,
-          "rate": 2.2
-        },
-        {
-          "champion": "Yasuo",
-          "games": 1,
-          "rate": 2.2
+          "rate": 3.6
         }
       ],
       "offLanes": {
@@ -134,116 +205,10 @@
           ]
         },
         "MID": {
-          "games": 22,
+          "games": 5,
           "picks": [
-            {
-              "champion": "Riven",
-              "games": 18,
-              "rate": 81.8
-            },
             {
               "champion": "TwistedFate",
-              "games": 3,
-              "rate": 13.6
-            },
-            {
-              "champion": "Yasuo",
-              "games": 1,
-              "rate": 4.5
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Riven",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 9,
-          "picks": [
-            {
-              "champion": "Camille",
-              "games": 3,
-              "rate": 33.3
-            },
-            {
-              "champion": "Nautilus",
-              "games": 2,
-              "rate": 22.2
-            },
-            {
-              "champion": "Alistar",
-              "games": 1,
-              "rate": 11.1
-            },
-            {
-              "champion": "Braum",
-              "games": 1,
-              "rate": 11.1
-            },
-            {
-              "champion": "Leona",
-              "games": 1,
-              "rate": 11.1
-            },
-            {
-              "champion": "Lulu",
-              "games": 1,
-              "rate": 11.1
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 27,
-      "mainLaneNext": [],
-      "offLanes": {
-        "TOP": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Riven",
-              "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Akali",
-              "games": 1,
-              "rate": 33.3
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Riven",
-              "games": 4,
-              "rate": 80.0
-            },
-            {
-              "champion": "Yasuo",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Leblanc",
               "games": 3,
               "rate": 60.0
             },
@@ -251,6 +216,30 @@
               "champion": "Riven",
               "games": 2,
               "rate": 40.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Camille",
+              "games": 3,
+              "rate": 60.0
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Lulu",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         }
