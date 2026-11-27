@@ -3,34 +3,34 @@
   "platform": "NA1",
   "profile": "main",
   "queue": "RANKED_SOLO_5x5",
-  "updatedAt": "2026-11-27T09:36:32.659564+00:00",
+  "updatedAt": "2026-11-27T19:21:13.268215+00:00",
   "matchesPerPlayer": 40,
   "minMainGames": 15,
   "minRate": 0.3,
-  "qualifiedPlayers": 1018,
+  "qualifiedPlayers": 1026,
   "champions": [
     {
       "champion": "Yasuo",
       "mainLane": "MID",
-      "players": 27,
+      "players": 26,
       "file": "champions/yasuo.json"
-    },
-    {
-      "champion": "Jhin",
-      "mainLane": "BOTTOM",
-      "players": 25,
-      "file": "champions/jhin.json"
     },
     {
       "champion": "Ezreal",
       "mainLane": "BOTTOM",
-      "players": 22,
+      "players": 24,
       "file": "champions/ezreal.json"
+    },
+    {
+      "champion": "Jhin",
+      "mainLane": "BOTTOM",
+      "players": 23,
+      "file": "champions/jhin.json"
     },
     {
       "champion": "Katarina",
       "mainLane": "MID",
-      "players": 19,
+      "players": 20,
       "file": "champions/katarina.json"
     },
     {
@@ -40,21 +40,15 @@
       "file": "champions/talon.json"
     },
     {
-      "champion": "Nautilus",
-      "mainLane": "UTILITY",
-      "players": 15,
-      "file": "champions/nautilus.json"
-    },
-    {
       "champion": "Zeri",
       "mainLane": "BOTTOM",
-      "players": 15,
+      "players": 17,
       "file": "champions/zeri.json"
     },
     {
       "champion": "Kaisa",
       "mainLane": "BOTTOM",
-      "players": 14,
+      "players": 15,
       "file": "champions/kaisa.json"
     },
     {
@@ -62,6 +56,18 @@
       "mainLane": "JUNGLE",
       "players": 14,
       "file": "champions/khazix.json"
+    },
+    {
+      "champion": "Nautilus",
+      "mainLane": "UTILITY",
+      "players": 14,
+      "file": "champions/nautilus.json"
+    },
+    {
+      "champion": "Sona",
+      "mainLane": "UTILITY",
+      "players": 14,
+      "file": "champions/sona.json"
     },
     {
       "champion": "Syndra",
@@ -82,12 +88,6 @@
       "file": "champions/locke.json"
     },
     {
-      "champion": "Sona",
-      "mainLane": "UTILITY",
-      "players": 13,
-      "file": "champions/sona.json"
-    },
-    {
       "champion": "Yunara",
       "mainLane": "BOTTOM",
       "players": 13,
@@ -106,22 +106,22 @@
       "file": "champions/ahri.json"
     },
     {
-      "champion": "Janna",
-      "mainLane": "UTILITY",
-      "players": 12,
-      "file": "champions/janna.json"
-    },
-    {
       "champion": "Leblanc",
       "mainLane": "MID",
       "players": 12,
       "file": "champions/leblanc.json"
     },
     {
-      "champion": "Nami",
+      "champion": "Janna",
       "mainLane": "UTILITY",
       "players": 11,
-      "file": "champions/nami.json"
+      "file": "champions/janna.json"
+    },
+    {
+      "champion": "Mel",
+      "mainLane": "BOTTOM",
+      "players": 11,
+      "file": "champions/mel.json"
     },
     {
       "champion": "Rell",
@@ -136,16 +136,22 @@
       "file": "champions/tristana.json"
     },
     {
+      "champion": "Velkoz",
+      "mainLane": "BOTTOM",
+      "players": 11,
+      "file": "champions/velkoz.json"
+    },
+    {
       "champion": "Alistar",
       "mainLane": "UTILITY",
       "players": 10,
       "file": "champions/alistar.json"
     },
     {
-      "champion": "Corki",
+      "champion": "Draven",
       "mainLane": "BOTTOM",
       "players": 10,
-      "file": "champions/corki.json"
+      "file": "champions/draven.json"
     },
     {
       "champion": "Karthus",
@@ -160,22 +166,16 @@
       "file": "champions/leesin.json"
     },
     {
-      "champion": "Mel",
-      "mainLane": "BOTTOM",
+      "champion": "Nami",
+      "mainLane": "UTILITY",
       "players": 10,
-      "file": "champions/mel.json"
+      "file": "champions/nami.json"
     },
     {
-      "champion": "Velkoz",
-      "mainLane": "BOTTOM",
-      "players": 10,
-      "file": "champions/velkoz.json"
-    },
-    {
-      "champion": "Draven",
+      "champion": "Corki",
       "mainLane": "BOTTOM",
       "players": 9,
-      "file": "champions/draven.json"
+      "file": "champions/corki.json"
     },
     {
       "champion": "Ekko",
@@ -194,6 +194,12 @@
       "mainLane": "BOTTOM",
       "players": 9,
       "file": "champions/lucian.json"
+    },
+    {
+      "champion": "Vladimir",
+      "mainLane": "MID",
+      "players": 9,
+      "file": "champions/vladimir.json"
     },
     {
       "champion": "Zoe",
@@ -232,16 +238,40 @@
       "file": "champions/twitch.json"
     },
     {
-      "champion": "Vladimir",
-      "mainLane": "MID",
+      "champion": "Viego",
+      "mainLane": "JUNGLE",
       "players": 8,
-      "file": "champions/vladimir.json"
+      "file": "champions/viego.json"
+    },
+    {
+      "champion": "Caitlyn",
+      "mainLane": "BOTTOM",
+      "players": 7,
+      "file": "champions/caitlyn.json"
+    },
+    {
+      "champion": "Fiora",
+      "mainLane": "TOP",
+      "players": 7,
+      "file": "champions/fiora.json"
+    },
+    {
+      "champion": "Hecarim",
+      "mainLane": "JUNGLE",
+      "players": 7,
+      "file": "champions/hecarim.json"
     },
     {
       "champion": "KSante",
       "mainLane": "TOP",
       "players": 7,
       "file": "champions/ksante.json"
+    },
+    {
+      "champion": "Kindred",
+      "mainLane": "JUNGLE",
+      "players": 7,
+      "file": "champions/kindred.json"
     },
     {
       "champion": "Pyke",
@@ -262,16 +292,22 @@
       "file": "champions/shaco.json"
     },
     {
-      "champion": "Viego",
-      "mainLane": "JUNGLE",
+      "champion": "Shen",
+      "mainLane": "TOP",
       "players": 7,
-      "file": "champions/viego.json"
+      "file": "champions/shen.json"
     },
     {
       "champion": "Viktor",
       "mainLane": "MID",
       "players": 7,
       "file": "champions/viktor.json"
+    },
+    {
+      "champion": "Azir",
+      "mainLane": "MID",
+      "players": 6,
+      "file": "champions/azir.json"
     },
     {
       "champion": "Bard",
@@ -292,28 +328,10 @@
       "file": "champions/blitzcrank.json"
     },
     {
-      "champion": "Caitlyn",
-      "mainLane": "BOTTOM",
-      "players": 6,
-      "file": "champions/caitlyn.json"
-    },
-    {
       "champion": "Camille",
       "mainLane": "TOP",
       "players": 6,
       "file": "champions/camille.json"
-    },
-    {
-      "champion": "Fiora",
-      "mainLane": "TOP",
-      "players": 6,
-      "file": "champions/fiora.json"
-    },
-    {
-      "champion": "Hecarim",
-      "mainLane": "JUNGLE",
-      "players": 6,
-      "file": "champions/hecarim.json"
     },
     {
       "champion": "Jinx",
@@ -322,16 +340,10 @@
       "file": "champions/jinx.json"
     },
     {
-      "champion": "Kindred",
+      "champion": "Nunu",
       "mainLane": "JUNGLE",
       "players": 6,
-      "file": "champions/kindred.json"
-    },
-    {
-      "champion": "Olaf",
-      "mainLane": "TOP",
-      "players": 6,
-      "file": "champions/olaf.json"
+      "file": "champions/nunu.json"
     },
     {
       "champion": "Qiyana",
@@ -346,12 +358,6 @@
       "file": "champions/rakan.json"
     },
     {
-      "champion": "Shen",
-      "mainLane": "TOP",
-      "players": 6,
-      "file": "champions/shen.json"
-    },
-    {
       "champion": "Thresh",
       "mainLane": "UTILITY",
       "players": 6,
@@ -362,12 +368,6 @@
       "mainLane": "TOP",
       "players": 5,
       "file": "champions/aatrox.json"
-    },
-    {
-      "champion": "Ambessa",
-      "mainLane": "TOP",
-      "players": 5,
-      "file": "champions/ambessa.json"
     },
     {
       "champion": "Anivia",
@@ -394,16 +394,16 @@
       "file": "champions/aurora.json"
     },
     {
-      "champion": "Azir",
-      "mainLane": "MID",
-      "players": 5,
-      "file": "champions/azir.json"
-    },
-    {
       "champion": "Gangplank",
       "mainLane": "TOP",
       "players": 5,
       "file": "champions/gangplank.json"
+    },
+    {
+      "champion": "Garen",
+      "mainLane": "TOP",
+      "players": 5,
+      "file": "champions/garen.json"
     },
     {
       "champion": "JarvanIV",
@@ -412,10 +412,10 @@
       "file": "champions/jarvaniv.json"
     },
     {
-      "champion": "Jayce",
-      "mainLane": "TOP",
+      "champion": "Lillia",
+      "mainLane": "JUNGLE",
       "players": 5,
-      "file": "champions/jayce.json"
+      "file": "champions/lillia.json"
     },
     {
       "champion": "Lissandra",
@@ -430,16 +430,10 @@
       "file": "champions/lulu.json"
     },
     {
-      "champion": "MasterYi",
-      "mainLane": "JUNGLE",
+      "champion": "Olaf",
+      "mainLane": "TOP",
       "players": 5,
-      "file": "champions/masteryi.json"
-    },
-    {
-      "champion": "Nunu",
-      "mainLane": "JUNGLE",
-      "players": 5,
-      "file": "champions/nunu.json"
+      "file": "champions/olaf.json"
     },
     {
       "champion": "Renekton",
@@ -448,10 +442,10 @@
       "file": "champions/renekton.json"
     },
     {
-      "champion": "Riven",
-      "mainLane": "MID",
-      "players": 5,
-      "file": "champions/riven.json"
+      "champion": "Ambessa",
+      "mainLane": "TOP",
+      "players": 4,
+      "file": "champions/ambessa.json"
     },
     {
       "champion": "Darius",
@@ -472,12 +466,6 @@
       "file": "champions/fizz.json"
     },
     {
-      "champion": "Garen",
-      "mainLane": "TOP",
-      "players": 4,
-      "file": "champions/garen.json"
-    },
-    {
       "champion": "Ivern",
       "mainLane": "JUNGLE",
       "players": 4,
@@ -490,10 +478,10 @@
       "file": "champions/jax.json"
     },
     {
-      "champion": "Karma",
-      "mainLane": "UTILITY",
+      "champion": "Jayce",
+      "mainLane": "TOP",
       "players": 4,
-      "file": "champions/karma.json"
+      "file": "champions/jayce.json"
     },
     {
       "champion": "Kassadin",
@@ -508,22 +496,16 @@
       "file": "champions/kayn.json"
     },
     {
-      "champion": "Lillia",
+      "champion": "MasterYi",
       "mainLane": "JUNGLE",
       "players": 4,
-      "file": "champions/lillia.json"
+      "file": "champions/masteryi.json"
     },
     {
       "champion": "MonkeyKing",
       "mainLane": "JUNGLE",
       "players": 4,
       "file": "champions/monkeyking.json"
-    },
-    {
-      "champion": "Naafiri",
-      "mainLane": "JUNGLE",
-      "players": 4,
-      "file": "champions/naafiri.json"
     },
     {
       "champion": "Pantheon",
@@ -538,6 +520,12 @@
       "file": "champions/poppy.json"
     },
     {
+      "champion": "Riven",
+      "mainLane": "TOP",
+      "players": 4,
+      "file": "champions/riven.json"
+    },
+    {
       "champion": "Sylas",
       "mainLane": "MID",
       "players": 4,
@@ -550,10 +538,22 @@
       "file": "champions/taliyah.json"
     },
     {
+      "champion": "Urgot",
+      "mainLane": "TOP",
+      "players": 4,
+      "file": "champions/urgot.json"
+    },
+    {
       "champion": "Varus",
       "mainLane": "BOTTOM",
       "players": 4,
       "file": "champions/varus.json"
+    },
+    {
+      "champion": "Vex",
+      "mainLane": "MID",
+      "players": 4,
+      "file": "champions/vex.json"
     },
     {
       "champion": "Zac",
@@ -580,6 +580,12 @@
       "file": "champions/drmundo.json"
     },
     {
+      "champion": "Heimerdinger",
+      "mainLane": "BOTTOM",
+      "players": 3,
+      "file": "champions/heimerdinger.json"
+    },
+    {
       "champion": "Hwei",
       "mainLane": "BOTTOM",
       "players": 3,
@@ -592,6 +598,12 @@
       "file": "champions/kalista.json"
     },
     {
+      "champion": "Karma",
+      "mainLane": "UTILITY",
+      "players": 3,
+      "file": "champions/karma.json"
+    },
+    {
       "champion": "Kled",
       "mainLane": "TOP",
       "players": 3,
@@ -602,6 +614,18 @@
       "mainLane": "BOTTOM",
       "players": 3,
       "file": "champions/lux.json"
+    },
+    {
+      "champion": "MissFortune",
+      "mainLane": "BOTTOM",
+      "players": 3,
+      "file": "champions/missfortune.json"
+    },
+    {
+      "champion": "Naafiri",
+      "mainLane": "JUNGLE",
+      "players": 3,
+      "file": "champions/naafiri.json"
     },
     {
       "champion": "Nasus",
@@ -634,12 +658,6 @@
       "file": "champions/swain.json"
     },
     {
-      "champion": "Teemo",
-      "mainLane": "TOP",
-      "players": 3,
-      "file": "champions/teemo.json"
-    },
-    {
       "champion": "Tryndamere",
       "mainLane": "TOP",
       "players": 3,
@@ -658,22 +676,16 @@
       "file": "champions/udyr.json"
     },
     {
-      "champion": "Urgot",
-      "mainLane": "TOP",
-      "players": 3,
-      "file": "champions/urgot.json"
-    },
-    {
       "champion": "Veigar",
       "mainLane": "MID",
       "players": 3,
       "file": "champions/veigar.json"
     },
     {
-      "champion": "Vex",
-      "mainLane": "MID",
+      "champion": "Ziggs",
+      "mainLane": "BOTTOM",
       "players": 3,
-      "file": "champions/vex.json"
+      "file": "champions/ziggs.json"
     },
     {
       "champion": "Zilean",
@@ -700,22 +712,10 @@
       "file": "champions/diana.json"
     },
     {
-      "champion": "Elise",
-      "mainLane": "UTILITY",
-      "players": 2,
-      "file": "champions/elise.json"
-    },
-    {
       "champion": "Gragas",
       "mainLane": "TOP",
       "players": 2,
       "file": "champions/gragas.json"
-    },
-    {
-      "champion": "Heimerdinger",
-      "mainLane": "BOTTOM",
-      "players": 2,
-      "file": "champions/heimerdinger.json"
     },
     {
       "champion": "Irelia",
@@ -740,12 +740,6 @@
       "mainLane": "MID",
       "players": 2,
       "file": "champions/malzahar.json"
-    },
-    {
-      "champion": "MissFortune",
-      "mainLane": "BOTTOM",
-      "players": 2,
-      "file": "champions/missfortune.json"
     },
     {
       "champion": "Mordekaiser",
@@ -820,10 +814,10 @@
       "file": "champions/soraka.json"
     },
     {
-      "champion": "Vayne",
-      "mainLane": "BOTTOM",
+      "champion": "Teemo",
+      "mainLane": "TOP",
       "players": 2,
-      "file": "champions/vayne.json"
+      "file": "champions/teemo.json"
     },
     {
       "champion": "Volibear",
@@ -842,12 +836,6 @@
       "mainLane": "BOTTOM",
       "players": 2,
       "file": "champions/xerath.json"
-    },
-    {
-      "champion": "Ziggs",
-      "mainLane": "BOTTOM",
-      "players": 2,
-      "file": "champions/ziggs.json"
     },
     {
       "champion": "Zyra",
@@ -872,6 +860,12 @@
       "mainLane": "TOP",
       "players": 1,
       "file": "champions/chogath.json"
+    },
+    {
+      "champion": "Elise",
+      "mainLane": "UTILITY",
+      "players": 1,
+      "file": "champions/elise.json"
     },
     {
       "champion": "Evelynn",
@@ -956,6 +950,12 @@
       "mainLane": "UTILITY",
       "players": 1,
       "file": "champions/taric.json"
+    },
+    {
+      "champion": "Vayne",
+      "mainLane": "BOTTOM",
+      "players": 1,
+      "file": "champions/vayne.json"
     },
     {
       "champion": "Vi",

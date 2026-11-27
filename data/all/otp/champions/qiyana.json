@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Qiyana",
-  "updatedAt": "2026-11-27T11:21:02.055661+00:00",
+  "updatedAt": "2026-11-27T19:41:06.088420+00:00",
   "mainLane": "MID",
   "players": 3,
   "mainLaneGames": 83,
@@ -242,15 +242,20 @@
     },
     "JUNGLE": {
       "players": 2,
-      "mainLaneGames": 67,
+      "mainLaneGames": 66,
       "mainLaneNext": [
         {
           "champion": "Khazix",
           "games": 6,
-          "rate": 9.0
+          "rate": 9.1
         },
         {
           "champion": "Graves",
+          "games": 1,
+          "rate": 1.5
+        },
+        {
+          "champion": "Lillia",
           "games": 1,
           "rate": 1.5
         }
@@ -275,12 +280,17 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 1,
+          "games": 2,
           "picks": [
+            {
+              "champion": "Qiyana",
+              "games": 1,
+              "rate": 50.0
+            },
             {
               "champion": "Rakan",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
             }
           ]
         }

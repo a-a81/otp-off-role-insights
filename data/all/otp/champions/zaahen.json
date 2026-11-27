@@ -3,28 +3,95 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zaahen",
-  "updatedAt": "2026-11-27T11:21:02.055661+00:00",
-  "mainLane": "JUNGLE",
-  "players": 1,
-  "mainLaneGames": 35,
-  "mainLaneNext": [],
-  "offLanes": {
-    "TOP": {
-      "games": 0,
-      "picks": []
+  "updatedAt": "2026-11-27T19:41:06.088420+00:00",
+  "mainLane": "TOP",
+  "players": 2,
+  "mainLaneGames": 62,
+  "mainLaneNext": [
+    {
+      "champion": "Sett",
+      "games": 5,
+      "rate": 8.1
     },
-    "MID": {
+    {
+      "champion": "Malphite",
+      "games": 2,
+      "rate": 3.2
+    },
+    {
+      "champion": "Camille",
+      "games": 1,
+      "rate": 1.6
+    },
+    {
+      "champion": "DrMundo",
+      "games": 1,
+      "rate": 1.6
+    },
+    {
+      "champion": "Gwen",
+      "games": 1,
+      "rate": 1.6
+    },
+    {
+      "champion": "Maokai",
+      "games": 1,
+      "rate": 1.6
+    },
+    {
+      "champion": "Renekton",
+      "games": 1,
+      "rate": 1.6
+    },
+    {
+      "champion": "Swain",
+      "games": 1,
+      "rate": 1.6
+    }
+  ],
+  "offLanes": {
+    "JUNGLE": {
       "games": 4,
       "picks": [
         {
-          "champion": "Malzahar",
-          "games": 3,
-          "rate": 75.0
+          "champion": "Lillia",
+          "games": 2,
+          "rate": 50.0
         },
         {
-          "champion": "Teemo",
+          "champion": "Aatrox",
           "games": 1,
           "rate": 25.0
+        },
+        {
+          "champion": "Khazix",
+          "games": 1,
+          "rate": 25.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 10,
+      "picks": [
+        {
+          "champion": "Swain",
+          "games": 6,
+          "rate": 60.0
+        },
+        {
+          "champion": "Garen",
+          "games": 2,
+          "rate": 20.0
+        },
+        {
+          "champion": "Camille",
+          "games": 1,
+          "rate": 10.0
+        },
+        {
+          "champion": "Gwen",
+          "games": 1,
+          "rate": 10.0
         }
       ]
     },
@@ -33,17 +100,144 @@
       "picks": []
     },
     "UTILITY": {
-      "games": 1,
+      "games": 4,
       "picks": [
         {
-          "champion": "Senna",
+          "champion": "TahmKench",
+          "games": 2,
+          "rate": 50.0
+        },
+        {
+          "champion": "Alistar",
           "games": 1,
-          "rate": 100.0
+          "rate": 25.0
+        },
+        {
+          "champion": "Nautilus",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     }
   },
   "byMainLane": {
+    "TOP": {
+      "players": 2,
+      "mainLaneGames": 62,
+      "mainLaneNext": [
+        {
+          "champion": "Sett",
+          "games": 5,
+          "rate": 8.1
+        },
+        {
+          "champion": "Malphite",
+          "games": 2,
+          "rate": 3.2
+        },
+        {
+          "champion": "Camille",
+          "games": 1,
+          "rate": 1.6
+        },
+        {
+          "champion": "DrMundo",
+          "games": 1,
+          "rate": 1.6
+        },
+        {
+          "champion": "Gwen",
+          "games": 1,
+          "rate": 1.6
+        },
+        {
+          "champion": "Maokai",
+          "games": 1,
+          "rate": 1.6
+        },
+        {
+          "champion": "Renekton",
+          "games": 1,
+          "rate": 1.6
+        },
+        {
+          "champion": "Swain",
+          "games": 1,
+          "rate": 1.6
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Lillia",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Aatrox",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Khazix",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Swain",
+              "games": 6,
+              "rate": 60.0
+            },
+            {
+              "champion": "Garen",
+              "games": 2,
+              "rate": 20.0
+            },
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 10.0
+            },
+            {
+              "champion": "Gwen",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "TahmKench",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        }
+      }
+    },
     "JUNGLE": {
       "players": 1,
       "mainLaneGames": 35,
@@ -81,82 +275,6 @@
               "rate": 100.0
             }
           ]
-        }
-      }
-    },
-    "TOP": {
-      "players": 1,
-      "mainLaneGames": 34,
-      "mainLaneNext": [
-        {
-          "champion": "Malphite",
-          "games": 2,
-          "rate": 5.9
-        },
-        {
-          "champion": "Camille",
-          "games": 1,
-          "rate": 2.9
-        },
-        {
-          "champion": "Gwen",
-          "games": 1,
-          "rate": 2.9
-        },
-        {
-          "champion": "Maokai",
-          "games": 1,
-          "rate": 2.9
-        },
-        {
-          "champion": "Renekton",
-          "games": 1,
-          "rate": 2.9
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "Lillia",
-              "games": 2,
-              "rate": 50.0
-            },
-            {
-              "champion": "Aatrox",
-              "games": 1,
-              "rate": 25.0
-            },
-            {
-              "champion": "Khazix",
-              "games": 1,
-              "rate": 25.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Camille",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Gwen",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 0,
-          "picks": []
         }
       }
     }

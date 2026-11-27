@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Naafiri",
-  "updatedAt": "2026-11-27T11:21:02.055661+00:00",
+  "updatedAt": "2026-11-27T19:41:06.088420+00:00",
   "mainLane": "JUNGLE",
   "players": 5,
   "mainLaneGames": 151,
@@ -412,61 +412,76 @@
     },
     "MID": {
       "players": 2,
-      "mainLaneGames": 59,
+      "mainLaneGames": 55,
       "mainLaneNext": [
         {
           "champion": "Anivia",
           "games": 1,
-          "rate": 1.7
+          "rate": 1.8
+        },
+        {
+          "champion": "Sylas",
+          "games": 1,
+          "rate": 1.8
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 6,
+          "games": 7,
           "picks": [
             {
               "champion": "Naafiri",
               "games": 3,
-              "rate": 50.0
+              "rate": 42.9
             },
             {
               "champion": "Aurora",
               "games": 2,
-              "rate": 33.3
+              "rate": 28.6
             },
             {
               "champion": "Kled",
-              "games": 1,
-              "rate": 16.7
+              "games": 2,
+              "rate": 28.6
             }
           ]
         },
         "JUNGLE": {
-          "games": 9,
+          "games": 10,
           "picks": [
             {
               "champion": "Naafiri",
               "games": 9,
-              "rate": 100.0
+              "rate": 90.0
+            },
+            {
+              "champion": "Morgana",
+              "games": 1,
+              "rate": 10.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 3,
+          "games": 4,
           "picks": [
             {
               "champion": "Lux",
               "games": 3,
-              "rate": 100.0
+              "rate": 75.0
+            },
+            {
+              "champion": "Naafiri",
+              "games": 1,
+              "rate": 25.0
             }
           ]
         },
         "UTILITY": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Morgana",
-              "games": 1,
+              "games": 2,
               "rate": 100.0
             }
           ]

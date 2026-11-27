@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Veigar",
-  "updatedAt": "2026-11-27T10:34:08.096656+00:00",
+  "updatedAt": "2026-11-27T19:36:33.344188+00:00",
   "mainLane": "MID",
   "players": 4,
   "mainLaneGames": 106,
@@ -281,17 +281,28 @@
       }
     },
     "BOTTOM": {
-      "players": 2,
-      "mainLaneGames": 60,
-      "mainLaneNext": [],
+      "players": 3,
+      "mainLaneGames": 90,
+      "mainLaneNext": [
+        {
+          "champion": "Syndra",
+          "games": 1,
+          "rate": 1.1
+        }
+      ],
       "offLanes": {
         "TOP": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Darius",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
+            },
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         },
@@ -300,42 +311,52 @@
           "picks": []
         },
         "MID": {
-          "games": 12,
+          "games": 17,
           "picks": [
+            {
+              "champion": "Veigar",
+              "games": 9,
+              "rate": 52.9
+            },
             {
               "champion": "Ahri",
               "games": 4,
-              "rate": 33.3
-            },
-            {
-              "champion": "Veigar",
-              "games": 4,
-              "rate": 33.3
+              "rate": 23.5
             },
             {
               "champion": "TwistedFate",
               "games": 3,
-              "rate": 25.0
+              "rate": 17.6
             },
             {
               "champion": "Vex",
               "games": 1,
-              "rate": 8.3
+              "rate": 5.9
             }
           ]
         },
         "UTILITY": {
-          "games": 5,
+          "games": 8,
           "picks": [
             {
               "champion": "Yuumi",
               "games": 3,
-              "rate": 60.0
+              "rate": 37.5
             },
             {
               "champion": "Maokai",
               "games": 2,
-              "rate": 40.0
+              "rate": 25.0
+            },
+            {
+              "champion": "Veigar",
+              "games": 2,
+              "rate": 25.0
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 12.5
             }
           ]
         }
