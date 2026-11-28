@@ -3,10 +3,10 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Poppy",
-  "updatedAt": "2026-11-27T19:41:06.088420+00:00",
+  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
   "mainLane": "TOP",
   "players": 8,
-  "mainLaneGames": 238,
+  "mainLaneGames": 235,
   "mainLaneNext": [
     {
       "champion": "Gragas",
@@ -26,17 +26,17 @@
     {
       "champion": "Gangplank",
       "games": 2,
-      "rate": 0.8
+      "rate": 0.9
     },
     {
       "champion": "Kaisa",
       "games": 2,
-      "rate": 0.8
+      "rate": 0.9
     },
     {
       "champion": "Urgot",
       "games": 2,
-      "rate": 0.8
+      "rate": 0.9
     },
     {
       "champion": "Chogath",
@@ -50,11 +50,6 @@
     },
     {
       "champion": "DrMundo",
-      "games": 1,
-      "rate": 0.4
-    },
-    {
-      "champion": "Irelia",
       "games": 1,
       "rate": 0.4
     },
@@ -86,57 +81,62 @@
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 12,
+      "games": 14,
       "picks": [
         {
           "champion": "Poppy",
-          "games": 9,
-          "rate": 75.0
+          "games": 11,
+          "rate": 78.6
         },
         {
           "champion": "Ivern",
           "games": 2,
-          "rate": 16.7
+          "rate": 14.3
         },
         {
           "champion": "Vi",
           "games": 1,
-          "rate": 8.3
+          "rate": 7.1
         }
       ]
     },
     "MID": {
-      "games": 9,
+      "games": 10,
       "picks": [
         {
           "champion": "Poppy",
           "games": 3,
-          "rate": 33.3
+          "rate": 30.0
         },
         {
           "champion": "Viktor",
           "games": 2,
-          "rate": 22.2
+          "rate": 20.0
         },
         {
           "champion": "Anivia",
           "games": 1,
-          "rate": 11.1
+          "rate": 10.0
         },
         {
           "champion": "Irelia",
           "games": 1,
-          "rate": 11.1
+          "rate": 10.0
         },
         {
           "champion": "KSante",
           "games": 1,
-          "rate": 11.1
+          "rate": 10.0
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 11.1
+          "rate": 10.0
+        },
+        {
+          "champion": "Yorick",
+          "games": 1,
+          "rate": 10.0
         }
       ]
     },
@@ -234,7 +234,7 @@
   "byMainLane": {
     "TOP": {
       "players": 8,
-      "mainLaneGames": 238,
+      "mainLaneGames": 235,
       "mainLaneNext": [
         {
           "champion": "Gragas",
@@ -254,17 +254,17 @@
         {
           "champion": "Gangplank",
           "games": 2,
-          "rate": 0.8
+          "rate": 0.9
         },
         {
           "champion": "Kaisa",
           "games": 2,
-          "rate": 0.8
+          "rate": 0.9
         },
         {
           "champion": "Urgot",
           "games": 2,
-          "rate": 0.8
+          "rate": 0.9
         },
         {
           "champion": "Chogath",
@@ -278,11 +278,6 @@
         },
         {
           "champion": "DrMundo",
-          "games": 1,
-          "rate": 0.4
-        },
-        {
-          "champion": "Irelia",
           "games": 1,
           "rate": 0.4
         },
@@ -314,57 +309,62 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 12,
+          "games": 14,
           "picks": [
             {
               "champion": "Poppy",
-              "games": 9,
-              "rate": 75.0
+              "games": 11,
+              "rate": 78.6
             },
             {
               "champion": "Ivern",
               "games": 2,
-              "rate": 16.7
+              "rate": 14.3
             },
             {
               "champion": "Vi",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.1
             }
           ]
         },
         "MID": {
-          "games": 9,
+          "games": 10,
           "picks": [
             {
               "champion": "Poppy",
               "games": 3,
-              "rate": 33.3
+              "rate": 30.0
             },
             {
               "champion": "Viktor",
               "games": 2,
-              "rate": 22.2
+              "rate": 20.0
             },
             {
               "champion": "Anivia",
               "games": 1,
-              "rate": 11.1
+              "rate": 10.0
             },
             {
               "champion": "Irelia",
               "games": 1,
-              "rate": 11.1
+              "rate": 10.0
             },
             {
               "champion": "KSante",
               "games": 1,
-              "rate": 11.1
+              "rate": 10.0
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 11.1
+              "rate": 10.0
+            },
+            {
+              "champion": "Yorick",
+              "games": 1,
+              "rate": 10.0
             }
           ]
         },
@@ -498,64 +498,6 @@
         "BOTTOM": {
           "games": 0,
           "picks": []
-        }
-      }
-    },
-    "JUNGLE": {
-      "players": 1,
-      "mainLaneGames": 32,
-      "mainLaneNext": [
-        {
-          "champion": "Shyvana",
-          "games": 4,
-          "rate": 12.5
-        },
-        {
-          "champion": "Trundle",
-          "games": 3,
-          "rate": 9.4
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Trundle",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Xerath",
-              "games": 3,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Xerath",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Xerath",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
         }
       }
     }

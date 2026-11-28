@@ -3,106 +3,180 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Samira",
-  "updatedAt": "2026-11-27T19:21:13.268215+00:00",
+  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
   "mainLane": "BOTTOM",
-  "players": 1,
-  "mainLaneGames": 32,
+  "players": 2,
+  "mainLaneGames": 62,
   "mainLaneNext": [
+    {
+      "champion": "Lucian",
+      "games": 4,
+      "rate": 6.5
+    },
     {
       "champion": "Zeri",
       "games": 2,
-      "rate": 6.2
+      "rate": 3.2
     },
     {
       "champion": "Veigar",
       "games": 1,
-      "rate": 3.1
+      "rate": 1.6
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 7,
+      "games": 10,
       "picks": [
         {
           "champion": "Ornn",
           "games": 6,
-          "rate": 85.7
+          "rate": 60.0
+        },
+        {
+          "champion": "Yone",
+          "games": 2,
+          "rate": 20.0
+        },
+        {
+          "champion": "Aatrox",
+          "games": 1,
+          "rate": 10.0
         },
         {
           "champion": "Shen",
           "games": 1,
-          "rate": 14.3
+          "rate": 10.0
         }
       ]
     },
     "JUNGLE": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Hecarim",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "LeeSin",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
     },
     "MID": {
-      "games": 1,
+      "games": 2,
       "picks": [
         {
           "champion": "Taliyah",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
+        },
+        {
+          "champion": "Yone",
+          "games": 1,
+          "rate": 50.0
         }
       ]
     },
     "UTILITY": {
-      "games": 0,
-      "picks": []
+      "games": 3,
+      "picks": [
+        {
+          "champion": "Nautilus",
+          "games": 3,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
     "BOTTOM": {
-      "players": 1,
-      "mainLaneGames": 32,
+      "players": 2,
+      "mainLaneGames": 62,
       "mainLaneNext": [
+        {
+          "champion": "Lucian",
+          "games": 4,
+          "rate": 6.5
+        },
         {
           "champion": "Zeri",
           "games": 2,
-          "rate": 6.2
+          "rate": 3.2
         },
         {
           "champion": "Veigar",
           "games": 1,
-          "rate": 3.1
+          "rate": 1.6
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 7,
+          "games": 10,
           "picks": [
             {
               "champion": "Ornn",
               "games": 6,
-              "rate": 85.7
+              "rate": 60.0
+            },
+            {
+              "champion": "Yone",
+              "games": 2,
+              "rate": 20.0
+            },
+            {
+              "champion": "Aatrox",
+              "games": 1,
+              "rate": 10.0
             },
             {
               "champion": "Shen",
               "games": 1,
-              "rate": 14.3
+              "rate": 10.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Hecarim",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "LeeSin",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
         },
         "MID": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Taliyah",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
+            },
+            {
+              "champion": "Yone",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Nautilus",
+              "games": 3,
+              "rate": 100.0
+            }
+          ]
         }
       }
     }

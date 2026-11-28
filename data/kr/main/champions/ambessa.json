@@ -3,60 +3,95 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ambessa",
-  "updatedAt": "2026-11-27T19:41:03.687707+00:00",
+  "updatedAt": "2026-11-28T21:44:08.251847+00:00",
   "mainLane": "TOP",
-  "players": 2,
-  "mainLaneGames": 55,
+  "players": 3,
+  "mainLaneGames": 87,
   "mainLaneNext": [
+    {
+      "champion": "Jayce",
+      "games": 9,
+      "rate": 10.3
+    },
+    {
+      "champion": "Gnar",
+      "games": 4,
+      "rate": 4.6
+    },
+    {
+      "champion": "KSante",
+      "games": 4,
+      "rate": 4.6
+    },
     {
       "champion": "Camille",
       "games": 3,
-      "rate": 5.5
-    },
-    {
-      "champion": "Jayce",
-      "games": 3,
-      "rate": 5.5
+      "rate": 3.4
     },
     {
       "champion": "Kennen",
       "games": 2,
-      "rate": 3.6
+      "rate": 2.3
+    },
+    {
+      "champion": "Olaf",
+      "games": 2,
+      "rate": 2.3
     },
     {
       "champion": "Renekton",
       "games": 2,
-      "rate": 3.6
+      "rate": 2.3
+    },
+    {
+      "champion": "Rumble",
+      "games": 2,
+      "rate": 2.3
+    },
+    {
+      "champion": "Shen",
+      "games": 2,
+      "rate": 2.3
     },
     {
       "champion": "Anivia",
       "games": 1,
-      "rate": 1.8
+      "rate": 1.1
     },
     {
       "champion": "Chogath",
       "games": 1,
-      "rate": 1.8
+      "rate": 1.1
+    },
+    {
+      "champion": "Gragas",
+      "games": 1,
+      "rate": 1.1
     },
     {
       "champion": "Gwen",
       "games": 1,
-      "rate": 1.8
+      "rate": 1.1
     },
     {
-      "champion": "KSante",
+      "champion": "Jax",
       "games": 1,
-      "rate": 1.8
+      "rate": 1.1
     },
     {
       "champion": "Pantheon",
       "games": 1,
-      "rate": 1.8
+      "rate": 1.1
+    },
+    {
+      "champion": "Sion",
+      "games": 1,
+      "rate": 1.1
     },
     {
       "champion": "Tryndamere",
       "games": 1,
-      "rate": 1.8
+      "rate": 1.1
     }
   ],
   "offLanes": {
@@ -106,89 +141,145 @@
       ]
     },
     "MID": {
-      "games": 3,
+      "games": 6,
       "picks": [
         {
           "champion": "Ambessa",
           "games": 2,
-          "rate": 66.7
+          "rate": 33.3
+        },
+        {
+          "champion": "Sylas",
+          "games": 2,
+          "rate": 33.3
         },
         {
           "champion": "Ekko",
           "games": 1,
-          "rate": 33.3
+          "rate": 16.7
+        },
+        {
+          "champion": "Yone",
+          "games": 1,
+          "rate": 16.7
         }
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Jhin",
+          "games": 2,
+          "rate": 100.0
+        }
+      ]
     },
     "UTILITY": {
-      "games": 3,
+      "games": 6,
       "picks": [
         {
           "champion": "Nautilus",
           "games": 3,
-          "rate": 100.0
+          "rate": 50.0
+        },
+        {
+          "champion": "Rakan",
+          "games": 3,
+          "rate": 50.0
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 2,
-      "mainLaneGames": 55,
+      "players": 3,
+      "mainLaneGames": 87,
       "mainLaneNext": [
+        {
+          "champion": "Jayce",
+          "games": 9,
+          "rate": 10.3
+        },
+        {
+          "champion": "Gnar",
+          "games": 4,
+          "rate": 4.6
+        },
+        {
+          "champion": "KSante",
+          "games": 4,
+          "rate": 4.6
+        },
         {
           "champion": "Camille",
           "games": 3,
-          "rate": 5.5
-        },
-        {
-          "champion": "Jayce",
-          "games": 3,
-          "rate": 5.5
+          "rate": 3.4
         },
         {
           "champion": "Kennen",
           "games": 2,
-          "rate": 3.6
+          "rate": 2.3
+        },
+        {
+          "champion": "Olaf",
+          "games": 2,
+          "rate": 2.3
         },
         {
           "champion": "Renekton",
           "games": 2,
-          "rate": 3.6
+          "rate": 2.3
+        },
+        {
+          "champion": "Rumble",
+          "games": 2,
+          "rate": 2.3
+        },
+        {
+          "champion": "Shen",
+          "games": 2,
+          "rate": 2.3
         },
         {
           "champion": "Anivia",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.1
         },
         {
           "champion": "Chogath",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.1
+        },
+        {
+          "champion": "Gragas",
+          "games": 1,
+          "rate": 1.1
         },
         {
           "champion": "Gwen",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.1
         },
         {
-          "champion": "KSante",
+          "champion": "Jax",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.1
         },
         {
           "champion": "Pantheon",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.1
+        },
+        {
+          "champion": "Sion",
+          "games": 1,
+          "rate": 1.1
         },
         {
           "champion": "Tryndamere",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.1
         }
       ],
       "offLanes": {
@@ -238,31 +329,52 @@
           ]
         },
         "MID": {
-          "games": 3,
+          "games": 6,
           "picks": [
             {
               "champion": "Ambessa",
               "games": 2,
-              "rate": 66.7
+              "rate": 33.3
+            },
+            {
+              "champion": "Sylas",
+              "games": 2,
+              "rate": 33.3
             },
             {
               "champion": "Ekko",
               "games": 1,
-              "rate": 33.3
+              "rate": 16.7
+            },
+            {
+              "champion": "Yone",
+              "games": 1,
+              "rate": 16.7
             }
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Jhin",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 6,
           "picks": [
             {
               "champion": "Nautilus",
               "games": 3,
-              "rate": 100.0
+              "rate": 50.0
+            },
+            {
+              "champion": "Rakan",
+              "games": 3,
+              "rate": 50.0
             }
           ]
         }

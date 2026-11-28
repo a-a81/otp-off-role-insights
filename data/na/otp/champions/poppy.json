@@ -3,20 +3,20 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Poppy",
-  "updatedAt": "2026-11-27T19:21:13.268215+00:00",
+  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
   "mainLane": "TOP",
   "players": 2,
-  "mainLaneGames": 74,
+  "mainLaneGames": 71,
   "mainLaneNext": [
     {
       "champion": "Gragas",
       "games": 3,
-      "rate": 4.1
+      "rate": 4.2
     },
     {
       "champion": "Yorick",
       "games": 3,
-      "rate": 4.1
+      "rate": 4.2
     },
     {
       "champion": "Ornn",
@@ -26,6 +26,21 @@
   ],
   "offLanes": {
     "JUNGLE": {
+      "games": 4,
+      "picks": [
+        {
+          "champion": "Poppy",
+          "games": 3,
+          "rate": 75.0
+        },
+        {
+          "champion": "Vi",
+          "games": 1,
+          "rate": 25.0
+        }
+      ]
+    },
+    "MID": {
       "games": 2,
       "picks": [
         {
@@ -34,19 +49,9 @@
           "rate": 50.0
         },
         {
-          "champion": "Vi",
+          "champion": "Yorick",
           "games": 1,
           "rate": 50.0
-        }
-      ]
-    },
-    "MID": {
-      "games": 1,
-      "picks": [
-        {
-          "champion": "Poppy",
-          "games": 1,
-          "rate": 100.0
         }
       ]
     },
@@ -68,17 +73,17 @@
   "byMainLane": {
     "TOP": {
       "players": 2,
-      "mainLaneGames": 74,
+      "mainLaneGames": 71,
       "mainLaneNext": [
         {
           "champion": "Gragas",
           "games": 3,
-          "rate": 4.1
+          "rate": 4.2
         },
         {
           "champion": "Yorick",
           "games": 3,
-          "rate": 4.1
+          "rate": 4.2
         },
         {
           "champion": "Ornn",
@@ -88,6 +93,21 @@
       ],
       "offLanes": {
         "JUNGLE": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Poppy",
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "Vi",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "MID": {
           "games": 2,
           "picks": [
             {
@@ -96,19 +116,9 @@
               "rate": 50.0
             },
             {
-              "champion": "Vi",
+              "champion": "Yorick",
               "games": 1,
               "rate": 50.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Poppy",
-              "games": 1,
-              "rate": 100.0
             }
           ]
         },

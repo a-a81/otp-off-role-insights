@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Pantheon",
-  "updatedAt": "2026-11-27T19:21:13.268215+00:00",
+  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
   "mainLane": "TOP",
   "players": 1,
   "mainLaneGames": 37,
@@ -98,16 +98,6 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Pantheon",
-              "games": 3,
-              "rate": 100.0
-            }
-          ]
-        },
-        "JUNGLE": {
           "games": 5,
           "picks": [
             {
@@ -117,28 +107,111 @@
             }
           ]
         },
-        "BOTTOM": {
-          "games": 2,
+        "JUNGLE": {
+          "games": 3,
           "picks": [
             {
               "champion": "Pantheon",
-              "games": 2,
+              "games": 3,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Pantheon",
+              "games": 3,
               "rate": 100.0
             }
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 1,
           "picks": [
-            {
-              "champion": "Pantheon",
-              "games": 2,
-              "rate": 66.7
-            },
             {
               "champion": "Galio",
               "games": 1,
-              "rate": 33.3
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "BOTTOM": {
+      "players": 1,
+      "mainLaneGames": 19,
+      "mainLaneNext": [
+        {
+          "champion": "Yasuo",
+          "games": 3,
+          "rate": 15.8
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Malphite",
+              "games": 4,
+              "rate": 80.0
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "JarvanIV",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 13,
+          "picks": [
+            {
+              "champion": "Pantheon",
+              "games": 5,
+              "rate": 38.5
+            },
+            {
+              "champion": "Diana",
+              "games": 3,
+              "rate": 23.1
+            },
+            {
+              "champion": "Galio",
+              "games": 3,
+              "rate": 23.1
+            },
+            {
+              "champion": "Syndra",
+              "games": 1,
+              "rate": 7.7
+            },
+            {
+              "champion": "Yasuo",
+              "games": 1,
+              "rate": 7.7
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Seraphine",
+              "games": 2,
+              "rate": 100.0
             }
           ]
         }

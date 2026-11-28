@@ -3,15 +3,15 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Alistar",
-  "updatedAt": "2026-11-27T19:41:06.088420+00:00",
+  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
   "mainLane": "UTILITY",
   "players": 3,
-  "mainLaneGames": 110,
+  "mainLaneGames": 109,
   "mainLaneNext": [
     {
       "champion": "Rakan",
       "games": 3,
-      "rate": 2.7
+      "rate": 2.8
     },
     {
       "champion": "Karma",
@@ -60,16 +60,27 @@
       "picks": []
     },
     "MID": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Alistar",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 3,
       "picks": [
         {
           "champion": "Kaisa",
           "games": 2,
-          "rate": 100.0
+          "rate": 66.7
+        },
+        {
+          "champion": "Ashe",
+          "games": 1,
+          "rate": 33.3
         }
       ]
     }
@@ -77,12 +88,12 @@
   "byMainLane": {
     "UTILITY": {
       "players": 3,
-      "mainLaneGames": 110,
+      "mainLaneGames": 109,
       "mainLaneNext": [
         {
           "champion": "Rakan",
           "games": 3,
-          "rate": 2.7
+          "rate": 2.8
         },
         {
           "champion": "Karma",
@@ -131,16 +142,27 @@
           "picks": []
         },
         "MID": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 3,
           "picks": [
             {
               "champion": "Kaisa",
               "games": 2,
-              "rate": 100.0
+              "rate": 66.7
+            },
+            {
+              "champion": "Ashe",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         }

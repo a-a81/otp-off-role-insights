@@ -3,45 +3,60 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Gwen",
-  "updatedAt": "2026-11-27T19:21:13.268215+00:00",
+  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
   "mainLane": "MID",
   "players": 1,
-  "mainLaneGames": 19,
+  "mainLaneGames": 21,
   "mainLaneNext": [
     {
-      "champion": "Nasus",
-      "games": 1,
-      "rate": 5.3
+      "champion": "Kayle",
+      "games": 3,
+      "rate": 14.3
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 14,
+      "games": 7,
       "picks": [
         {
           "champion": "Gwen",
-          "games": 14,
-          "rate": 100.0
+          "games": 6,
+          "rate": 85.7
+        },
+        {
+          "champion": "Zaahen",
+          "games": 1,
+          "rate": 14.3
         }
       ]
     },
     "JUNGLE": {
-      "games": 1,
+      "games": 4,
       "picks": [
         {
           "champion": "Gwen",
+          "games": 3,
+          "rate": 75.0
+        },
+        {
+          "champion": "Zaahen",
           "games": 1,
-          "rate": 100.0
+          "rate": 25.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 3,
       "picks": [
         {
           "champion": "Gwen",
           "games": 2,
-          "rate": 100.0
+          "rate": 66.7
+        },
+        {
+          "champion": "Twitch",
+          "games": 1,
+          "rate": 33.3
         }
       ]
     },
@@ -50,8 +65,13 @@
       "picks": [
         {
           "champion": "Gwen",
-          "games": 4,
-          "rate": 100.0
+          "games": 2,
+          "rate": 50.0
+        },
+        {
+          "champion": "Leona",
+          "games": 2,
+          "rate": 50.0
         }
       ]
     }
@@ -59,26 +79,114 @@
   "byMainLane": {
     "MID": {
       "players": 1,
-      "mainLaneGames": 19,
+      "mainLaneGames": 21,
       "mainLaneNext": [
         {
-          "champion": "Nasus",
-          "games": 1,
-          "rate": 5.3
+          "champion": "Kayle",
+          "games": 3,
+          "rate": 14.3
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 14,
+          "games": 7,
           "picks": [
             {
               "champion": "Gwen",
-              "games": 14,
-              "rate": 100.0
+              "games": 6,
+              "rate": 85.7
+            },
+            {
+              "champion": "Zaahen",
+              "games": 1,
+              "rate": 14.3
             }
           ]
         },
         "JUNGLE": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Gwen",
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "Zaahen",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Gwen",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Twitch",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Gwen",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Leona",
+              "games": 2,
+              "rate": 50.0
+            }
+          ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 17,
+      "mainLaneNext": [
+        {
+          "champion": "Aatrox",
+          "games": 1,
+          "rate": 5.9
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "Gwen",
+              "games": 6,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 14,
+          "picks": [
+            {
+              "champion": "Gwen",
+              "games": 13,
+              "rate": 92.9
+            },
+            {
+              "champion": "Ekko",
+              "games": 1,
+              "rate": 7.1
+            }
+          ]
+        },
+        "BOTTOM": {
           "games": 1,
           "picks": [
             {
@@ -88,22 +196,12 @@
             }
           ]
         },
-        "BOTTOM": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Gwen",
-              "games": 2,
-              "rate": 100.0
-            }
-          ]
-        },
         "UTILITY": {
-          "games": 4,
+          "games": 1,
           "picks": [
             {
               "champion": "Gwen",
-              "games": 4,
+              "games": 1,
               "rate": 100.0
             }
           ]

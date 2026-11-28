@@ -3,35 +3,40 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Belveth",
-  "updatedAt": "2026-11-27T19:36:33.344188+00:00",
+  "updatedAt": "2026-11-28T20:57:57.931338+00:00",
   "mainLane": "JUNGLE",
-  "players": 4,
-  "mainLaneGames": 132,
+  "players": 5,
+  "mainLaneGames": 168,
   "mainLaneNext": [
     {
       "champion": "Karthus",
-      "games": 12,
-      "rate": 9.1
+      "games": 16,
+      "rate": 9.5
     },
     {
       "champion": "Kindred",
-      "games": 4,
+      "games": 5,
       "rate": 3.0
+    },
+    {
+      "champion": "Hecarim",
+      "games": 3,
+      "rate": 1.8
+    },
+    {
+      "champion": "Viego",
+      "games": 3,
+      "rate": 1.8
     },
     {
       "champion": "Evelynn",
       "games": 2,
-      "rate": 1.5
-    },
-    {
-      "champion": "Viego",
-      "games": 2,
-      "rate": 1.5
+      "rate": 1.2
     },
     {
       "champion": "MasterYi",
       "games": 1,
-      "rate": 0.8
+      "rate": 0.6
     }
   ],
   "offLanes": {
@@ -61,32 +66,52 @@
       ]
     },
     "MID": {
-      "games": 9,
+      "games": 11,
       "picks": [
         {
           "champion": "Yone",
           "games": 6,
-          "rate": 66.7
+          "rate": 54.5
         },
         {
           "champion": "Veigar",
           "games": 2,
-          "rate": 22.2
+          "rate": 18.2
         },
         {
           "champion": "Hwei",
           "games": 1,
-          "rate": 11.1
+          "rate": 9.1
+        },
+        {
+          "champion": "Malzahar",
+          "games": 1,
+          "rate": 9.1
+        },
+        {
+          "champion": "Tryndamere",
+          "games": 1,
+          "rate": 9.1
         }
       ]
     },
     "BOTTOM": {
-      "games": 1,
+      "games": 3,
       "picks": [
+        {
+          "champion": "Twitch",
+          "games": 1,
+          "rate": 33.3
+        },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 100.0
+          "rate": 33.3
+        },
+        {
+          "champion": "Zeri",
+          "games": 1,
+          "rate": 33.3
         }
       ]
     },
@@ -123,33 +148,38 @@
   },
   "byMainLane": {
     "JUNGLE": {
-      "players": 4,
-      "mainLaneGames": 132,
+      "players": 5,
+      "mainLaneGames": 168,
       "mainLaneNext": [
         {
           "champion": "Karthus",
-          "games": 12,
-          "rate": 9.1
+          "games": 16,
+          "rate": 9.5
         },
         {
           "champion": "Kindred",
-          "games": 4,
+          "games": 5,
           "rate": 3.0
+        },
+        {
+          "champion": "Hecarim",
+          "games": 3,
+          "rate": 1.8
+        },
+        {
+          "champion": "Viego",
+          "games": 3,
+          "rate": 1.8
         },
         {
           "champion": "Evelynn",
           "games": 2,
-          "rate": 1.5
-        },
-        {
-          "champion": "Viego",
-          "games": 2,
-          "rate": 1.5
+          "rate": 1.2
         },
         {
           "champion": "MasterYi",
           "games": 1,
-          "rate": 0.8
+          "rate": 0.6
         }
       ],
       "offLanes": {
@@ -179,32 +209,52 @@
           ]
         },
         "MID": {
-          "games": 9,
+          "games": 11,
           "picks": [
             {
               "champion": "Yone",
               "games": 6,
-              "rate": 66.7
+              "rate": 54.5
             },
             {
               "champion": "Veigar",
               "games": 2,
-              "rate": 22.2
+              "rate": 18.2
             },
             {
               "champion": "Hwei",
               "games": 1,
-              "rate": 11.1
+              "rate": 9.1
+            },
+            {
+              "champion": "Malzahar",
+              "games": 1,
+              "rate": 9.1
+            },
+            {
+              "champion": "Tryndamere",
+              "games": 1,
+              "rate": 9.1
             }
           ]
         },
         "BOTTOM": {
-          "games": 1,
+          "games": 3,
           "picks": [
+            {
+              "champion": "Twitch",
+              "games": 1,
+              "rate": 33.3
+            },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 100.0
+              "rate": 33.3
+            },
+            {
+              "champion": "Zeri",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         },

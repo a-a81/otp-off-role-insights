@@ -3,30 +3,25 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Nasus",
-  "updatedAt": "2026-11-27T19:36:33.344188+00:00",
+  "updatedAt": "2026-11-28T20:57:57.931338+00:00",
   "mainLane": "TOP",
   "players": 4,
-  "mainLaneGames": 125,
+  "mainLaneGames": 127,
   "mainLaneNext": [
-    {
-      "champion": "DrMundo",
-      "games": 8,
-      "rate": 6.4
-    },
     {
       "champion": "Garen",
       "games": 7,
-      "rate": 5.6
-    },
-    {
-      "champion": "Malphite",
-      "games": 7,
-      "rate": 5.6
+      "rate": 5.5
     },
     {
       "champion": "Kayle",
       "games": 6,
-      "rate": 4.8
+      "rate": 4.7
+    },
+    {
+      "champion": "Malphite",
+      "games": 6,
+      "rate": 4.7
     },
     {
       "champion": "KSante",
@@ -54,6 +49,11 @@
       "rate": 0.8
     },
     {
+      "champion": "DrMundo",
+      "games": 1,
+      "rate": 0.8
+    },
+    {
       "champion": "Kennen",
       "games": 1,
       "rate": 0.8
@@ -76,107 +76,107 @@
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 5,
+      "games": 9,
       "picks": [
         {
           "champion": "MonkeyKing",
-          "games": 2,
-          "rate": 40.0
+          "games": 5,
+          "rate": 55.6
         },
         {
           "champion": "Amumu",
-          "games": 1,
-          "rate": 20.0
+          "games": 2,
+          "rate": 22.2
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 20.0
+          "rate": 11.1
         },
         {
           "champion": "Nasus",
           "games": 1,
-          "rate": 20.0
+          "rate": 11.1
         }
       ]
     },
     "MID": {
-      "games": 6,
+      "games": 5,
       "picks": [
         {
           "champion": "Nasus",
           "games": 4,
-          "rate": 66.7
+          "rate": 80.0
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 16.7
-        },
-        {
-          "champion": "Yorick",
-          "games": 1,
-          "rate": 16.7
+          "rate": 20.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 12,
+      "games": 9,
       "picks": [
         {
           "champion": "MissFortune",
-          "games": 7,
-          "rate": 58.3
+          "games": 3,
+          "rate": 33.3
         },
         {
           "champion": "Smolder",
           "games": 3,
-          "rate": 25.0
+          "rate": 33.3
         },
         {
           "champion": "Jhin",
           "games": 1,
-          "rate": 8.3
+          "rate": 11.1
+        },
+        {
+          "champion": "Nasus",
+          "games": 1,
+          "rate": 11.1
         },
         {
           "champion": "Senna",
           "games": 1,
-          "rate": 8.3
+          "rate": 11.1
         }
       ]
     },
     "UTILITY": {
-      "games": 10,
+      "games": 9,
       "picks": [
         {
-          "champion": "Sona",
-          "games": 3,
-          "rate": 30.0
+          "champion": "Amumu",
+          "games": 2,
+          "rate": 22.2
         },
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 20.0
+          "rate": 22.2
         },
         {
-          "champion": "Rakan",
+          "champion": "Sona",
           "games": 2,
-          "rate": 20.0
-        },
-        {
-          "champion": "Amumu",
-          "games": 1,
-          "rate": 10.0
+          "rate": 22.2
         },
         {
           "champion": "Karma",
           "games": 1,
-          "rate": 10.0
+          "rate": 11.1
         },
         {
-          "champion": "Yuumi",
+          "champion": "Rakan",
           "games": 1,
-          "rate": 10.0
+          "rate": 11.1
+        },
+        {
+          "champion": "Senna",
+          "games": 1,
+          "rate": 11.1
         }
       ]
     }
@@ -184,27 +184,22 @@
   "byMainLane": {
     "TOP": {
       "players": 4,
-      "mainLaneGames": 125,
+      "mainLaneGames": 127,
       "mainLaneNext": [
-        {
-          "champion": "DrMundo",
-          "games": 8,
-          "rate": 6.4
-        },
         {
           "champion": "Garen",
           "games": 7,
-          "rate": 5.6
-        },
-        {
-          "champion": "Malphite",
-          "games": 7,
-          "rate": 5.6
+          "rate": 5.5
         },
         {
           "champion": "Kayle",
           "games": 6,
-          "rate": 4.8
+          "rate": 4.7
+        },
+        {
+          "champion": "Malphite",
+          "games": 6,
+          "rate": 4.7
         },
         {
           "champion": "KSante",
@@ -232,6 +227,11 @@
           "rate": 0.8
         },
         {
+          "champion": "DrMundo",
+          "games": 1,
+          "rate": 0.8
+        },
+        {
           "champion": "Kennen",
           "games": 1,
           "rate": 0.8
@@ -254,235 +254,107 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 5,
+          "games": 9,
           "picks": [
             {
               "champion": "MonkeyKing",
-              "games": 2,
-              "rate": 40.0
+              "games": 5,
+              "rate": 55.6
             },
             {
               "champion": "Amumu",
-              "games": 1,
-              "rate": 20.0
+              "games": 2,
+              "rate": 22.2
             },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 20.0
+              "rate": 11.1
             },
             {
               "champion": "Nasus",
               "games": 1,
-              "rate": 20.0
+              "rate": 11.1
             }
           ]
         },
         "MID": {
-          "games": 6,
+          "games": 5,
           "picks": [
             {
               "champion": "Nasus",
               "games": 4,
-              "rate": 66.7
+              "rate": 80.0
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 16.7
-            },
-            {
-              "champion": "Yorick",
-              "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 12,
+          "games": 9,
           "picks": [
             {
               "champion": "MissFortune",
-              "games": 7,
-              "rate": 58.3
+              "games": 3,
+              "rate": 33.3
             },
             {
               "champion": "Smolder",
               "games": 3,
-              "rate": 25.0
+              "rate": 33.3
             },
             {
               "champion": "Jhin",
               "games": 1,
-              "rate": 8.3
+              "rate": 11.1
+            },
+            {
+              "champion": "Nasus",
+              "games": 1,
+              "rate": 11.1
             },
             {
               "champion": "Senna",
               "games": 1,
-              "rate": 8.3
+              "rate": 11.1
             }
           ]
         },
         "UTILITY": {
-          "games": 10,
+          "games": 9,
           "picks": [
             {
-              "champion": "Sona",
-              "games": 3,
-              "rate": 30.0
+              "champion": "Amumu",
+              "games": 2,
+              "rate": 22.2
             },
             {
               "champion": "Nautilus",
               "games": 2,
-              "rate": 20.0
+              "rate": 22.2
             },
             {
-              "champion": "Rakan",
+              "champion": "Sona",
               "games": 2,
-              "rate": 20.0
-            },
-            {
-              "champion": "Amumu",
-              "games": 1,
-              "rate": 10.0
+              "rate": 22.2
             },
             {
               "champion": "Karma",
               "games": 1,
-              "rate": 10.0
+              "rate": 11.1
             },
             {
-              "champion": "Yuumi",
+              "champion": "Rakan",
               "games": 1,
-              "rate": 10.0
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 2,
-      "mainLaneGames": 53,
-      "mainLaneNext": [
-        {
-          "champion": "Ahri",
-          "games": 5,
-          "rate": 9.4
-        },
-        {
-          "champion": "Orianna",
-          "games": 5,
-          "rate": 9.4
-        },
-        {
-          "champion": "Talon",
-          "games": 4,
-          "rate": 7.5
-        },
-        {
-          "champion": "Zed",
-          "games": 3,
-          "rate": 5.7
-        },
-        {
-          "champion": "Sylas",
-          "games": 2,
-          "rate": 3.8
-        },
-        {
-          "champion": "Veigar",
-          "games": 2,
-          "rate": 3.8
-        },
-        {
-          "champion": "Pantheon",
-          "games": 1,
-          "rate": 1.9
-        },
-        {
-          "champion": "Viktor",
-          "games": 1,
-          "rate": 1.9
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 11,
-          "picks": [
-            {
-              "champion": "Nasus",
-              "games": 10,
-              "rate": 90.9
+              "rate": 11.1
             },
             {
-              "champion": "Illaoi",
+              "champion": "Senna",
               "games": 1,
-              "rate": 9.1
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 10,
-          "picks": [
-            {
-              "champion": "LeeSin",
-              "games": 5,
-              "rate": 50.0
-            },
-            {
-              "champion": "Amumu",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "AurelionSol",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "MasterYi",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Rammus",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "XinZhao",
-              "games": 1,
-              "rate": 10.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Ashe",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "AurelionSol",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Maokai",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Xerath",
-              "games": 1,
-              "rate": 50.0
+              "rate": 11.1
             }
           ]
         }
@@ -585,6 +457,74 @@
               "champion": "Nautilus",
               "games": 1,
               "rate": 50.0
+            }
+          ]
+        }
+      }
+    },
+    "MID": {
+      "players": 1,
+      "mainLaneGames": 22,
+      "mainLaneNext": [
+        {
+          "champion": "Veigar",
+          "games": 2,
+          "rate": 9.1
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 11,
+          "picks": [
+            {
+              "champion": "Nasus",
+              "games": 10,
+              "rate": 90.9
+            },
+            {
+              "champion": "Illaoi",
+              "games": 1,
+              "rate": 9.1
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "AurelionSol",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "MasterYi",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Rammus",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "AurelionSol",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Maokai",
+              "games": 2,
+              "rate": 100.0
             }
           ]
         }

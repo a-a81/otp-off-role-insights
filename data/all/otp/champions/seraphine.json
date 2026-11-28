@@ -3,10 +3,10 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Seraphine",
-  "updatedAt": "2026-11-27T19:41:06.088420+00:00",
+  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
   "mainLane": "UTILITY",
   "players": 7,
-  "mainLaneGames": 253,
+  "mainLaneGames": 251,
   "mainLaneNext": [
     {
       "champion": "Rakan",
@@ -19,6 +19,16 @@
       "rate": 2.0
     },
     {
+      "champion": "Maokai",
+      "games": 5,
+      "rate": 2.0
+    },
+    {
+      "champion": "Leona",
+      "games": 4,
+      "rate": 1.6
+    },
+    {
       "champion": "Milio",
       "games": 4,
       "rate": 1.6
@@ -29,24 +39,14 @@
       "rate": 1.6
     },
     {
-      "champion": "Leona",
-      "games": 3,
-      "rate": 1.2
-    },
-    {
       "champion": "Lulu",
       "games": 3,
       "rate": 1.2
     },
     {
-      "champion": "Maokai",
+      "champion": "Skarner",
       "games": 3,
       "rate": 1.2
-    },
-    {
-      "champion": "Skarner",
-      "games": 2,
-      "rate": 0.8
     },
     {
       "champion": "Karma",
@@ -70,11 +70,6 @@
     },
     {
       "champion": "Soraka",
-      "games": 1,
-      "rate": 0.4
-    },
-    {
-      "champion": "Veigar",
       "games": 1,
       "rate": 0.4
     },
@@ -131,22 +126,27 @@
       ]
     },
     "MID": {
-      "games": 4,
+      "games": 5,
       "picks": [
         {
           "champion": "Seraphine",
           "games": 2,
-          "rate": 50.0
+          "rate": 40.0
+        },
+        {
+          "champion": "Brand",
+          "games": 1,
+          "rate": 20.0
         },
         {
           "champion": "Gwen",
           "games": 1,
-          "rate": 25.0
+          "rate": 20.0
         },
         {
           "champion": "Veigar",
           "games": 1,
-          "rate": 25.0
+          "rate": 20.0
         }
       ]
     },
@@ -169,7 +169,7 @@
   "byMainLane": {
     "UTILITY": {
       "players": 7,
-      "mainLaneGames": 253,
+      "mainLaneGames": 251,
       "mainLaneNext": [
         {
           "champion": "Rakan",
@@ -182,6 +182,16 @@
           "rate": 2.0
         },
         {
+          "champion": "Maokai",
+          "games": 5,
+          "rate": 2.0
+        },
+        {
+          "champion": "Leona",
+          "games": 4,
+          "rate": 1.6
+        },
+        {
           "champion": "Milio",
           "games": 4,
           "rate": 1.6
@@ -192,24 +202,14 @@
           "rate": 1.6
         },
         {
-          "champion": "Leona",
-          "games": 3,
-          "rate": 1.2
-        },
-        {
           "champion": "Lulu",
           "games": 3,
           "rate": 1.2
         },
         {
-          "champion": "Maokai",
+          "champion": "Skarner",
           "games": 3,
           "rate": 1.2
-        },
-        {
-          "champion": "Skarner",
-          "games": 2,
-          "rate": 0.8
         },
         {
           "champion": "Karma",
@@ -233,11 +233,6 @@
         },
         {
           "champion": "Soraka",
-          "games": 1,
-          "rate": 0.4
-        },
-        {
-          "champion": "Veigar",
           "games": 1,
           "rate": 0.4
         },
@@ -294,22 +289,27 @@
           ]
         },
         "MID": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "Seraphine",
               "games": 2,
-              "rate": 50.0
+              "rate": 40.0
+            },
+            {
+              "champion": "Brand",
+              "games": 1,
+              "rate": 20.0
             },
             {
               "champion": "Gwen",
               "games": 1,
-              "rate": 25.0
+              "rate": 20.0
             },
             {
               "champion": "Veigar",
               "games": 1,
-              "rate": 25.0
+              "rate": 20.0
             }
           ]
         },

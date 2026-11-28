@@ -3,72 +3,229 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Kayle",
-  "updatedAt": "2026-11-27T19:41:03.687707+00:00",
-  "mainLane": "MID",
-  "players": 1,
-  "mainLaneGames": 36,
+  "updatedAt": "2026-11-28T21:44:08.251847+00:00",
+  "mainLane": "TOP",
+  "players": 2,
+  "mainLaneGames": 68,
   "mainLaneNext": [
     {
-      "champion": "Nasus",
-      "games": 6,
-      "rate": 16.7
+      "champion": "Darius",
+      "games": 15,
+      "rate": 22.1
     },
     {
-      "champion": "Olaf",
+      "champion": "Camille",
       "games": 2,
-      "rate": 5.6
+      "rate": 2.9
+    },
+    {
+      "champion": "Galio",
+      "games": 1,
+      "rate": 1.5
+    },
+    {
+      "champion": "Kassadin",
+      "games": 1,
+      "rate": 1.5
     }
   ],
   "offLanes": {
-    "TOP": {
+    "JUNGLE": {
       "games": 1,
       "picks": [
         {
-          "champion": "Nasus",
+          "champion": "Camille",
           "games": 1,
           "rate": 100.0
         }
       ]
     },
-    "JUNGLE": {
-      "games": 0,
-      "picks": []
-    },
-    "BOTTOM": {
-      "games": 2,
+    "MID": {
+      "games": 7,
       "picks": [
         {
           "champion": "Kayle",
-          "games": 2,
-          "rate": 100.0
+          "games": 4,
+          "rate": 57.1
+        },
+        {
+          "champion": "Darius",
+          "games": 1,
+          "rate": 14.3
+        },
+        {
+          "champion": "Veigar",
+          "games": 1,
+          "rate": 14.3
+        },
+        {
+          "champion": "Yorick",
+          "games": 1,
+          "rate": 14.3
         }
       ]
     },
+    "BOTTOM": {
+      "games": 0,
+      "picks": []
+    },
     "UTILITY": {
-      "games": 1,
+      "games": 4,
       "picks": [
         {
-          "champion": "Yuumi",
+          "champion": "Galio",
+          "games": 2,
+          "rate": 50.0
+        },
+        {
+          "champion": "Camille",
           "games": 1,
-          "rate": 100.0
+          "rate": 25.0
+        },
+        {
+          "champion": "Leona",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     }
   },
   "byMainLane": {
+    "TOP": {
+      "players": 2,
+      "mainLaneGames": 68,
+      "mainLaneNext": [
+        {
+          "champion": "Darius",
+          "games": 15,
+          "rate": 22.1
+        },
+        {
+          "champion": "Camille",
+          "games": 2,
+          "rate": 2.9
+        },
+        {
+          "champion": "Galio",
+          "games": 1,
+          "rate": 1.5
+        },
+        {
+          "champion": "Kassadin",
+          "games": 1,
+          "rate": 1.5
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 7,
+          "picks": [
+            {
+              "champion": "Kayle",
+              "games": 4,
+              "rate": 57.1
+            },
+            {
+              "champion": "Darius",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Yorick",
+              "games": 1,
+              "rate": 14.3
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Galio",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        }
+      }
+    },
     "MID": {
-      "players": 1,
-      "mainLaneGames": 36,
+      "players": 2,
+      "mainLaneGames": 56,
       "mainLaneNext": [
         {
           "champion": "Nasus",
-          "games": 6,
-          "rate": 16.7
+          "games": 7,
+          "rate": 12.5
+        },
+        {
+          "champion": "Akali",
+          "games": 2,
+          "rate": 3.6
         },
         {
           "champion": "Olaf",
           "games": 2,
-          "rate": 5.6
+          "rate": 3.6
+        },
+        {
+          "champion": "Sylas",
+          "games": 2,
+          "rate": 3.6
+        },
+        {
+          "champion": "Syndra",
+          "games": 2,
+          "rate": 3.6
+        },
+        {
+          "champion": "Viktor",
+          "games": 2,
+          "rate": 3.6
+        },
+        {
+          "champion": "Zed",
+          "games": 2,
+          "rate": 3.6
+        },
+        {
+          "champion": "Katarina",
+          "games": 1,
+          "rate": 1.8
+        },
+        {
+          "champion": "Locke",
+          "games": 1,
+          "rate": 1.8
         }
       ],
       "offLanes": {
@@ -83,88 +240,52 @@
           ]
         },
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 8,
+          "picks": [
+            {
+              "champion": "Locke",
+              "games": 5,
+              "rate": 62.5
+            },
+            {
+              "champion": "Jayce",
+              "games": 3,
+              "rate": 37.5
+            }
+          ]
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 11,
           "picks": [
+            {
+              "champion": "Ezreal",
+              "games": 9,
+              "rate": 81.8
+            },
             {
               "champion": "Kayle",
               "games": 2,
-              "rate": 100.0
+              "rate": 18.2
             }
           ]
         },
         "UTILITY": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Yuumi",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "TOP": {
-      "players": 1,
-      "mainLaneGames": 33,
-      "mainLaneNext": [
-        {
-          "champion": "Darius",
-          "games": 13,
-          "rate": 39.4
-        },
-        {
-          "champion": "Kassadin",
-          "games": 1,
-          "rate": 3.0
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Darius",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
           "games": 4,
           "picks": [
             {
-              "champion": "Kayle",
+              "champion": "Thresh",
               "games": 2,
               "rate": 50.0
             },
             {
-              "champion": "Darius",
+              "champion": "Lulu",
               "games": 1,
               "rate": 25.0
             },
             {
-              "champion": "Veigar",
+              "champion": "Yuumi",
               "games": 1,
               "rate": 25.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Camille",
-              "games": 2,
-              "rate": 100.0
             }
           ]
         }

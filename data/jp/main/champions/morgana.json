@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Morgana",
-  "updatedAt": "2026-11-27T19:36:33.344188+00:00",
+  "updatedAt": "2026-11-28T20:57:57.931338+00:00",
   "mainLane": "UTILITY",
   "players": 4,
   "mainLaneGames": 127,
@@ -44,6 +44,11 @@
       "rate": 2.4
     },
     {
+      "champion": "Velkoz",
+      "games": 3,
+      "rate": 2.4
+    },
+    {
       "champion": "Alistar",
       "games": 2,
       "rate": 1.6
@@ -55,11 +60,6 @@
     },
     {
       "champion": "Soraka",
-      "games": 2,
-      "rate": 1.6
-    },
-    {
-      "champion": "Velkoz",
       "games": 2,
       "rate": 1.6
     },
@@ -222,6 +222,11 @@
           "rate": 2.4
         },
         {
+          "champion": "Velkoz",
+          "games": 3,
+          "rate": 2.4
+        },
+        {
           "champion": "Alistar",
           "games": 2,
           "rate": 1.6
@@ -233,11 +238,6 @@
         },
         {
           "champion": "Soraka",
-          "games": 2,
-          "rate": 1.6
-        },
-        {
-          "champion": "Velkoz",
           "games": 2,
           "rate": 1.6
         },
@@ -453,6 +453,79 @@
               "champion": "Velkoz",
               "games": 1,
               "rate": 20.0
+            }
+          ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 29,
+      "mainLaneNext": [
+        {
+          "champion": "Garen",
+          "games": 12,
+          "rate": 41.4
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 3.4
+        },
+        {
+          "champion": "Ornn",
+          "games": 1,
+          "rate": 3.4
+        },
+        {
+          "champion": "Yorick",
+          "games": 1,
+          "rate": 3.4
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 7,
+          "picks": [
+            {
+              "champion": "Morgana",
+              "games": 7,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Morgana",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Lux",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Morgana",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         }

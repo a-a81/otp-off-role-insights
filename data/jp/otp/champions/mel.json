@@ -3,44 +3,70 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Mel",
-  "updatedAt": "2026-11-27T19:36:33.344188+00:00",
-  "mainLane": "BOTTOM",
-  "players": 1,
-  "mainLaneGames": 33,
+  "updatedAt": "2026-11-28T20:57:57.931338+00:00",
+  "mainLane": "MID",
+  "players": 2,
+  "mainLaneGames": 45,
   "mainLaneNext": [
     {
-      "champion": "Annie",
+      "champion": "Malzahar",
       "games": 3,
-      "rate": 9.1
+      "rate": 6.7
+    },
+    {
+      "champion": "Swain",
+      "games": 3,
+      "rate": 6.7
+    },
+    {
+      "champion": "Lissandra",
+      "games": 1,
+      "rate": 2.2
+    },
+    {
+      "champion": "Veigar",
+      "games": 1,
+      "rate": 2.2
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 0,
-      "picks": []
-    },
-    "JUNGLE": {
-      "games": 3,
+      "games": 5,
       "picks": [
         {
-          "champion": "Sylas",
-          "games": 2,
-          "rate": 66.7
+          "champion": "Mel",
+          "games": 3,
+          "rate": 60.0
         },
         {
-          "champion": "LeeSin",
-          "games": 1,
-          "rate": 33.3
+          "champion": "Gnar",
+          "games": 2,
+          "rate": 40.0
         }
       ]
     },
-    "MID": {
+    "JUNGLE": {
       "games": 1,
       "picks": [
         {
-          "champion": "Annie",
+          "champion": "Hecarim",
           "games": 1,
           "rate": 100.0
+        }
+      ]
+    },
+    "BOTTOM": {
+      "games": 24,
+      "picks": [
+        {
+          "champion": "Mel",
+          "games": 21,
+          "rate": 87.5
+        },
+        {
+          "champion": "Swain",
+          "games": 3,
+          "rate": 12.5
         }
       ]
     },
@@ -48,19 +74,92 @@
       "games": 2,
       "picks": [
         {
-          "champion": "Blitzcrank",
-          "games": 1,
-          "rate": 50.0
-        },
-        {
-          "champion": "Thresh",
-          "games": 1,
-          "rate": 50.0
+          "champion": "Nami",
+          "games": 2,
+          "rate": 100.0
         }
       ]
     }
   },
   "byMainLane": {
+    "MID": {
+      "players": 2,
+      "mainLaneGames": 45,
+      "mainLaneNext": [
+        {
+          "champion": "Malzahar",
+          "games": 3,
+          "rate": 6.7
+        },
+        {
+          "champion": "Swain",
+          "games": 3,
+          "rate": 6.7
+        },
+        {
+          "champion": "Lissandra",
+          "games": 1,
+          "rate": 2.2
+        },
+        {
+          "champion": "Veigar",
+          "games": 1,
+          "rate": 2.2
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Mel",
+              "games": 3,
+              "rate": 60.0
+            },
+            {
+              "champion": "Gnar",
+              "games": 2,
+              "rate": 40.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Hecarim",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 24,
+          "picks": [
+            {
+              "champion": "Mel",
+              "games": 21,
+              "rate": 87.5
+            },
+            {
+              "champion": "Swain",
+              "games": 3,
+              "rate": 12.5
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Nami",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
     "BOTTOM": {
       "players": 1,
       "mainLaneGames": 33,
@@ -115,58 +214,6 @@
               "rate": 50.0
             }
           ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 19,
-      "mainLaneNext": [
-        {
-          "champion": "Swain",
-          "games": 3,
-          "rate": 15.8
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Gnar",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Hecarim",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 18,
-          "picks": [
-            {
-              "champion": "Mel",
-              "games": 15,
-              "rate": 83.3
-            },
-            {
-              "champion": "Swain",
-              "games": 3,
-              "rate": 16.7
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 0,
-          "picks": []
         }
       }
     }

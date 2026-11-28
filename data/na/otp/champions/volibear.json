@@ -3,75 +3,70 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Volibear",
-  "updatedAt": "2026-11-27T19:21:13.268215+00:00",
+  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
   "mainLane": "TOP",
   "players": 2,
-  "mainLaneGames": 68,
+  "mainLaneGames": 69,
   "mainLaneNext": [
-    {
-      "champion": "DrMundo",
-      "games": 2,
-      "rate": 2.9
-    },
     {
       "champion": "Sion",
       "games": 2,
       "rate": 2.9
     },
     {
-      "champion": "Nasus",
+      "champion": "DrMundo",
       "games": 1,
-      "rate": 1.5
+      "rate": 1.4
+    },
+    {
+      "champion": "Malphite",
+      "games": 1,
+      "rate": 1.4
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 3,
-      "picks": [
-        {
-          "champion": "Volibear",
-          "games": 2,
-          "rate": 66.7
-        },
-        {
-          "champion": "Shyvana",
-          "games": 1,
-          "rate": 33.3
-        }
-      ]
-    },
-    "MID": {
       "games": 4,
       "picks": [
         {
           "champion": "Volibear",
-          "games": 4,
+          "games": 3,
+          "rate": 75.0
+        },
+        {
+          "champion": "Shyvana",
+          "games": 1,
+          "rate": 25.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 5,
+      "picks": [
+        {
+          "champion": "Volibear",
+          "games": 5,
           "rate": 100.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 1,
       "picks": [
         {
           "champion": "Corki",
-          "games": 2,
+          "games": 1,
           "rate": 100.0
         }
       ]
     },
     "UTILITY": {
-      "games": 2,
+      "games": 1,
       "picks": [
         {
           "champion": "Nautilus",
           "games": 1,
-          "rate": 50.0
-        },
-        {
-          "champion": "Yuumi",
-          "games": 1,
-          "rate": 50.0
+          "rate": 100.0
         }
       ]
     }
@@ -79,72 +74,67 @@
   "byMainLane": {
     "TOP": {
       "players": 2,
-      "mainLaneGames": 68,
+      "mainLaneGames": 69,
       "mainLaneNext": [
-        {
-          "champion": "DrMundo",
-          "games": 2,
-          "rate": 2.9
-        },
         {
           "champion": "Sion",
           "games": 2,
           "rate": 2.9
         },
         {
-          "champion": "Nasus",
+          "champion": "DrMundo",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 1.4
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Volibear",
-              "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Shyvana",
-              "games": 1,
-              "rate": 33.3
-            }
-          ]
-        },
-        "MID": {
           "games": 4,
           "picks": [
             {
               "champion": "Volibear",
-              "games": 4,
+              "games": 3,
+              "rate": 75.0
+            },
+            {
+              "champion": "Shyvana",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Volibear",
+              "games": 5,
               "rate": 100.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
               "champion": "Corki",
-              "games": 2,
+              "games": 1,
               "rate": 100.0
             }
           ]
         },
         "UTILITY": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
               "champion": "Nautilus",
               "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Yuumi",
-              "games": 1,
-              "rate": 50.0
+              "rate": 100.0
             }
           ]
         }
