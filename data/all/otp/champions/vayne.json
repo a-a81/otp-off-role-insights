@@ -3,64 +3,323 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Vayne",
-  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
-  "mainLane": "TOP",
-  "players": 1,
-  "mainLaneGames": 33,
+  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
+  "mainLane": "BOTTOM",
+  "players": 2,
+  "mainLaneGames": 48,
   "mainLaneNext": [
     {
-      "champion": "Brand",
+      "champion": "Ezreal",
+      "games": 3,
+      "rate": 6.2
+    },
+    {
+      "champion": "Aphelios",
       "games": 1,
-      "rate": 3.0
+      "rate": 2.1
+    },
+    {
+      "champion": "Ashe",
+      "games": 1,
+      "rate": 2.1
+    },
+    {
+      "champion": "Yunara",
+      "games": 1,
+      "rate": 2.1
+    },
+    {
+      "champion": "Ziggs",
+      "games": 1,
+      "rate": 2.1
     }
   ],
   "offLanes": {
-    "JUNGLE": {
-      "games": 0,
-      "picks": []
-    },
-    "MID": {
-      "games": 1,
+    "TOP": {
+      "games": 7,
       "picks": [
         {
-          "champion": "Vayne",
+          "champion": "Renekton",
+          "games": 4,
+          "rate": 57.1
+        },
+        {
+          "champion": "Aatrox",
           "games": 1,
-          "rate": 100.0
+          "rate": 14.3
+        },
+        {
+          "champion": "Jax",
+          "games": 1,
+          "rate": 14.3
+        },
+        {
+          "champion": "Olaf",
+          "games": 1,
+          "rate": 14.3
         }
       ]
     },
-    "BOTTOM": {
-      "games": 1,
+    "JUNGLE": {
+      "games": 5,
       "picks": [
         {
-          "champion": "Kaisa",
+          "champion": "Graves",
+          "games": 2,
+          "rate": 40.0
+        },
+        {
+          "champion": "Kindred",
           "games": 1,
-          "rate": 100.0
+          "rate": 20.0
+        },
+        {
+          "champion": "Nocturne",
+          "games": 1,
+          "rate": 20.0
+        },
+        {
+          "champion": "Volibear",
+          "games": 1,
+          "rate": 20.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 11,
+      "picks": [
+        {
+          "champion": "Yone",
+          "games": 5,
+          "rate": 45.5
+        },
+        {
+          "champion": "Akali",
+          "games": 1,
+          "rate": 9.1
+        },
+        {
+          "champion": "Irelia",
+          "games": 1,
+          "rate": 9.1
+        },
+        {
+          "champion": "Ryze",
+          "games": 1,
+          "rate": 9.1
+        },
+        {
+          "champion": "Syndra",
+          "games": 1,
+          "rate": 9.1
+        },
+        {
+          "champion": "TwistedFate",
+          "games": 1,
+          "rate": 9.1
+        },
+        {
+          "champion": "Viktor",
+          "games": 1,
+          "rate": 9.1
         }
       ]
     },
     "UTILITY": {
-      "games": 5,
+      "games": 9,
       "picks": [
         {
-          "champion": "Ekko",
-          "games": 2,
-          "rate": 40.0
+          "champion": "Karma",
+          "games": 3,
+          "rate": 33.3
         },
         {
-          "champion": "Taliyah",
+          "champion": "Nautilus",
           "games": 2,
-          "rate": 40.0
+          "rate": 22.2
         },
         {
-          "champion": "Zoe",
+          "champion": "Leona",
           "games": 1,
-          "rate": 20.0
+          "rate": 11.1
+        },
+        {
+          "champion": "Lulu",
+          "games": 1,
+          "rate": 11.1
+        },
+        {
+          "champion": "Pantheon",
+          "games": 1,
+          "rate": 11.1
+        },
+        {
+          "champion": "Swain",
+          "games": 1,
+          "rate": 11.1
         }
       ]
     }
   },
   "byMainLane": {
+    "BOTTOM": {
+      "players": 2,
+      "mainLaneGames": 48,
+      "mainLaneNext": [
+        {
+          "champion": "Ezreal",
+          "games": 3,
+          "rate": 6.2
+        },
+        {
+          "champion": "Aphelios",
+          "games": 1,
+          "rate": 2.1
+        },
+        {
+          "champion": "Ashe",
+          "games": 1,
+          "rate": 2.1
+        },
+        {
+          "champion": "Yunara",
+          "games": 1,
+          "rate": 2.1
+        },
+        {
+          "champion": "Ziggs",
+          "games": 1,
+          "rate": 2.1
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 7,
+          "picks": [
+            {
+              "champion": "Renekton",
+              "games": 4,
+              "rate": 57.1
+            },
+            {
+              "champion": "Aatrox",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Jax",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Olaf",
+              "games": 1,
+              "rate": 14.3
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Graves",
+              "games": 2,
+              "rate": 40.0
+            },
+            {
+              "champion": "Kindred",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Nocturne",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Volibear",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 11,
+          "picks": [
+            {
+              "champion": "Yone",
+              "games": 5,
+              "rate": 45.5
+            },
+            {
+              "champion": "Akali",
+              "games": 1,
+              "rate": 9.1
+            },
+            {
+              "champion": "Irelia",
+              "games": 1,
+              "rate": 9.1
+            },
+            {
+              "champion": "Ryze",
+              "games": 1,
+              "rate": 9.1
+            },
+            {
+              "champion": "Syndra",
+              "games": 1,
+              "rate": 9.1
+            },
+            {
+              "champion": "TwistedFate",
+              "games": 1,
+              "rate": 9.1
+            },
+            {
+              "champion": "Viktor",
+              "games": 1,
+              "rate": 9.1
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "Karma",
+              "games": 3,
+              "rate": 33.3
+            },
+            {
+              "champion": "Nautilus",
+              "games": 2,
+              "rate": 22.2
+            },
+            {
+              "champion": "Leona",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Lulu",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
+              "champion": "Swain",
+              "games": 1,
+              "rate": 11.1
+            }
+          ]
+        }
+      }
+    },
     "TOP": {
       "players": 1,
       "mainLaneGames": 33,
@@ -113,68 +372,6 @@
               "champion": "Zoe",
               "games": 1,
               "rate": 20.0
-            }
-          ]
-        }
-      }
-    },
-    "BOTTOM": {
-      "players": 1,
-      "mainLaneGames": 31,
-      "mainLaneNext": [
-        {
-          "champion": "Ezreal",
-          "games": 3,
-          "rate": 9.7
-        },
-        {
-          "champion": "Aphelios",
-          "games": 1,
-          "rate": 3.2
-        },
-        {
-          "champion": "Yunara",
-          "games": 1,
-          "rate": 3.2
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 0,
-          "picks": []
-        },
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Kindred",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Yone",
-              "games": 4,
-              "rate": 80.0
-            },
-            {
-              "champion": "Irelia",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Karma",
-              "games": 3,
-              "rate": 100.0
             }
           ]
         }

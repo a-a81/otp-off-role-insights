@@ -3,55 +3,60 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zac",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
   "mainLane": "JUNGLE",
-  "players": 4,
-  "mainLaneGames": 133,
+  "players": 5,
+  "mainLaneGames": 163,
   "mainLaneNext": [
+    {
+      "champion": "JarvanIV",
+      "games": 1,
+      "rate": 0.6
+    },
     {
       "champion": "Zaahen",
       "games": 1,
-      "rate": 0.8
+      "rate": 0.6
     },
     {
       "champion": "Zed",
       "games": 1,
-      "rate": 0.8
+      "rate": 0.6
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 4,
+      "games": 13,
       "picks": [
         {
           "champion": "Zac",
-          "games": 2,
-          "rate": 50.0
+          "games": 10,
+          "rate": 76.9
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 25.0
+          "rate": 7.7
+        },
+        {
+          "champion": "Mordekaiser",
+          "games": 1,
+          "rate": 7.7
         },
         {
           "champion": "Zed",
           "games": 1,
-          "rate": 25.0
+          "rate": 7.7
         }
       ]
     },
     "MID": {
-      "games": 3,
+      "games": 4,
       "picks": [
         {
           "champion": "Zac",
-          "games": 2,
-          "rate": 66.7
-        },
-        {
-          "champion": "Malzahar",
-          "games": 1,
-          "rate": 33.3
+          "games": 4,
+          "rate": 100.0
         }
       ]
     },
@@ -60,70 +65,75 @@
       "picks": []
     },
     "UTILITY": {
-      "games": 18,
+      "games": 17,
       "picks": [
         {
           "champion": "Zac",
-          "games": 17,
-          "rate": 94.4
+          "games": 16,
+          "rate": 94.1
         },
         {
           "champion": "Leona",
           "games": 1,
-          "rate": 5.6
+          "rate": 5.9
         }
       ]
     }
   },
   "byMainLane": {
     "JUNGLE": {
-      "players": 4,
-      "mainLaneGames": 133,
+      "players": 5,
+      "mainLaneGames": 163,
       "mainLaneNext": [
+        {
+          "champion": "JarvanIV",
+          "games": 1,
+          "rate": 0.6
+        },
         {
           "champion": "Zaahen",
           "games": 1,
-          "rate": 0.8
+          "rate": 0.6
         },
         {
           "champion": "Zed",
           "games": 1,
-          "rate": 0.8
+          "rate": 0.6
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 4,
+          "games": 13,
           "picks": [
             {
               "champion": "Zac",
-              "games": 2,
-              "rate": 50.0
+              "games": 10,
+              "rate": 76.9
             },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 25.0
+              "rate": 7.7
+            },
+            {
+              "champion": "Mordekaiser",
+              "games": 1,
+              "rate": 7.7
             },
             {
               "champion": "Zed",
               "games": 1,
-              "rate": 25.0
+              "rate": 7.7
             }
           ]
         },
         "MID": {
-          "games": 3,
+          "games": 4,
           "picks": [
             {
               "champion": "Zac",
-              "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Malzahar",
-              "games": 1,
-              "rate": 33.3
+              "games": 4,
+              "rate": 100.0
             }
           ]
         },
@@ -132,17 +142,17 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 18,
+          "games": 17,
           "picks": [
             {
               "champion": "Zac",
-              "games": 17,
-              "rate": 94.4
+              "games": 16,
+              "rate": 94.1
             },
             {
               "champion": "Leona",
               "games": 1,
-              "rate": 5.6
+              "rate": 5.9
             }
           ]
         }

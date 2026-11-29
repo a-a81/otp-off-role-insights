@@ -3,35 +3,45 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Blitzcrank",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
   "mainLane": "UTILITY",
-  "players": 2,
-  "mainLaneGames": 72,
+  "players": 3,
+  "mainLaneGames": 109,
   "mainLaneNext": [
+    {
+      "champion": "Alistar",
+      "games": 4,
+      "rate": 3.7
+    },
     {
       "champion": "Braum",
       "games": 3,
-      "rate": 4.2
-    },
-    {
-      "champion": "Nami",
-      "games": 2,
       "rate": 2.8
     },
     {
       "champion": "Thresh",
       "games": 2,
-      "rate": 2.8
-    },
-    {
-      "champion": "Alistar",
-      "games": 1,
-      "rate": 1.4
+      "rate": 1.8
     },
     {
       "champion": "Leona",
       "games": 1,
-      "rate": 1.4
+      "rate": 0.9
+    },
+    {
+      "champion": "Morgana",
+      "games": 1,
+      "rate": 0.9
+    },
+    {
+      "champion": "Nami",
+      "games": 1,
+      "rate": 0.9
+    },
+    {
+      "champion": "Pyke",
+      "games": 1,
+      "rate": 0.9
     }
   ],
   "offLanes": {
@@ -56,12 +66,22 @@
       ]
     },
     "MID": {
-      "games": 4,
+      "games": 6,
       "picks": [
         {
           "champion": "Lissandra",
           "games": 4,
-          "rate": 100.0
+          "rate": 66.7
+        },
+        {
+          "champion": "Riven",
+          "games": 1,
+          "rate": 16.7
+        },
+        {
+          "champion": "Sylas",
+          "games": 1,
+          "rate": 16.7
         }
       ]
     },
@@ -78,33 +98,43 @@
   },
   "byMainLane": {
     "UTILITY": {
-      "players": 2,
-      "mainLaneGames": 72,
+      "players": 3,
+      "mainLaneGames": 109,
       "mainLaneNext": [
+        {
+          "champion": "Alistar",
+          "games": 4,
+          "rate": 3.7
+        },
         {
           "champion": "Braum",
           "games": 3,
-          "rate": 4.2
-        },
-        {
-          "champion": "Nami",
-          "games": 2,
           "rate": 2.8
         },
         {
           "champion": "Thresh",
           "games": 2,
-          "rate": 2.8
-        },
-        {
-          "champion": "Alistar",
-          "games": 1,
-          "rate": 1.4
+          "rate": 1.8
         },
         {
           "champion": "Leona",
           "games": 1,
-          "rate": 1.4
+          "rate": 0.9
+        },
+        {
+          "champion": "Morgana",
+          "games": 1,
+          "rate": 0.9
+        },
+        {
+          "champion": "Nami",
+          "games": 1,
+          "rate": 0.9
+        },
+        {
+          "champion": "Pyke",
+          "games": 1,
+          "rate": 0.9
         }
       ],
       "offLanes": {
@@ -129,12 +159,22 @@
           ]
         },
         "MID": {
-          "games": 4,
+          "games": 6,
           "picks": [
             {
               "champion": "Lissandra",
               "games": 4,
-              "rate": 100.0
+              "rate": 66.7
+            },
+            {
+              "champion": "Riven",
+              "games": 1,
+              "rate": 16.7
+            },
+            {
+              "champion": "Sylas",
+              "games": 1,
+              "rate": 16.7
             }
           ]
         },

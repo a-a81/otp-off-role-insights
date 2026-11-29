@@ -3,10 +3,10 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Cassiopeia",
-  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
+  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
   "mainLane": "BOTTOM",
   "players": 8,
-  "mainLaneGames": 207,
+  "mainLaneGames": 208,
   "mainLaneNext": [
     {
       "champion": "Varus",
@@ -15,8 +15,8 @@
     },
     {
       "champion": "Xerath",
-      "games": 3,
-      "rate": 1.4
+      "games": 4,
+      "rate": 1.9
     },
     {
       "champion": "Jhin",
@@ -29,12 +29,12 @@
       "rate": 1.0
     },
     {
-      "champion": "Chogath",
-      "games": 1,
-      "rate": 0.5
+      "champion": "Yasuo",
+      "games": 2,
+      "rate": 1.0
     },
     {
-      "champion": "Corki",
+      "champion": "Chogath",
       "games": 1,
       "rate": 0.5
     },
@@ -55,11 +55,6 @@
     },
     {
       "champion": "Viktor",
-      "games": 1,
-      "rate": 0.5
-    },
-    {
-      "champion": "Yasuo",
       "games": 1,
       "rate": 0.5
     },
@@ -116,17 +111,17 @@
       ]
     },
     "JUNGLE": {
-      "games": 3,
+      "games": 2,
       "picks": [
         {
           "champion": "Chogath",
-          "games": 2,
-          "rate": 66.7
+          "games": 1,
+          "rate": 50.0
         },
         {
           "champion": "Kindred",
           "games": 1,
-          "rate": 33.3
+          "rate": 50.0
         }
       ]
     },
@@ -209,7 +204,7 @@
   "byMainLane": {
     "BOTTOM": {
       "players": 8,
-      "mainLaneGames": 207,
+      "mainLaneGames": 208,
       "mainLaneNext": [
         {
           "champion": "Varus",
@@ -218,8 +213,8 @@
         },
         {
           "champion": "Xerath",
-          "games": 3,
-          "rate": 1.4
+          "games": 4,
+          "rate": 1.9
         },
         {
           "champion": "Jhin",
@@ -232,12 +227,12 @@
           "rate": 1.0
         },
         {
-          "champion": "Chogath",
-          "games": 1,
-          "rate": 0.5
+          "champion": "Yasuo",
+          "games": 2,
+          "rate": 1.0
         },
         {
-          "champion": "Corki",
+          "champion": "Chogath",
           "games": 1,
           "rate": 0.5
         },
@@ -258,11 +253,6 @@
         },
         {
           "champion": "Viktor",
-          "games": 1,
-          "rate": 0.5
-        },
-        {
-          "champion": "Yasuo",
           "games": 1,
           "rate": 0.5
         },
@@ -319,17 +309,17 @@
           ]
         },
         "JUNGLE": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Chogath",
-              "games": 2,
-              "rate": 66.7
+              "games": 1,
+              "rate": 50.0
             },
             {
               "champion": "Kindred",
               "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             }
           ]
         },
@@ -411,129 +401,87 @@
       }
     },
     "MID": {
-      "players": 2,
-      "mainLaneGames": 57,
+      "players": 3,
+      "mainLaneGames": 77,
       "mainLaneNext": [
+        {
+          "champion": "Ahri",
+          "games": 2,
+          "rate": 2.6
+        },
         {
           "champion": "Annie",
           "games": 2,
-          "rate": 3.5
+          "rate": 2.6
         },
         {
           "champion": "Ryze",
           "games": 2,
-          "rate": 3.5
+          "rate": 2.6
         },
         {
-          "champion": "Ahri",
-          "games": 1,
-          "rate": 1.8
+          "champion": "Ziggs",
+          "games": 2,
+          "rate": 2.6
         },
         {
           "champion": "Galio",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.3
         },
         {
           "champion": "Tristana",
           "games": 1,
-          "rate": 1.8
-        },
-        {
-          "champion": "Ziggs",
-          "games": 1,
-          "rate": 1.8
+          "rate": 1.3
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 15,
+          "games": 27,
           "picks": [
             {
               "champion": "Cassiopeia",
-              "games": 14,
-              "rate": 93.3
+              "games": 25,
+              "rate": 92.6
+            },
+            {
+              "champion": "Garen",
+              "games": 1,
+              "rate": 3.7
             },
             {
               "champion": "Ryze",
               "games": 1,
-              "rate": 6.7
+              "rate": 3.7
             }
           ]
         },
         "JUNGLE": {
-          "games": 3,
+          "games": 6,
           "picks": [
             {
               "champion": "Chogath",
-              "games": 2,
-              "rate": 66.7
+              "games": 3,
+              "rate": 50.0
             },
             {
               "champion": "Viego",
-              "games": 1,
+              "games": 2,
               "rate": 33.3
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Cassiopeia",
-              "games": 3,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 0,
-          "picks": []
-        }
-      }
-    },
-    "TOP": {
-      "players": 1,
-      "mainLaneGames": 17,
-      "mainLaneNext": [
-        {
-          "champion": "Garen",
-          "games": 1,
-          "rate": 5.9
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Viego",
-              "games": 1,
-              "rate": 50.0
             },
             {
               "champion": "Zac",
               "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 15,
-          "picks": [
-            {
-              "champion": "Cassiopeia",
-              "games": 15,
-              "rate": 100.0
+              "rate": 16.7
             }
           ]
         },
         "BOTTOM": {
-          "games": 3,
+          "games": 5,
           "picks": [
             {
               "champion": "Cassiopeia",
-              "games": 3,
+              "games": 5,
               "rate": 100.0
             }
           ]

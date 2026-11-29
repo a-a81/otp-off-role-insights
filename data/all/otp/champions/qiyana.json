@@ -3,20 +3,25 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Qiyana",
-  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
+  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
   "mainLane": "MID",
   "players": 3,
-  "mainLaneGames": 83,
+  "mainLaneGames": 84,
   "mainLaneNext": [
     {
       "champion": "Aurora",
       "games": 8,
-      "rate": 9.6
+      "rate": 9.5
     },
     {
       "champion": "Locke",
       "games": 3,
       "rate": 3.6
+    },
+    {
+      "champion": "Sylas",
+      "games": 1,
+      "rate": 1.2
     },
     {
       "champion": "Veigar",
@@ -56,27 +61,22 @@
       ]
     },
     "JUNGLE": {
-      "games": 16,
+      "games": 15,
       "picks": [
         {
           "champion": "Qiyana",
           "games": 13,
-          "rate": 81.2
+          "rate": 86.7
         },
         {
           "champion": "Amumu",
           "games": 1,
-          "rate": 6.2
+          "rate": 6.7
         },
         {
           "champion": "Maokai",
           "games": 1,
-          "rate": 6.2
-        },
-        {
-          "champion": "Talon",
-          "games": 1,
-          "rate": 6.2
+          "rate": 6.7
         }
       ]
     },
@@ -124,17 +124,22 @@
   "byMainLane": {
     "MID": {
       "players": 3,
-      "mainLaneGames": 83,
+      "mainLaneGames": 84,
       "mainLaneNext": [
         {
           "champion": "Aurora",
           "games": 8,
-          "rate": 9.6
+          "rate": 9.5
         },
         {
           "champion": "Locke",
           "games": 3,
           "rate": 3.6
+        },
+        {
+          "champion": "Sylas",
+          "games": 1,
+          "rate": 1.2
         },
         {
           "champion": "Veigar",
@@ -174,27 +179,22 @@
           ]
         },
         "JUNGLE": {
-          "games": 16,
+          "games": 15,
           "picks": [
             {
               "champion": "Qiyana",
               "games": 13,
-              "rate": 81.2
+              "rate": 86.7
             },
             {
               "champion": "Amumu",
               "games": 1,
-              "rate": 6.2
+              "rate": 6.7
             },
             {
               "champion": "Maokai",
               "games": 1,
-              "rate": 6.2
-            },
-            {
-              "champion": "Talon",
-              "games": 1,
-              "rate": 6.2
+              "rate": 6.7
             }
           ]
         },
@@ -242,22 +242,27 @@
     },
     "JUNGLE": {
       "players": 2,
-      "mainLaneGames": 64,
+      "mainLaneGames": 67,
       "mainLaneNext": [
         {
-          "champion": "Khazix",
+          "champion": "Viego",
           "games": 6,
-          "rate": 9.4
-        },
-        {
-          "champion": "Lillia",
-          "games": 2,
-          "rate": 3.1
+          "rate": 9.0
         },
         {
           "champion": "Graves",
           "games": 1,
-          "rate": 1.6
+          "rate": 1.5
+        },
+        {
+          "champion": "Lillia",
+          "games": 1,
+          "rate": 1.5
+        },
+        {
+          "champion": "Nidalee",
+          "games": 1,
+          "rate": 1.5
         }
       ],
       "offLanes": {
@@ -266,36 +271,42 @@
           "picks": []
         },
         "MID": {
-          "games": 11,
+          "games": 9,
           "picks": [
             {
               "champion": "Qiyana",
-              "games": 10,
-              "rate": 90.9
+              "games": 7,
+              "rate": 77.8
             },
             {
               "champion": "Ahri",
               "games": 1,
-              "rate": 9.1
+              "rate": 11.1
+            },
+            {
+              "champion": "Viego",
+              "games": 1,
+              "rate": 11.1
             }
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
-              "champion": "Qiyana",
+              "champion": "Veigar",
               "games": 1,
-              "rate": 50.0
-            },
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 1,
+          "picks": [
             {
-              "champion": "Rakan",
+              "champion": "Nasus",
               "games": 1,
-              "rate": 50.0
+              "rate": 100.0
             }
           ]
         }

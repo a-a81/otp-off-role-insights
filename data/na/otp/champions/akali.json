@@ -3,62 +3,46 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Akali",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
-  "mainLane": "MID",
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
+  "mainLane": "TOP",
   "players": 1,
-  "mainLaneGames": 26,
+  "mainLaneGames": 24,
   "mainLaneNext": [
     {
-      "champion": "Jayce",
+      "champion": "Malphite",
       "games": 3,
-      "rate": 11.5
+      "rate": 12.5
     }
   ],
   "offLanes": {
-    "TOP": {
-      "games": 5,
-      "picks": [
-        {
-          "champion": "Jayce",
-          "games": 3,
-          "rate": 60.0
-        },
-        {
-          "champion": "Akali",
-          "games": 2,
-          "rate": 40.0
-        }
-      ]
-    },
     "JUNGLE": {
       "games": 0,
       "picks": []
     },
-    "BOTTOM": {
-      "games": 7,
+    "MID": {
+      "games": 13,
       "picks": [
         {
-          "champion": "Jhin",
-          "games": 4,
-          "rate": 57.1
-        },
-        {
-          "champion": "Kaisa",
-          "games": 2,
-          "rate": 28.6
-        },
-        {
           "champion": "Akali",
+          "games": 12,
+          "rate": 92.3
+        },
+        {
+          "champion": "Nasus",
           "games": 1,
-          "rate": 14.3
+          "rate": 7.7
         }
       ]
+    },
+    "BOTTOM": {
+      "games": 0,
+      "picks": []
     },
     "UTILITY": {
       "games": 1,
       "picks": [
         {
-          "champion": "Karma",
+          "champion": "Akali",
           "games": 1,
           "rate": 100.0
         }
@@ -66,68 +50,6 @@
     }
   },
   "byMainLane": {
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 26,
-      "mainLaneNext": [
-        {
-          "champion": "Jayce",
-          "games": 3,
-          "rate": 11.5
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Jayce",
-              "games": 3,
-              "rate": 60.0
-            },
-            {
-              "champion": "Akali",
-              "games": 2,
-              "rate": 40.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 7,
-          "picks": [
-            {
-              "champion": "Jhin",
-              "games": 4,
-              "rate": 57.1
-            },
-            {
-              "champion": "Kaisa",
-              "games": 2,
-              "rate": 28.6
-            },
-            {
-              "champion": "Akali",
-              "games": 1,
-              "rate": 14.3
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Karma",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
     "TOP": {
       "players": 1,
       "mainLaneGames": 24,
@@ -168,6 +90,74 @@
             {
               "champion": "Akali",
               "games": 1,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "MID": {
+      "players": 1,
+      "mainLaneGames": 22,
+      "mainLaneNext": [
+        {
+          "champion": "Jayce",
+          "games": 2,
+          "rate": 9.1
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Akali",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Jayce",
+              "games": 2,
+              "rate": 50.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Khazix",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Jhin",
+              "games": 6,
+              "rate": 60.0
+            },
+            {
+              "champion": "Kaisa",
+              "games": 3,
+              "rate": 30.0
+            },
+            {
+              "champion": "Akali",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Karma",
+              "games": 2,
               "rate": 100.0
             }
           ]

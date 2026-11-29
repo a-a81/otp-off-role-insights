@@ -3,193 +3,59 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Kayle",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
-  "mainLane": "TOP",
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
+  "mainLane": "MID",
   "players": 1,
-  "mainLaneGames": 22,
+  "mainLaneGames": 20,
   "mainLaneNext": [
     {
-      "champion": "Camille",
-      "games": 5,
-      "rate": 22.7
-    },
-    {
-      "champion": "Aurora",
+      "champion": "Nasus",
       "games": 3,
-      "rate": 13.6
-    },
-    {
-      "champion": "Fiora",
-      "games": 2,
-      "rate": 9.1
-    },
-    {
-      "champion": "Yone",
-      "games": 1,
-      "rate": 4.5
-    },
-    {
-      "champion": "Zaahen",
-      "games": 1,
-      "rate": 4.5
+      "rate": 15.0
     }
   ],
   "offLanes": {
-    "JUNGLE": {
-      "games": 1,
+    "TOP": {
+      "games": 17,
       "picks": [
         {
-          "champion": "Belveth",
+          "champion": "Kayle",
+          "games": 16,
+          "rate": 94.1
+        },
+        {
+          "champion": "Nasus",
           "games": 1,
-          "rate": 100.0
+          "rate": 5.9
         }
       ]
     },
-    "MID": {
-      "games": 14,
-      "picks": [
-        {
-          "champion": "Cassiopeia",
-          "games": 6,
-          "rate": 42.9
-        },
-        {
-          "champion": "Kayle",
-          "games": 3,
-          "rate": 21.4
-        },
-        {
-          "champion": "Locke",
-          "games": 3,
-          "rate": 21.4
-        },
-        {
-          "champion": "Vex",
-          "games": 1,
-          "rate": 7.1
-        },
-        {
-          "champion": "Viego",
-          "games": 1,
-          "rate": 7.1
-        }
-      ]
+    "JUNGLE": {
+      "games": 0,
+      "picks": []
     },
     "BOTTOM": {
       "games": 1,
       "picks": [
         {
-          "champion": "Sivir",
+          "champion": "Kayle",
           "games": 1,
           "rate": 100.0
         }
       ]
     },
     "UTILITY": {
-      "games": 1,
+      "games": 2,
       "picks": [
         {
-          "champion": "Karma",
-          "games": 1,
+          "champion": "Yuumi",
+          "games": 2,
           "rate": 100.0
         }
       ]
     }
   },
   "byMainLane": {
-    "TOP": {
-      "players": 1,
-      "mainLaneGames": 22,
-      "mainLaneNext": [
-        {
-          "champion": "Camille",
-          "games": 5,
-          "rate": 22.7
-        },
-        {
-          "champion": "Aurora",
-          "games": 3,
-          "rate": 13.6
-        },
-        {
-          "champion": "Fiora",
-          "games": 2,
-          "rate": 9.1
-        },
-        {
-          "champion": "Yone",
-          "games": 1,
-          "rate": 4.5
-        },
-        {
-          "champion": "Zaahen",
-          "games": 1,
-          "rate": 4.5
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Belveth",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 14,
-          "picks": [
-            {
-              "champion": "Cassiopeia",
-              "games": 6,
-              "rate": 42.9
-            },
-            {
-              "champion": "Kayle",
-              "games": 3,
-              "rate": 21.4
-            },
-            {
-              "champion": "Locke",
-              "games": 3,
-              "rate": 21.4
-            },
-            {
-              "champion": "Vex",
-              "games": 1,
-              "rate": 7.1
-            },
-            {
-              "champion": "Viego",
-              "games": 1,
-              "rate": 7.1
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Sivir",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Karma",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
     "MID": {
       "players": 1,
       "mainLaneGames": 20,
@@ -239,6 +105,93 @@
               "rate": 100.0
             }
           ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 19,
+      "mainLaneNext": [
+        {
+          "champion": "Camille",
+          "games": 5,
+          "rate": 26.3
+        },
+        {
+          "champion": "Aurora",
+          "games": 3,
+          "rate": 15.8
+        },
+        {
+          "champion": "Fiora",
+          "games": 1,
+          "rate": 5.3
+        },
+        {
+          "champion": "Yone",
+          "games": 1,
+          "rate": 5.3
+        },
+        {
+          "champion": "Zaahen",
+          "games": 1,
+          "rate": 5.3
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Belveth",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 16,
+          "picks": [
+            {
+              "champion": "Cassiopeia",
+              "games": 7,
+              "rate": 43.8
+            },
+            {
+              "champion": "Kayle",
+              "games": 5,
+              "rate": 31.2
+            },
+            {
+              "champion": "Locke",
+              "games": 2,
+              "rate": 12.5
+            },
+            {
+              "champion": "Vex",
+              "games": 1,
+              "rate": 6.2
+            },
+            {
+              "champion": "Viego",
+              "games": 1,
+              "rate": 6.2
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Sivir",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 0,
+          "picks": []
         }
       }
     }

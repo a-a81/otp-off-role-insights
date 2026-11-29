@@ -3,46 +3,72 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Elise",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
   "mainLane": "UTILITY",
-  "players": 1,
-  "mainLaneGames": 37,
+  "players": 2,
+  "mainLaneGames": 58,
   "mainLaneNext": [
+    {
+      "champion": "Alistar",
+      "games": 4,
+      "rate": 6.9
+    },
+    {
+      "champion": "Zilean",
+      "games": 4,
+      "rate": 6.9
+    },
+    {
+      "champion": "FiddleSticks",
+      "games": 3,
+      "rate": 5.2
+    },
     {
       "champion": "Poppy",
       "games": 3,
-      "rate": 8.1
+      "rate": 5.2
     },
     {
       "champion": "Rell",
       "games": 3,
-      "rate": 8.1
+      "rate": 5.2
     },
     {
-      "champion": "Alistar",
-      "games": 2,
-      "rate": 5.4
+      "champion": "Amumu",
+      "games": 1,
+      "rate": 1.7
+    },
+    {
+      "champion": "Braum",
+      "games": 1,
+      "rate": 1.7
     },
     {
       "champion": "Lulu",
       "games": 1,
-      "rate": 2.7
+      "rate": 1.7
     },
     {
       "champion": "Soraka",
       "games": 1,
-      "rate": 2.7
+      "rate": 1.7
     },
     {
       "champion": "Taric",
       "games": 1,
-      "rate": 2.7
+      "rate": 1.7
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Zilean",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "JUNGLE": {
       "games": 0,
@@ -59,50 +85,107 @@
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 17,
+      "picks": [
+        {
+          "champion": "Hwei",
+          "games": 6,
+          "rate": 35.3
+        },
+        {
+          "champion": "Zeri",
+          "games": 6,
+          "rate": 35.3
+        },
+        {
+          "champion": "Swain",
+          "games": 2,
+          "rate": 11.8
+        },
+        {
+          "champion": "Jinx",
+          "games": 1,
+          "rate": 5.9
+        },
+        {
+          "champion": "Syndra",
+          "games": 1,
+          "rate": 5.9
+        },
+        {
+          "champion": "Zilean",
+          "games": 1,
+          "rate": 5.9
+        }
+      ]
     }
   },
   "byMainLane": {
     "UTILITY": {
-      "players": 1,
-      "mainLaneGames": 37,
+      "players": 2,
+      "mainLaneGames": 58,
       "mainLaneNext": [
+        {
+          "champion": "Alistar",
+          "games": 4,
+          "rate": 6.9
+        },
+        {
+          "champion": "Zilean",
+          "games": 4,
+          "rate": 6.9
+        },
+        {
+          "champion": "FiddleSticks",
+          "games": 3,
+          "rate": 5.2
+        },
         {
           "champion": "Poppy",
           "games": 3,
-          "rate": 8.1
+          "rate": 5.2
         },
         {
           "champion": "Rell",
           "games": 3,
-          "rate": 8.1
+          "rate": 5.2
         },
         {
-          "champion": "Alistar",
-          "games": 2,
-          "rate": 5.4
+          "champion": "Amumu",
+          "games": 1,
+          "rate": 1.7
+        },
+        {
+          "champion": "Braum",
+          "games": 1,
+          "rate": 1.7
         },
         {
           "champion": "Lulu",
           "games": 1,
-          "rate": 2.7
+          "rate": 1.7
         },
         {
           "champion": "Soraka",
           "games": 1,
-          "rate": 2.7
+          "rate": 1.7
         },
         {
           "champion": "Taric",
           "games": 1,
-          "rate": 2.7
+          "rate": 1.7
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Zilean",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "JUNGLE": {
           "games": 0,
@@ -119,8 +202,154 @@
           ]
         },
         "BOTTOM": {
+          "games": 17,
+          "picks": [
+            {
+              "champion": "Hwei",
+              "games": 6,
+              "rate": 35.3
+            },
+            {
+              "champion": "Zeri",
+              "games": 6,
+              "rate": 35.3
+            },
+            {
+              "champion": "Swain",
+              "games": 2,
+              "rate": 11.8
+            },
+            {
+              "champion": "Jinx",
+              "games": 1,
+              "rate": 5.9
+            },
+            {
+              "champion": "Syndra",
+              "games": 1,
+              "rate": 5.9
+            },
+            {
+              "champion": "Zilean",
+              "games": 1,
+              "rate": 5.9
+            }
+          ]
+        }
+      }
+    },
+    "JUNGLE": {
+      "players": 1,
+      "mainLaneGames": 21,
+      "mainLaneNext": [
+        {
+          "champion": "Jayce",
+          "games": 6,
+          "rate": 28.6
+        },
+        {
+          "champion": "Gwen",
+          "games": 2,
+          "rate": 9.5
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 2,
+          "rate": 9.5
+        },
+        {
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 4.8
+        },
+        {
+          "champion": "Khazix",
+          "games": 1,
+          "rate": 4.8
+        },
+        {
+          "champion": "Naafiri",
+          "games": 1,
+          "rate": 4.8
+        },
+        {
+          "champion": "Nocturne",
+          "games": 1,
+          "rate": 4.8
+        }
+      ],
+      "offLanes": {
+        "TOP": {
           "games": 0,
           "picks": []
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 19,
+          "picks": [
+            {
+              "champion": "Nami",
+              "games": 5,
+              "rate": 26.3
+            },
+            {
+              "champion": "Nautilus",
+              "games": 4,
+              "rate": 21.1
+            },
+            {
+              "champion": "Ivern",
+              "games": 2,
+              "rate": 10.5
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Blitzcrank",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Janna",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Neeko",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Sona",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Soraka",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Yuumi",
+              "games": 1,
+              "rate": 5.3
+            }
+          ]
         }
       }
     }

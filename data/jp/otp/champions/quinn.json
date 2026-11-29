@@ -3,29 +3,60 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Quinn",
-  "updatedAt": "2026-11-28T20:57:57.931338+00:00",
-  "mainLane": "JUNGLE",
-  "players": 1,
-  "mainLaneGames": 36,
-  "mainLaneNext": [],
-  "offLanes": {
-    "TOP": {
+  "updatedAt": "2026-11-29T20:52:06.665535+00:00",
+  "mainLane": "TOP",
+  "players": 2,
+  "mainLaneGames": 59,
+  "mainLaneNext": [
+    {
+      "champion": "Warwick",
+      "games": 7,
+      "rate": 11.9
+    },
+    {
+      "champion": "Darius",
       "games": 1,
+      "rate": 1.7
+    },
+    {
+      "champion": "Sejuani",
+      "games": 1,
+      "rate": 1.7
+    },
+    {
+      "champion": "Zilean",
+      "games": 1,
+      "rate": 1.7
+    }
+  ],
+  "offLanes": {
+    "JUNGLE": {
+      "games": 3,
       "picks": [
         {
           "champion": "Quinn",
+          "games": 2,
+          "rate": 66.7
+        },
+        {
+          "champion": "Hecarim",
           "games": 1,
-          "rate": 100.0
+          "rate": 33.3
         }
       ]
     },
     "MID": {
-      "games": 1,
+      "games": 15,
       "picks": [
         {
-          "champion": "Malphite",
+          "champion": "Quinn",
+          "games": 14,
+          "rate": 93.3
+        },
+        {
+          "champion": "Brand",
           "games": 1,
-          "rate": 100.0
+          "rate": 6.7
         }
       ]
     },
@@ -33,7 +64,7 @@
       "games": 1,
       "picks": [
         {
-          "champion": "Quinn",
+          "champion": "Jhin",
           "games": 1,
           "rate": 100.0
         }
@@ -43,7 +74,7 @@
       "games": 1,
       "picks": [
         {
-          "champion": "Nautilus",
+          "champion": "Soraka",
           "games": 1,
           "rate": 100.0
         }
@@ -51,6 +82,84 @@
     }
   },
   "byMainLane": {
+    "TOP": {
+      "players": 2,
+      "mainLaneGames": 59,
+      "mainLaneNext": [
+        {
+          "champion": "Warwick",
+          "games": 7,
+          "rate": 11.9
+        },
+        {
+          "champion": "Darius",
+          "games": 1,
+          "rate": 1.7
+        },
+        {
+          "champion": "Sejuani",
+          "games": 1,
+          "rate": 1.7
+        },
+        {
+          "champion": "Zilean",
+          "games": 1,
+          "rate": 1.7
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Quinn",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Hecarim",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 15,
+          "picks": [
+            {
+              "champion": "Quinn",
+              "games": 14,
+              "rate": 93.3
+            },
+            {
+              "champion": "Brand",
+              "games": 1,
+              "rate": 6.7
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Jhin",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Soraka",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
     "JUNGLE": {
       "players": 1,
       "mainLaneGames": 36,
@@ -91,63 +200,6 @@
           "picks": [
             {
               "champion": "Nautilus",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "TOP": {
-      "players": 1,
-      "mainLaneGames": 31,
-      "mainLaneNext": [
-        {
-          "champion": "Warwick",
-          "games": 2,
-          "rate": 6.5
-        },
-        {
-          "champion": "Darius",
-          "games": 1,
-          "rate": 3.2
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Hecarim",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 7,
-          "picks": [
-            {
-              "champion": "Quinn",
-              "games": 6,
-              "rate": 85.7
-            },
-            {
-              "champion": "Brand",
-              "games": 1,
-              "rate": 14.3
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Soraka",
               "games": 1,
               "rate": 100.0
             }

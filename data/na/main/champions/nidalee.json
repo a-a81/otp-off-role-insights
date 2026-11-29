@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Nidalee",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
   "mainLane": "JUNGLE",
   "players": 3,
   "mainLaneGames": 89,
@@ -14,14 +14,19 @@
       "rate": 12.4
     },
     {
-      "champion": "Hecarim",
-      "games": 6,
-      "rate": 6.7
-    },
-    {
       "champion": "Aatrox",
       "games": 5,
       "rate": 5.6
+    },
+    {
+      "champion": "Hecarim",
+      "games": 5,
+      "rate": 5.6
+    },
+    {
+      "champion": "Gwen",
+      "games": 4,
+      "rate": 4.5
     },
     {
       "champion": "Jayce",
@@ -29,22 +34,17 @@
       "rate": 4.5
     },
     {
-      "champion": "Gwen",
-      "games": 3,
-      "rate": 3.4
-    },
-    {
       "champion": "LeeSin",
       "games": 2,
       "rate": 2.2
     },
     {
-      "champion": "Lillia",
+      "champion": "Qiyana",
       "games": 2,
       "rate": 2.2
     },
     {
-      "champion": "Qiyana",
+      "champion": "Talon",
       "games": 2,
       "rate": 2.2
     },
@@ -64,6 +64,11 @@
       "rate": 1.1
     },
     {
+      "champion": "Lillia",
+      "games": 1,
+      "rate": 1.1
+    },
+    {
       "champion": "MonkeyKing",
       "games": 1,
       "rate": 1.1
@@ -75,11 +80,6 @@
     },
     {
       "champion": "Rengar",
-      "games": 1,
-      "rate": 1.1
-    },
-    {
-      "champion": "Talon",
       "games": 1,
       "rate": 1.1
     }
@@ -212,14 +212,19 @@
           "rate": 12.4
         },
         {
-          "champion": "Hecarim",
-          "games": 6,
-          "rate": 6.7
-        },
-        {
           "champion": "Aatrox",
           "games": 5,
           "rate": 5.6
+        },
+        {
+          "champion": "Hecarim",
+          "games": 5,
+          "rate": 5.6
+        },
+        {
+          "champion": "Gwen",
+          "games": 4,
+          "rate": 4.5
         },
         {
           "champion": "Jayce",
@@ -227,22 +232,17 @@
           "rate": 4.5
         },
         {
-          "champion": "Gwen",
-          "games": 3,
-          "rate": 3.4
-        },
-        {
           "champion": "LeeSin",
           "games": 2,
           "rate": 2.2
         },
         {
-          "champion": "Lillia",
+          "champion": "Qiyana",
           "games": 2,
           "rate": 2.2
         },
         {
-          "champion": "Qiyana",
+          "champion": "Talon",
           "games": 2,
           "rate": 2.2
         },
@@ -262,6 +262,11 @@
           "rate": 1.1
         },
         {
+          "champion": "Lillia",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
           "champion": "MonkeyKing",
           "games": 1,
           "rate": 1.1
@@ -273,11 +278,6 @@
         },
         {
           "champion": "Rengar",
-          "games": 1,
-          "rate": 1.1
-        },
-        {
-          "champion": "Talon",
           "games": 1,
           "rate": 1.1
         }
@@ -406,38 +406,53 @@
       "mainLaneNext": [
         {
           "champion": "Lucian",
-          "games": 2,
-          "rate": 12.5
-        },
-        {
-          "champion": "Anivia",
-          "games": 1,
-          "rate": 6.2
-        },
-        {
-          "champion": "Hwei",
           "games": 1,
           "rate": 6.2
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 7,
+          "games": 12,
           "picks": [
             {
               "champion": "Nidalee",
-              "games": 7,
-              "rate": 100.0
+              "games": 8,
+              "rate": 66.7
+            },
+            {
+              "champion": "Elise",
+              "games": 1,
+              "rate": 8.3
+            },
+            {
+              "champion": "Gangplank",
+              "games": 1,
+              "rate": 8.3
+            },
+            {
+              "champion": "Jayce",
+              "games": 1,
+              "rate": 8.3
+            },
+            {
+              "champion": "Nasus",
+              "games": 1,
+              "rate": 8.3
             }
           ]
         },
         "JUNGLE": {
-          "games": 7,
+          "games": 2,
           "picks": [
             {
+              "champion": "Graves",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
               "champion": "Nidalee",
-              "games": 7,
-              "rate": 100.0
+              "games": 1,
+              "rate": 50.0
             }
           ]
         },

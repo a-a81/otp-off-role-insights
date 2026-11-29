@@ -3,64 +3,29 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "KogMaw",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
   "mainLane": "BOTTOM",
   "players": 2,
-  "mainLaneGames": 52,
+  "mainLaneGames": 48,
   "mainLaneNext": [
     {
       "champion": "Jhin",
       "games": 3,
-      "rate": 5.8
+      "rate": 6.2
     },
     {
       "champion": "Sivir",
       "games": 2,
-      "rate": 3.8
+      "rate": 4.2
     },
     {
       "champion": "Yunara",
-      "games": 2,
-      "rate": 3.8
+      "games": 1,
+      "rate": 2.1
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 10,
-      "picks": [
-        {
-          "champion": "KogMaw",
-          "games": 8,
-          "rate": 80.0
-        },
-        {
-          "champion": "Malphite",
-          "games": 1,
-          "rate": 10.0
-        },
-        {
-          "champion": "Yorick",
-          "games": 1,
-          "rate": 10.0
-        }
-      ]
-    },
-    "JUNGLE": {
-      "games": 2,
-      "picks": [
-        {
-          "champion": "KogMaw",
-          "games": 1,
-          "rate": 50.0
-        },
-        {
-          "champion": "Naafiri",
-          "games": 1,
-          "rate": 50.0
-        }
-      ]
-    },
-    "MID": {
       "games": 8,
       "picks": [
         {
@@ -69,29 +34,64 @@
           "rate": 75.0
         },
         {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 12.5
+        },
+        {
+          "champion": "Yorick",
+          "games": 1,
+          "rate": 12.5
+        }
+      ]
+    },
+    "JUNGLE": {
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Naafiri",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 9,
+      "picks": [
+        {
+          "champion": "KogMaw",
+          "games": 7,
+          "rate": 77.8
+        },
+        {
+          "champion": "Jhin",
+          "games": 1,
+          "rate": 11.1
+        },
+        {
           "champion": "Smolder",
-          "games": 2,
-          "rate": 25.0
+          "games": 1,
+          "rate": 11.1
         }
       ]
     },
     "UTILITY": {
-      "games": 6,
+      "games": 13,
       "picks": [
         {
           "champion": "Bard",
-          "games": 4,
-          "rate": 66.7
+          "games": 11,
+          "rate": 84.6
         },
         {
           "champion": "Blitzcrank",
           "games": 1,
-          "rate": 16.7
+          "rate": 7.7
         },
         {
           "champion": "Leona",
           "games": 1,
-          "rate": 16.7
+          "rate": 7.7
         }
       ]
     }
@@ -99,61 +99,26 @@
   "byMainLane": {
     "BOTTOM": {
       "players": 2,
-      "mainLaneGames": 52,
+      "mainLaneGames": 48,
       "mainLaneNext": [
         {
           "champion": "Jhin",
           "games": 3,
-          "rate": 5.8
+          "rate": 6.2
         },
         {
           "champion": "Sivir",
           "games": 2,
-          "rate": 3.8
+          "rate": 4.2
         },
         {
           "champion": "Yunara",
-          "games": 2,
-          "rate": 3.8
+          "games": 1,
+          "rate": 2.1
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 10,
-          "picks": [
-            {
-              "champion": "KogMaw",
-              "games": 8,
-              "rate": 80.0
-            },
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Yorick",
-              "games": 1,
-              "rate": 10.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "KogMaw",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Naafiri",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "MID": {
           "games": 8,
           "picks": [
             {
@@ -162,29 +127,64 @@
               "rate": 75.0
             },
             {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 12.5
+            },
+            {
+              "champion": "Yorick",
+              "games": 1,
+              "rate": 12.5
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Naafiri",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "KogMaw",
+              "games": 7,
+              "rate": 77.8
+            },
+            {
+              "champion": "Jhin",
+              "games": 1,
+              "rate": 11.1
+            },
+            {
               "champion": "Smolder",
-              "games": 2,
-              "rate": 25.0
+              "games": 1,
+              "rate": 11.1
             }
           ]
         },
         "UTILITY": {
-          "games": 6,
+          "games": 13,
           "picks": [
             {
               "champion": "Bard",
-              "games": 4,
-              "rate": 66.7
+              "games": 11,
+              "rate": 84.6
             },
             {
               "champion": "Blitzcrank",
               "games": 1,
-              "rate": 16.7
+              "rate": 7.7
             },
             {
               "champion": "Leona",
               "games": 1,
-              "rate": 16.7
+              "rate": 7.7
             }
           ]
         }
@@ -196,8 +196,8 @@
       "mainLaneNext": [
         {
           "champion": "Ryze",
-          "games": 5,
-          "rate": 10.6
+          "games": 6,
+          "rate": 12.8
         },
         {
           "champion": "Kassadin",
@@ -246,11 +246,6 @@
         },
         {
           "champion": "Ezreal",
-          "games": 1,
-          "rate": 2.1
-        },
-        {
-          "champion": "Fizz",
           "games": 1,
           "rate": 2.1
         },

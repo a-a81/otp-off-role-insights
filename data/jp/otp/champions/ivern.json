@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ivern",
-  "updatedAt": "2026-11-28T20:57:57.931338+00:00",
+  "updatedAt": "2026-11-29T20:52:06.665535+00:00",
   "mainLane": "JUNGLE",
   "players": 4,
   "mainLaneGames": 125,
@@ -252,7 +252,7 @@
     },
     "UTILITY": {
       "players": 1,
-      "mainLaneGames": 35,
+      "mainLaneGames": 36,
       "mainLaneNext": [],
       "offLanes": {
         "TOP": {
@@ -279,17 +279,105 @@
           "picks": []
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
               "champion": "Mel",
               "games": 1,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 20,
+      "mainLaneNext": [
+        {
+          "champion": "Malphite",
+          "games": 2,
+          "rate": 10.0
+        },
+        {
+          "champion": "Teemo",
+          "games": 2,
+          "rate": 10.0
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 9,
+          "picks": [
+            {
+              "champion": "Ivern",
+              "games": 7,
+              "rate": 77.8
+            },
+            {
+              "champion": "Nunu",
+              "games": 2,
+              "rate": 22.2
+            }
+          ]
+        },
+        "MID": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Katarina",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Lissandra",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Mel",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "Ezreal",
+              "games": 2,
               "rate": 50.0
             },
             {
-              "champion": "Veigar",
+              "champion": "Caitlyn",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
+            },
+            {
+              "champion": "Varus",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Ashe",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Blitzcrank",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Yuumi",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         }

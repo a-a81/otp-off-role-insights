@@ -3,203 +3,63 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lux",
-  "updatedAt": "2026-11-28T19:41:49.435010+00:00",
-  "mainLane": "BOTTOM",
-  "players": 2,
-  "mainLaneGames": 41,
+  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
+  "mainLane": "UTILITY",
+  "players": 1,
+  "mainLaneGames": 28,
   "mainLaneNext": [
     {
-      "champion": "Mel",
-      "games": 5,
-      "rate": 12.2
+      "champion": "Lulu",
+      "games": 3,
+      "rate": 10.7
     },
     {
-      "champion": "Seraphine",
+      "champion": "Orianna",
       "games": 1,
-      "rate": 2.4
-    },
-    {
-      "champion": "Syndra",
-      "games": 1,
-      "rate": 2.4
+      "rate": 3.6
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 4,
-      "picks": [
-        {
-          "champion": "Zoe",
-          "games": 2,
-          "rate": 50.0
-        },
-        {
-          "champion": "Camille",
-          "games": 1,
-          "rate": 25.0
-        },
-        {
-          "champion": "Malphite",
-          "games": 1,
-          "rate": 25.0
-        }
-      ]
+      "games": 0,
+      "picks": []
     },
     "JUNGLE": {
-      "games": 1,
-      "picks": [
-        {
-          "champion": "Morgana",
-          "games": 1,
-          "rate": 100.0
-        }
-      ]
+      "games": 0,
+      "picks": []
     },
     "MID": {
       "games": 1,
       "picks": [
         {
-          "champion": "Zoe",
+          "champion": "Lux",
           "games": 1,
           "rate": 100.0
         }
       ]
     },
-    "UTILITY": {
-      "games": 31,
+    "BOTTOM": {
+      "games": 10,
       "picks": [
         {
-          "champion": "Seraphine",
-          "games": 13,
-          "rate": 41.9
-        },
-        {
-          "champion": "Sona",
-          "games": 11,
-          "rate": 35.5
-        },
-        {
           "champion": "Lux",
-          "games": 4,
-          "rate": 12.9
+          "games": 8,
+          "rate": 80.0
         },
         {
-          "champion": "Janna",
+          "champion": "Mel",
           "games": 1,
-          "rate": 3.2
+          "rate": 10.0
         },
         {
-          "champion": "Morgana",
+          "champion": "Ziggs",
           "games": 1,
-          "rate": 3.2
-        },
-        {
-          "champion": "Zoe",
-          "games": 1,
-          "rate": 3.2
+          "rate": 10.0
         }
       ]
     }
   },
   "byMainLane": {
-    "BOTTOM": {
-      "players": 2,
-      "mainLaneGames": 41,
-      "mainLaneNext": [
-        {
-          "champion": "Mel",
-          "games": 5,
-          "rate": 12.2
-        },
-        {
-          "champion": "Seraphine",
-          "games": 1,
-          "rate": 2.4
-        },
-        {
-          "champion": "Syndra",
-          "games": 1,
-          "rate": 2.4
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "Zoe",
-              "games": 2,
-              "rate": 50.0
-            },
-            {
-              "champion": "Camille",
-              "games": 1,
-              "rate": 25.0
-            },
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 25.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Morgana",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Zoe",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 31,
-          "picks": [
-            {
-              "champion": "Seraphine",
-              "games": 13,
-              "rate": 41.9
-            },
-            {
-              "champion": "Sona",
-              "games": 11,
-              "rate": 35.5
-            },
-            {
-              "champion": "Lux",
-              "games": 4,
-              "rate": 12.9
-            },
-            {
-              "champion": "Janna",
-              "games": 1,
-              "rate": 3.2
-            },
-            {
-              "champion": "Morgana",
-              "games": 1,
-              "rate": 3.2
-            },
-            {
-              "champion": "Zoe",
-              "games": 1,
-              "rate": 3.2
-            }
-          ]
-        }
-      }
-    },
     "UTILITY": {
       "players": 1,
       "mainLaneGames": 28,
@@ -251,6 +111,51 @@
               "champion": "Ziggs",
               "games": 1,
               "rate": 10.0
+            }
+          ]
+        }
+      }
+    },
+    "BOTTOM": {
+      "players": 1,
+      "mainLaneGames": 23,
+      "mainLaneNext": [],
+      "offLanes": {
+        "TOP": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 14,
+          "picks": [
+            {
+              "champion": "Seraphine",
+              "games": 11,
+              "rate": 78.6
+            },
+            {
+              "champion": "Lux",
+              "games": 3,
+              "rate": 21.4
             }
           ]
         }

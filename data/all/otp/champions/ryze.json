@@ -3,11 +3,16 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ryze",
-  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
+  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
   "mainLane": "MID",
   "players": 3,
-  "mainLaneGames": 81,
+  "mainLaneGames": 80,
   "mainLaneNext": [
+    {
+      "champion": "Ezreal",
+      "games": 5,
+      "rate": 6.2
+    },
     {
       "champion": "Galio",
       "games": 2,
@@ -24,7 +29,7 @@
       "rate": 2.5
     },
     {
-      "champion": "Ezreal",
+      "champion": "Kassadin",
       "games": 1,
       "rate": 1.2
     },
@@ -46,102 +51,97 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 20,
+      "games": 19,
       "picks": [
         {
           "champion": "Ryze",
-          "games": 8,
-          "rate": 40.0
+          "games": 9,
+          "rate": 47.4
         },
         {
           "champion": "DrMundo",
           "games": 4,
-          "rate": 20.0
+          "rate": 21.1
         },
         {
           "champion": "Vayne",
           "games": 2,
-          "rate": 10.0
+          "rate": 10.5
         },
         {
           "champion": "Galio",
           "games": 1,
-          "rate": 5.0
-        },
-        {
-          "champion": "Garen",
-          "games": 1,
-          "rate": 5.0
+          "rate": 5.3
         },
         {
           "champion": "Gnar",
           "games": 1,
-          "rate": 5.0
-        },
-        {
-          "champion": "Jax",
-          "games": 1,
-          "rate": 5.0
+          "rate": 5.3
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 5.0
+          "rate": 5.3
         },
         {
           "champion": "Trundle",
           "games": 1,
-          "rate": 5.0
+          "rate": 5.3
         }
       ]
     },
     "JUNGLE": {
-      "games": 10,
+      "games": 11,
       "picks": [
         {
           "champion": "Ivern",
           "games": 6,
-          "rate": 60.0
+          "rate": 54.5
         },
         {
           "champion": "MasterYi",
-          "games": 3,
-          "rate": 30.0
+          "games": 4,
+          "rate": 36.4
         },
         {
           "champion": "LeeSin",
           "games": 1,
-          "rate": 10.0
+          "rate": 9.1
         }
       ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 4,
       "picks": [
         {
-          "champion": "Ezreal",
-          "games": 1,
+          "champion": "Vayne",
+          "games": 2,
           "rate": 50.0
         },
         {
-          "champion": "Vayne",
+          "champion": "Brand",
           "games": 1,
-          "rate": 50.0
+          "rate": 25.0
+        },
+        {
+          "champion": "Ezreal",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     },
     "UTILITY": {
-      "games": 4,
+      "games": 3,
       "picks": [
         {
           "champion": "Camille",
-          "games": 3,
-          "rate": 75.0
+          "games": 2,
+          "rate": 66.7
         },
         {
           "champion": "Leona",
           "games": 1,
-          "rate": 25.0
+          "rate": 33.3
         }
       ]
     }
@@ -149,8 +149,13 @@
   "byMainLane": {
     "MID": {
       "players": 3,
-      "mainLaneGames": 81,
+      "mainLaneGames": 80,
       "mainLaneNext": [
+        {
+          "champion": "Ezreal",
+          "games": 5,
+          "rate": 6.2
+        },
         {
           "champion": "Galio",
           "games": 2,
@@ -167,7 +172,7 @@
           "rate": 2.5
         },
         {
-          "champion": "Ezreal",
+          "champion": "Kassadin",
           "games": 1,
           "rate": 1.2
         },
@@ -189,102 +194,97 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 20,
+          "games": 19,
           "picks": [
             {
               "champion": "Ryze",
-              "games": 8,
-              "rate": 40.0
+              "games": 9,
+              "rate": 47.4
             },
             {
               "champion": "DrMundo",
               "games": 4,
-              "rate": 20.0
+              "rate": 21.1
             },
             {
               "champion": "Vayne",
               "games": 2,
-              "rate": 10.0
+              "rate": 10.5
             },
             {
               "champion": "Galio",
               "games": 1,
-              "rate": 5.0
-            },
-            {
-              "champion": "Garen",
-              "games": 1,
-              "rate": 5.0
+              "rate": 5.3
             },
             {
               "champion": "Gnar",
               "games": 1,
-              "rate": 5.0
-            },
-            {
-              "champion": "Jax",
-              "games": 1,
-              "rate": 5.0
+              "rate": 5.3
             },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 5.0
+              "rate": 5.3
             },
             {
               "champion": "Trundle",
               "games": 1,
-              "rate": 5.0
+              "rate": 5.3
             }
           ]
         },
         "JUNGLE": {
-          "games": 10,
+          "games": 11,
           "picks": [
             {
               "champion": "Ivern",
               "games": 6,
-              "rate": 60.0
+              "rate": 54.5
             },
             {
               "champion": "MasterYi",
-              "games": 3,
-              "rate": 30.0
+              "games": 4,
+              "rate": 36.4
             },
             {
               "champion": "LeeSin",
               "games": 1,
-              "rate": 10.0
+              "rate": 9.1
             }
           ]
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 4,
           "picks": [
             {
-              "champion": "Ezreal",
-              "games": 1,
+              "champion": "Vayne",
+              "games": 2,
               "rate": 50.0
             },
             {
-              "champion": "Vayne",
+              "champion": "Brand",
               "games": 1,
-              "rate": 50.0
+              "rate": 25.0
+            },
+            {
+              "champion": "Ezreal",
+              "games": 1,
+              "rate": 25.0
             }
           ]
         },
         "UTILITY": {
-          "games": 4,
+          "games": 3,
           "picks": [
             {
               "champion": "Camille",
-              "games": 3,
-              "rate": 75.0
+              "games": 2,
+              "rate": 66.7
             },
             {
               "champion": "Leona",
               "games": 1,
-              "rate": 25.0
+              "rate": 33.3
             }
           ]
         }

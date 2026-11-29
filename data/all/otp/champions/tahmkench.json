@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "TahmKench",
-  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
+  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
   "mainLane": "UTILITY",
   "players": 4,
   "mainLaneGames": 147,
@@ -202,12 +202,12 @@
     },
     "TOP": {
       "players": 2,
-      "mainLaneGames": 71,
+      "mainLaneGames": 73,
       "mainLaneNext": [
         {
           "champion": "Malphite",
           "games": 2,
-          "rate": 2.8
+          "rate": 2.7
         },
         {
           "champion": "Garen",
@@ -215,7 +215,17 @@
           "rate": 1.4
         },
         {
+          "champion": "Gnar",
+          "games": 1,
+          "rate": 1.4
+        },
+        {
           "champion": "Kennen",
+          "games": 1,
+          "rate": 1.4
+        },
+        {
+          "champion": "Urgot",
           "games": 1,
           "rate": 1.4
         },
@@ -227,14 +237,8 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Chogath",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         },
         "MID": {
           "games": 1,
@@ -247,11 +251,11 @@
           ]
         },
         "BOTTOM": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "TahmKench",
-              "games": 3,
+              "games": 2,
               "rate": 100.0
             }
           ]

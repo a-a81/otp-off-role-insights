@@ -3,70 +3,85 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ornn",
-  "updatedAt": "2026-11-28T21:44:11.476008+00:00",
+  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
   "mainLane": "TOP",
-  "players": 3,
-  "mainLaneGames": 91,
+  "players": 4,
+  "mainLaneGames": 115,
   "mainLaneNext": [
     {
       "champion": "Sion",
       "games": 4,
-      "rate": 4.4
+      "rate": 3.5
     },
     {
       "champion": "Malphite",
+      "games": 3,
+      "rate": 2.6
+    },
+    {
+      "champion": "Gnar",
       "games": 2,
-      "rate": 2.2
+      "rate": 1.7
     },
     {
       "champion": "Poppy",
       "games": 2,
-      "rate": 2.2
+      "rate": 1.7
     },
     {
       "champion": "Anivia",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.9
     },
     {
       "champion": "Garen",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.9
     },
     {
-      "champion": "Gnar",
+      "champion": "Mordekaiser",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.9
+    },
+    {
+      "champion": "Renekton",
+      "games": 1,
+      "rate": 0.9
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 18,
+      "games": 19,
       "picks": [
         {
           "champion": "Chogath",
           "games": 9,
-          "rate": 50.0
+          "rate": 47.4
         },
         {
           "champion": "Nunu",
           "games": 6,
-          "rate": 33.3
+          "rate": 31.6
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 1,
+          "rate": 5.3
         },
         {
           "champion": "Jayce",
           "games": 1,
-          "rate": 5.6
+          "rate": 5.3
         },
         {
           "champion": "Nocturne",
           "games": 1,
-          "rate": 5.6
+          "rate": 5.3
         },
         {
           "champion": "Poppy",
           "games": 1,
-          "rate": 5.6
+          "rate": 5.3
         }
       ]
     },
@@ -96,95 +111,140 @@
       ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 15,
       "picks": [
+        {
+          "champion": "Jhin",
+          "games": 4,
+          "rate": 26.7
+        },
+        {
+          "champion": "Xayah",
+          "games": 4,
+          "rate": 26.7
+        },
+        {
+          "champion": "Corki",
+          "games": 2,
+          "rate": 13.3
+        },
+        {
+          "champion": "Ezreal",
+          "games": 2,
+          "rate": 13.3
+        },
         {
           "champion": "Swain",
           "games": 2,
-          "rate": 100.0
+          "rate": 13.3
+        },
+        {
+          "champion": "Sivir",
+          "games": 1,
+          "rate": 6.7
         }
       ]
     },
     "UTILITY": {
-      "games": 2,
+      "games": 3,
       "picks": [
+        {
+          "champion": "Blitzcrank",
+          "games": 1,
+          "rate": 33.3
+        },
         {
           "champion": "Leona",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 3,
-      "mainLaneGames": 91,
+      "players": 4,
+      "mainLaneGames": 115,
       "mainLaneNext": [
         {
           "champion": "Sion",
           "games": 4,
-          "rate": 4.4
+          "rate": 3.5
         },
         {
           "champion": "Malphite",
+          "games": 3,
+          "rate": 2.6
+        },
+        {
+          "champion": "Gnar",
           "games": 2,
-          "rate": 2.2
+          "rate": 1.7
         },
         {
           "champion": "Poppy",
           "games": 2,
-          "rate": 2.2
+          "rate": 1.7
         },
         {
           "champion": "Anivia",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.9
         },
         {
           "champion": "Garen",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.9
         },
         {
-          "champion": "Gnar",
+          "champion": "Mordekaiser",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.9
+        },
+        {
+          "champion": "Renekton",
+          "games": 1,
+          "rate": 0.9
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 18,
+          "games": 19,
           "picks": [
             {
               "champion": "Chogath",
               "games": 9,
-              "rate": 50.0
+              "rate": 47.4
             },
             {
               "champion": "Nunu",
               "games": 6,
-              "rate": 33.3
+              "rate": 31.6
+            },
+            {
+              "champion": "JarvanIV",
+              "games": 1,
+              "rate": 5.3
             },
             {
               "champion": "Jayce",
               "games": 1,
-              "rate": 5.6
+              "rate": 5.3
             },
             {
               "champion": "Nocturne",
               "games": 1,
-              "rate": 5.6
+              "rate": 5.3
             },
             {
               "champion": "Poppy",
               "games": 1,
-              "rate": 5.6
+              "rate": 5.3
             }
           ]
         },
@@ -214,27 +274,57 @@
           ]
         },
         "BOTTOM": {
-          "games": 2,
+          "games": 15,
           "picks": [
+            {
+              "champion": "Jhin",
+              "games": 4,
+              "rate": 26.7
+            },
+            {
+              "champion": "Xayah",
+              "games": 4,
+              "rate": 26.7
+            },
+            {
+              "champion": "Corki",
+              "games": 2,
+              "rate": 13.3
+            },
+            {
+              "champion": "Ezreal",
+              "games": 2,
+              "rate": 13.3
+            },
             {
               "champion": "Swain",
               "games": 2,
-              "rate": 100.0
+              "rate": 13.3
+            },
+            {
+              "champion": "Sivir",
+              "games": 1,
+              "rate": 6.7
             }
           ]
         },
         "UTILITY": {
-          "games": 2,
+          "games": 3,
           "picks": [
+            {
+              "champion": "Blitzcrank",
+              "games": 1,
+              "rate": 33.3
+            },
             {
               "champion": "Leona",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             },
             {
               "champion": "Xerath",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             }
           ]
         }

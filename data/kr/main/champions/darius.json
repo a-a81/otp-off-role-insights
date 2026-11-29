@@ -3,45 +3,55 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Darius",
-  "updatedAt": "2026-11-28T21:44:08.251847+00:00",
+  "updatedAt": "2026-11-29T21:30:25.629257+00:00",
   "mainLane": "TOP",
-  "players": 2,
-  "mainLaneGames": 63,
+  "players": 3,
+  "mainLaneGames": 83,
   "mainLaneNext": [
     {
       "champion": "DrMundo",
       "games": 3,
-      "rate": 4.8
+      "rate": 3.6
+    },
+    {
+      "champion": "Chogath",
+      "games": 1,
+      "rate": 1.2
     },
     {
       "champion": "Jax",
       "games": 1,
-      "rate": 1.6
+      "rate": 1.2
+    },
+    {
+      "champion": "Pantheon",
+      "games": 1,
+      "rate": 1.2
     },
     {
       "champion": "Renekton",
       "games": 1,
-      "rate": 1.6
+      "rate": 1.2
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 9,
+      "games": 27,
       "picks": [
         {
           "champion": "Darius",
-          "games": 7,
-          "rate": 77.8
+          "games": 25,
+          "rate": 92.6
         },
         {
           "champion": "JarvanIV",
           "games": 1,
-          "rate": 11.1
+          "rate": 3.7
         },
         {
           "champion": "MonkeyKing",
           "games": 1,
-          "rate": 11.1
+          "rate": 3.7
         }
       ]
     },
@@ -56,65 +66,85 @@
       ]
     },
     "BOTTOM": {
-      "games": 1,
+      "games": 2,
       "picks": [
+        {
+          "champion": "Sion",
+          "games": 1,
+          "rate": 50.0
+        },
         {
           "champion": "Viktor",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
         }
       ]
     },
     "UTILITY": {
-      "games": 3,
+      "games": 4,
       "picks": [
         {
           "champion": "Blitzcrank",
           "games": 3,
-          "rate": 100.0
+          "rate": 75.0
+        },
+        {
+          "champion": "Nautilus",
+          "games": 1,
+          "rate": 25.0
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 2,
-      "mainLaneGames": 63,
+      "players": 3,
+      "mainLaneGames": 83,
       "mainLaneNext": [
         {
           "champion": "DrMundo",
           "games": 3,
-          "rate": 4.8
+          "rate": 3.6
+        },
+        {
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 1.2
         },
         {
           "champion": "Jax",
           "games": 1,
-          "rate": 1.6
+          "rate": 1.2
+        },
+        {
+          "champion": "Pantheon",
+          "games": 1,
+          "rate": 1.2
         },
         {
           "champion": "Renekton",
           "games": 1,
-          "rate": 1.6
+          "rate": 1.2
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 9,
+          "games": 27,
           "picks": [
             {
               "champion": "Darius",
-              "games": 7,
-              "rate": 77.8
+              "games": 25,
+              "rate": 92.6
             },
             {
               "champion": "JarvanIV",
               "games": 1,
-              "rate": 11.1
+              "rate": 3.7
             },
             {
               "champion": "MonkeyKing",
               "games": 1,
-              "rate": 11.1
+              "rate": 3.7
             }
           ]
         },
@@ -129,22 +159,32 @@
           ]
         },
         "BOTTOM": {
-          "games": 1,
+          "games": 2,
           "picks": [
+            {
+              "champion": "Sion",
+              "games": 1,
+              "rate": 50.0
+            },
             {
               "champion": "Viktor",
               "games": 1,
-              "rate": 100.0
+              "rate": 50.0
             }
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 4,
           "picks": [
             {
               "champion": "Blitzcrank",
               "games": 3,
-              "rate": 100.0
+              "rate": 75.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 25.0
             }
           ]
         }
