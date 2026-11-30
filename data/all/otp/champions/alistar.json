@@ -3,10 +3,10 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Alistar",
-  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
+  "updatedAt": "2026-11-30T21:26:12.257797+00:00",
   "mainLane": "UTILITY",
   "players": 4,
-  "mainLaneGames": 145,
+  "mainLaneGames": 146,
   "mainLaneNext": [
     {
       "champion": "Nautilus",
@@ -16,22 +16,12 @@
     {
       "champion": "Karma",
       "games": 4,
-      "rate": 2.8
+      "rate": 2.7
     },
     {
       "champion": "Rakan",
       "games": 4,
-      "rate": 2.8
-    },
-    {
-      "champion": "Fizz",
-      "games": 1,
-      "rate": 0.7
-    },
-    {
-      "champion": "Galio",
-      "games": 1,
-      "rate": 0.7
+      "rate": 2.7
     },
     {
       "champion": "Leona",
@@ -40,6 +30,11 @@
     },
     {
       "champion": "Morgana",
+      "games": 1,
+      "rate": 0.7
+    },
+    {
+      "champion": "Poppy",
       "games": 1,
       "rate": 0.7
     },
@@ -66,8 +61,14 @@
       ]
     },
     "JUNGLE": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Amumu",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "MID": {
       "games": 1,
@@ -80,27 +81,27 @@
       ]
     },
     "BOTTOM": {
-      "games": 8,
+      "games": 6,
       "picks": [
-        {
-          "champion": "Ziggs",
-          "games": 3,
-          "rate": 37.5
-        },
         {
           "champion": "Kaisa",
           "games": 2,
-          "rate": 25.0
+          "rate": 33.3
         },
         {
           "champion": "Senna",
           "games": 2,
-          "rate": 25.0
+          "rate": 33.3
         },
         {
           "champion": "Ashe",
           "games": 1,
-          "rate": 12.5
+          "rate": 16.7
+        },
+        {
+          "champion": "Ziggs",
+          "games": 1,
+          "rate": 16.7
         }
       ]
     }
@@ -108,7 +109,7 @@
   "byMainLane": {
     "UTILITY": {
       "players": 4,
-      "mainLaneGames": 145,
+      "mainLaneGames": 146,
       "mainLaneNext": [
         {
           "champion": "Nautilus",
@@ -118,22 +119,12 @@
         {
           "champion": "Karma",
           "games": 4,
-          "rate": 2.8
+          "rate": 2.7
         },
         {
           "champion": "Rakan",
           "games": 4,
-          "rate": 2.8
-        },
-        {
-          "champion": "Fizz",
-          "games": 1,
-          "rate": 0.7
-        },
-        {
-          "champion": "Galio",
-          "games": 1,
-          "rate": 0.7
+          "rate": 2.7
         },
         {
           "champion": "Leona",
@@ -142,6 +133,11 @@
         },
         {
           "champion": "Morgana",
+          "games": 1,
+          "rate": 0.7
+        },
+        {
+          "champion": "Poppy",
           "games": 1,
           "rate": 0.7
         },
@@ -168,8 +164,14 @@
           ]
         },
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Amumu",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "MID": {
           "games": 1,
@@ -182,27 +184,27 @@
           ]
         },
         "BOTTOM": {
-          "games": 8,
+          "games": 6,
           "picks": [
-            {
-              "champion": "Ziggs",
-              "games": 3,
-              "rate": 37.5
-            },
             {
               "champion": "Kaisa",
               "games": 2,
-              "rate": 25.0
+              "rate": 33.3
             },
             {
               "champion": "Senna",
               "games": 2,
-              "rate": 25.0
+              "rate": 33.3
             },
             {
               "champion": "Ashe",
               "games": 1,
-              "rate": 12.5
+              "rate": 16.7
+            },
+            {
+              "champion": "Ziggs",
+              "games": 1,
+              "rate": 16.7
             }
           ]
         }

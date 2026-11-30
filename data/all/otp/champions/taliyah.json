@@ -3,133 +3,391 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Taliyah",
-  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
-  "mainLane": "JUNGLE",
-  "players": 6,
-  "mainLaneGames": 204,
+  "updatedAt": "2026-11-30T21:26:12.257797+00:00",
+  "mainLane": "MID",
+  "players": 8,
+  "mainLaneGames": 207,
   "mainLaneNext": [
     {
-      "champion": "Kayn",
+      "champion": "Ekko",
       "games": 5,
-      "rate": 2.5
+      "rate": 2.4
     },
     {
-      "champion": "Naafiri",
-      "games": 4,
-      "rate": 2.0
-    },
-    {
-      "champion": "Graves",
+      "champion": "Akali",
       "games": 3,
-      "rate": 1.5
+      "rate": 1.4
     },
     {
-      "champion": "Elise",
+      "champion": "Galio",
+      "games": 3,
+      "rate": 1.4
+    },
+    {
+      "champion": "Orianna",
+      "games": 3,
+      "rate": 1.4
+    },
+    {
+      "champion": "Yasuo",
+      "games": 3,
+      "rate": 1.4
+    },
+    {
+      "champion": "Ryze",
+      "games": 2,
+      "rate": 1.0
+    },
+    {
+      "champion": "Ahri",
       "games": 1,
       "rate": 0.5
     },
     {
-      "champion": "JarvanIV",
+      "champion": "Syndra",
       "games": 1,
       "rate": 0.5
     },
     {
-      "champion": "Locke",
+      "champion": "Veigar",
       "games": 1,
       "rate": 0.5
     },
     {
-      "champion": "XinZhao",
+      "champion": "Vex",
       "games": 1,
       "rate": 0.5
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 2,
+      "games": 15,
       "picks": [
         {
           "champion": "Taliyah",
+          "games": 6,
+          "rate": 40.0
+        },
+        {
+          "champion": "Ahri",
           "games": 2,
-          "rate": 100.0
-        }
-      ]
-    },
-    "MID": {
-      "games": 23,
-      "picks": [
+          "rate": 13.3
+        },
         {
-          "champion": "Taliyah",
-          "games": 21,
-          "rate": 91.3
+          "champion": "Akali",
+          "games": 2,
+          "rate": 13.3
         },
         {
           "champion": "Aurora",
           "games": 1,
-          "rate": 4.3
+          "rate": 6.7
         },
         {
-          "champion": "Ekko",
+          "champion": "Camille",
           "games": 1,
-          "rate": 4.3
+          "rate": 6.7
+        },
+        {
+          "champion": "Heimerdinger",
+          "games": 1,
+          "rate": 6.7
+        },
+        {
+          "champion": "Pantheon",
+          "games": 1,
+          "rate": 6.7
+        },
+        {
+          "champion": "Yone",
+          "games": 1,
+          "rate": 6.7
+        }
+      ]
+    },
+    "JUNGLE": {
+      "games": 38,
+      "picks": [
+        {
+          "champion": "Taliyah",
+          "games": 31,
+          "rate": 81.6
+        },
+        {
+          "champion": "Vi",
+          "games": 3,
+          "rate": 7.9
+        },
+        {
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 2.6
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 1,
+          "rate": 2.6
+        },
+        {
+          "champion": "Jax",
+          "games": 1,
+          "rate": 2.6
+        },
+        {
+          "champion": "Quinn",
+          "games": 1,
+          "rate": 2.6
         }
       ]
     },
     "BOTTOM": {
-      "games": 2,
+      "games": 33,
       "picks": [
         {
           "champion": "Taliyah",
+          "games": 30,
+          "rate": 90.9
+        },
+        {
+          "champion": "Draven",
           "games": 2,
-          "rate": 100.0
+          "rate": 6.1
+        },
+        {
+          "champion": "Veigar",
+          "games": 1,
+          "rate": 3.0
         }
       ]
     },
     "UTILITY": {
-      "games": 7,
+      "games": 23,
       "picks": [
         {
-          "champion": "Bard",
-          "games": 2,
-          "rate": 28.6
+          "champion": "Taliyah",
+          "games": 10,
+          "rate": 43.5
+        },
+        {
+          "champion": "Rell",
+          "games": 7,
+          "rate": 30.4
+        },
+        {
+          "champion": "Sona",
+          "games": 4,
+          "rate": 17.4
         },
         {
           "champion": "Alistar",
           "games": 1,
-          "rate": 14.3
+          "rate": 4.3
         },
         {
-          "champion": "Elise",
+          "champion": "Braum",
           "games": 1,
-          "rate": 14.3
-        },
-        {
-          "champion": "Nautilus",
-          "games": 1,
-          "rate": 14.3
-        },
-        {
-          "champion": "Rell",
-          "games": 1,
-          "rate": 14.3
-        },
-        {
-          "champion": "Taliyah",
-          "games": 1,
-          "rate": 14.3
+          "rate": 4.3
         }
       ]
     }
   },
   "byMainLane": {
+    "MID": {
+      "players": 8,
+      "mainLaneGames": 207,
+      "mainLaneNext": [
+        {
+          "champion": "Ekko",
+          "games": 5,
+          "rate": 2.4
+        },
+        {
+          "champion": "Akali",
+          "games": 3,
+          "rate": 1.4
+        },
+        {
+          "champion": "Galio",
+          "games": 3,
+          "rate": 1.4
+        },
+        {
+          "champion": "Orianna",
+          "games": 3,
+          "rate": 1.4
+        },
+        {
+          "champion": "Yasuo",
+          "games": 3,
+          "rate": 1.4
+        },
+        {
+          "champion": "Ryze",
+          "games": 2,
+          "rate": 1.0
+        },
+        {
+          "champion": "Ahri",
+          "games": 1,
+          "rate": 0.5
+        },
+        {
+          "champion": "Syndra",
+          "games": 1,
+          "rate": 0.5
+        },
+        {
+          "champion": "Veigar",
+          "games": 1,
+          "rate": 0.5
+        },
+        {
+          "champion": "Vex",
+          "games": 1,
+          "rate": 0.5
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 15,
+          "picks": [
+            {
+              "champion": "Taliyah",
+              "games": 6,
+              "rate": 40.0
+            },
+            {
+              "champion": "Ahri",
+              "games": 2,
+              "rate": 13.3
+            },
+            {
+              "champion": "Akali",
+              "games": 2,
+              "rate": 13.3
+            },
+            {
+              "champion": "Aurora",
+              "games": 1,
+              "rate": 6.7
+            },
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 6.7
+            },
+            {
+              "champion": "Heimerdinger",
+              "games": 1,
+              "rate": 6.7
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 6.7
+            },
+            {
+              "champion": "Yone",
+              "games": 1,
+              "rate": 6.7
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 38,
+          "picks": [
+            {
+              "champion": "Taliyah",
+              "games": 31,
+              "rate": 81.6
+            },
+            {
+              "champion": "Vi",
+              "games": 3,
+              "rate": 7.9
+            },
+            {
+              "champion": "Chogath",
+              "games": 1,
+              "rate": 2.6
+            },
+            {
+              "champion": "JarvanIV",
+              "games": 1,
+              "rate": 2.6
+            },
+            {
+              "champion": "Jax",
+              "games": 1,
+              "rate": 2.6
+            },
+            {
+              "champion": "Quinn",
+              "games": 1,
+              "rate": 2.6
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 33,
+          "picks": [
+            {
+              "champion": "Taliyah",
+              "games": 30,
+              "rate": 90.9
+            },
+            {
+              "champion": "Draven",
+              "games": 2,
+              "rate": 6.1
+            },
+            {
+              "champion": "Veigar",
+              "games": 1,
+              "rate": 3.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 23,
+          "picks": [
+            {
+              "champion": "Taliyah",
+              "games": 10,
+              "rate": 43.5
+            },
+            {
+              "champion": "Rell",
+              "games": 7,
+              "rate": 30.4
+            },
+            {
+              "champion": "Sona",
+              "games": 4,
+              "rate": 17.4
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 4.3
+            },
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 4.3
+            }
+          ]
+        }
+      }
+    },
     "JUNGLE": {
       "players": 6,
-      "mainLaneGames": 204,
+      "mainLaneGames": 205,
       "mainLaneNext": [
         {
           "champion": "Kayn",
           "games": 5,
-          "rate": 2.5
+          "rate": 2.4
         },
         {
           "champion": "Naafiri",
@@ -140,6 +398,11 @@
           "champion": "Graves",
           "games": 3,
           "rate": 1.5
+        },
+        {
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 0.5
         },
         {
           "champion": "Elise",
@@ -204,190 +467,32 @@
           ]
         },
         "UTILITY": {
-          "games": 7,
+          "games": 6,
           "picks": [
             {
               "champion": "Bard",
               "games": 2,
-              "rate": 28.6
+              "rate": 33.3
             },
             {
               "champion": "Alistar",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             },
             {
               "champion": "Elise",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             },
             {
               "champion": "Nautilus",
               "games": 1,
-              "rate": 14.3
+              "rate": 16.7
             },
             {
               "champion": "Rell",
               "games": 1,
-              "rate": 14.3
-            },
-            {
-              "champion": "Taliyah",
-              "games": 1,
-              "rate": 14.3
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 6,
-      "mainLaneGames": 150,
-      "mainLaneNext": [
-        {
-          "champion": "Akali",
-          "games": 3,
-          "rate": 2.0
-        },
-        {
-          "champion": "Orianna",
-          "games": 3,
-          "rate": 2.0
-        },
-        {
-          "champion": "Yasuo",
-          "games": 3,
-          "rate": 2.0
-        },
-        {
-          "champion": "Galio",
-          "games": 2,
-          "rate": 1.3
-        },
-        {
-          "champion": "Ryze",
-          "games": 2,
-          "rate": 1.3
-        },
-        {
-          "champion": "Ahri",
-          "games": 1,
-          "rate": 0.7
-        },
-        {
-          "champion": "Aurora",
-          "games": 1,
-          "rate": 0.7
-        },
-        {
-          "champion": "Hwei",
-          "games": 1,
-          "rate": 0.7
-        },
-        {
-          "champion": "Vex",
-          "games": 1,
-          "rate": 0.7
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 11,
-          "picks": [
-            {
-              "champion": "Taliyah",
-              "games": 5,
-              "rate": 45.5
-            },
-            {
-              "champion": "Akali",
-              "games": 2,
-              "rate": 18.2
-            },
-            {
-              "champion": "Ahri",
-              "games": 1,
-              "rate": 9.1
-            },
-            {
-              "champion": "Heimerdinger",
-              "games": 1,
-              "rate": 9.1
-            },
-            {
-              "champion": "Pantheon",
-              "games": 1,
-              "rate": 9.1
-            },
-            {
-              "champion": "Yone",
-              "games": 1,
-              "rate": 9.1
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 36,
-          "picks": [
-            {
-              "champion": "Taliyah",
-              "games": 31,
-              "rate": 86.1
-            },
-            {
-              "champion": "Chogath",
-              "games": 1,
-              "rate": 2.8
-            },
-            {
-              "champion": "JarvanIV",
-              "games": 1,
-              "rate": 2.8
-            },
-            {
-              "champion": "Jax",
-              "games": 1,
-              "rate": 2.8
-            },
-            {
-              "champion": "Quinn",
-              "games": 1,
-              "rate": 2.8
-            },
-            {
-              "champion": "Vi",
-              "games": 1,
-              "rate": 2.8
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 23,
-          "picks": [
-            {
-              "champion": "Taliyah",
-              "games": 23,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 16,
-          "picks": [
-            {
-              "champion": "Taliyah",
-              "games": 8,
-              "rate": 50.0
-            },
-            {
-              "champion": "Rell",
-              "games": 7,
-              "rate": 43.8
-            },
-            {
-              "champion": "Braum",
-              "games": 1,
-              "rate": 6.2
+              "rate": 16.7
             }
           ]
         }
@@ -395,21 +500,21 @@
     },
     "UTILITY": {
       "players": 2,
-      "mainLaneGames": 63,
+      "mainLaneGames": 61,
       "mainLaneNext": [
         {
           "champion": "Sylas",
-          "games": 1,
-          "rate": 1.6
+          "games": 2,
+          "rate": 3.3
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "Taliyah",
-              "games": 4,
+              "games": 5,
               "rate": 100.0
             }
           ]
@@ -449,7 +554,13 @@
     "BOTTOM": {
       "players": 1,
       "mainLaneGames": 31,
-      "mainLaneNext": [],
+      "mainLaneNext": [
+        {
+          "champion": "Corki",
+          "games": 1,
+          "rate": 3.2
+        }
+      ],
       "offLanes": {
         "TOP": {
           "games": 1,
@@ -462,42 +573,37 @@
           ]
         },
         "JUNGLE": {
-          "games": 1,
+          "games": 2,
           "picks": [
             {
               "champion": "Taliyah",
-              "games": 1,
+              "games": 2,
               "rate": 100.0
             }
           ]
         },
         "MID": {
-          "games": 3,
+          "games": 2,
           "picks": [
             {
               "champion": "Taliyah",
-              "games": 3,
+              "games": 2,
               "rate": 100.0
             }
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 4,
           "picks": [
             {
-              "champion": "Neeko",
-              "games": 1,
-              "rate": 33.3
+              "champion": "Alistar",
+              "games": 2,
+              "rate": 50.0
             },
             {
               "champion": "Seraphine",
-              "games": 1,
-              "rate": 33.3
-            },
-            {
-              "champion": "Vex",
-              "games": 1,
-              "rate": 33.3
+              "games": 2,
+              "rate": 50.0
             }
           ]
         }

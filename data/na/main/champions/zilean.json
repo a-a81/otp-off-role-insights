@@ -3,55 +3,80 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zilean",
-  "updatedAt": "2026-11-29T19:44:37.312891+00:00",
+  "updatedAt": "2026-11-30T19:41:06.180234+00:00",
   "mainLane": "UTILITY",
-  "players": 3,
-  "mainLaneGames": 94,
+  "players": 4,
+  "mainLaneGames": 131,
   "mainLaneNext": [
+    {
+      "champion": "Nautilus",
+      "games": 10,
+      "rate": 7.6
+    },
+    {
+      "champion": "Bard",
+      "games": 8,
+      "rate": 6.1
+    },
     {
       "champion": "Rell",
       "games": 7,
-      "rate": 7.4
+      "rate": 5.3
     },
     {
-      "champion": "Nautilus",
+      "champion": "Leona",
       "games": 3,
-      "rate": 3.2
+      "rate": 2.3
     },
     {
       "champion": "Braum",
-      "games": 1,
-      "rate": 1.1
+      "games": 2,
+      "rate": 1.5
     },
     {
       "champion": "Heimerdinger",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.8
     },
     {
-      "champion": "Leona",
+      "champion": "Lulu",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.8
     },
     {
       "champion": "Poppy",
       "games": 1,
-      "rate": 1.1
+      "rate": 0.8
+    },
+    {
+      "champion": "Senna",
+      "games": 1,
+      "rate": 0.8
+    },
+    {
+      "champion": "Taric",
+      "games": 1,
+      "rate": 0.8
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 10,
+      "games": 11,
       "picks": [
         {
           "champion": "Heimerdinger",
           "games": 9,
-          "rate": 90.0
+          "rate": 81.8
+        },
+        {
+          "champion": "Kayle",
+          "games": 1,
+          "rate": 9.1
         },
         {
           "champion": "Zilean",
           "games": 1,
-          "rate": 10.0
+          "rate": 9.1
         }
       ]
     },
@@ -71,80 +96,115 @@
       ]
     },
     "MID": {
-      "games": 4,
+      "games": 5,
       "picks": [
         {
           "champion": "Zilean",
           "games": 4,
-          "rate": 100.0
+          "rate": 80.0
+        },
+        {
+          "champion": "Swain",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 10,
+      "games": 11,
       "picks": [
         {
           "champion": "Heimerdinger",
           "games": 8,
-          "rate": 80.0
+          "rate": 72.7
         },
         {
           "champion": "Zilean",
           "games": 2,
-          "rate": 20.0
+          "rate": 18.2
+        },
+        {
+          "champion": "Ziggs",
+          "games": 1,
+          "rate": 9.1
         }
       ]
     }
   },
   "byMainLane": {
     "UTILITY": {
-      "players": 3,
-      "mainLaneGames": 94,
+      "players": 4,
+      "mainLaneGames": 131,
       "mainLaneNext": [
+        {
+          "champion": "Nautilus",
+          "games": 10,
+          "rate": 7.6
+        },
+        {
+          "champion": "Bard",
+          "games": 8,
+          "rate": 6.1
+        },
         {
           "champion": "Rell",
           "games": 7,
-          "rate": 7.4
+          "rate": 5.3
         },
         {
-          "champion": "Nautilus",
+          "champion": "Leona",
           "games": 3,
-          "rate": 3.2
+          "rate": 2.3
         },
         {
           "champion": "Braum",
-          "games": 1,
-          "rate": 1.1
+          "games": 2,
+          "rate": 1.5
         },
         {
           "champion": "Heimerdinger",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.8
         },
         {
-          "champion": "Leona",
+          "champion": "Lulu",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.8
         },
         {
           "champion": "Poppy",
           "games": 1,
-          "rate": 1.1
+          "rate": 0.8
+        },
+        {
+          "champion": "Senna",
+          "games": 1,
+          "rate": 0.8
+        },
+        {
+          "champion": "Taric",
+          "games": 1,
+          "rate": 0.8
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 10,
+          "games": 11,
           "picks": [
             {
               "champion": "Heimerdinger",
               "games": 9,
-              "rate": 90.0
+              "rate": 81.8
+            },
+            {
+              "champion": "Kayle",
+              "games": 1,
+              "rate": 9.1
             },
             {
               "champion": "Zilean",
               "games": 1,
-              "rate": 10.0
+              "rate": 9.1
             }
           ]
         },
@@ -164,27 +224,37 @@
           ]
         },
         "MID": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "Zilean",
               "games": 4,
-              "rate": 100.0
+              "rate": 80.0
+            },
+            {
+              "champion": "Swain",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 10,
+          "games": 11,
           "picks": [
             {
               "champion": "Heimerdinger",
               "games": 8,
-              "rate": 80.0
+              "rate": 72.7
             },
             {
               "champion": "Zilean",
               "games": 2,
-              "rate": 20.0
+              "rate": 18.2
+            },
+            {
+              "champion": "Ziggs",
+              "games": 1,
+              "rate": 9.1
             }
           ]
         }

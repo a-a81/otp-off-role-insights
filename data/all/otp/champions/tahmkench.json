@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "TahmKench",
-  "updatedAt": "2026-11-29T21:30:29.056982+00:00",
+  "updatedAt": "2026-11-30T21:26:12.257797+00:00",
   "mainLane": "UTILITY",
   "players": 4,
   "mainLaneGames": 147,
@@ -202,7 +202,7 @@
     },
     "TOP": {
       "players": 2,
-      "mainLaneGames": 73,
+      "mainLaneGames": 74,
       "mainLaneNext": [
         {
           "champion": "Malphite",
@@ -237,8 +237,14 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Chogath",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "MID": {
           "games": 1,
@@ -261,38 +267,68 @@
           ]
         },
         "UTILITY": {
-          "games": 4,
+          "games": 2,
           "picks": [
-            {
-              "champion": "TahmKench",
-              "games": 3,
-              "rate": 75.0
-            },
             {
               "champion": "Sett",
               "games": 1,
-              "rate": 25.0
+              "rate": 50.0
+            },
+            {
+              "champion": "TahmKench",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         }
       }
     },
     "BOTTOM": {
-      "players": 1,
-      "mainLaneGames": 23,
+      "players": 2,
+      "mainLaneGames": 49,
       "mainLaneNext": [
+        {
+          "champion": "Seraphine",
+          "games": 3,
+          "rate": 6.1
+        },
+        {
+          "champion": "Malzahar",
+          "games": 1,
+          "rate": 2.0
+        },
         {
           "champion": "Syndra",
           "games": 1,
-          "rate": 4.3
+          "rate": 2.0
         }
       ],
       "offLanes": {
         "TOP": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "TahmKench",
+              "games": 4,
+              "rate": 66.7
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 16.7
+            },
+            {
+              "champion": "Teemo",
+              "games": 1,
+              "rate": 16.7
+            }
+          ]
+        },
+        "JUNGLE": {
           "games": 2,
           "picks": [
             {
-              "champion": "Malphite",
+              "champion": "Ivern",
               "games": 1,
               "rate": 50.0
             },
@@ -300,16 +336,6 @@
               "champion": "Teemo",
               "games": 1,
               "rate": 50.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Teemo",
-              "games": 1,
-              "rate": 100.0
             }
           ]
         },
@@ -349,17 +375,32 @@
           ]
         },
         "UTILITY": {
-          "games": 2,
+          "games": 11,
           "picks": [
             {
-              "champion": "Senna",
-              "games": 1,
-              "rate": 50.0
+              "champion": "JarvanIV",
+              "games": 5,
+              "rate": 45.5
             },
             {
               "champion": "TahmKench",
+              "games": 3,
+              "rate": 27.3
+            },
+            {
+              "champion": "Blitzcrank",
               "games": 1,
-              "rate": 50.0
+              "rate": 9.1
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 9.1
+            },
+            {
+              "champion": "Senna",
+              "games": 1,
+              "rate": 9.1
             }
           ]
         }

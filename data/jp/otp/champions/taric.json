@@ -3,45 +3,45 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Taric",
-  "updatedAt": "2026-11-29T20:52:06.665535+00:00",
+  "updatedAt": "2026-11-30T20:44:30.851525+00:00",
   "mainLane": "UTILITY",
-  "players": 4,
-  "mainLaneGames": 155,
+  "players": 5,
+  "mainLaneGames": 176,
   "mainLaneNext": [
     {
       "champion": "Thresh",
       "games": 5,
-      "rate": 3.2
+      "rate": 2.8
+    },
+    {
+      "champion": "Soraka",
+      "games": 4,
+      "rate": 2.3
     },
     {
       "champion": "Leona",
       "games": 3,
-      "rate": 1.9
-    },
-    {
-      "champion": "Soraka",
-      "games": 3,
-      "rate": 1.9
+      "rate": 1.7
     },
     {
       "champion": "Karma",
       "games": 2,
-      "rate": 1.3
+      "rate": 1.1
     },
     {
       "champion": "Lulu",
       "games": 2,
-      "rate": 1.3
+      "rate": 1.1
     },
     {
       "champion": "Nautilus",
       "games": 2,
-      "rate": 1.3
+      "rate": 1.1
     },
     {
       "champion": "Yuumi",
       "games": 2,
-      "rate": 1.3
+      "rate": 1.1
     },
     {
       "champion": "Blitzcrank",
@@ -60,6 +60,16 @@
     },
     {
       "champion": "Rakan",
+      "games": 1,
+      "rate": 0.6
+    },
+    {
+      "champion": "Sona",
+      "games": 1,
+      "rate": 0.6
+    },
+    {
+      "champion": "Swain",
       "games": 1,
       "rate": 0.6
     }
@@ -89,49 +99,70 @@
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
+      "games": 19,
+      "picks": [
+        {
+          "champion": "MissFortune",
+          "games": 16,
+          "rate": 84.2
+        },
+        {
+          "champion": "Ashe",
+          "games": 1,
+          "rate": 5.3
+        },
+        {
+          "champion": "Tristana",
+          "games": 1,
+          "rate": 5.3
+        },
+        {
+          "champion": "Vayne",
+          "games": 1,
+          "rate": 5.3
+        }
+      ]
     }
   },
   "byMainLane": {
     "UTILITY": {
-      "players": 4,
-      "mainLaneGames": 155,
+      "players": 5,
+      "mainLaneGames": 176,
       "mainLaneNext": [
         {
           "champion": "Thresh",
           "games": 5,
-          "rate": 3.2
+          "rate": 2.8
+        },
+        {
+          "champion": "Soraka",
+          "games": 4,
+          "rate": 2.3
         },
         {
           "champion": "Leona",
           "games": 3,
-          "rate": 1.9
-        },
-        {
-          "champion": "Soraka",
-          "games": 3,
-          "rate": 1.9
+          "rate": 1.7
         },
         {
           "champion": "Karma",
           "games": 2,
-          "rate": 1.3
+          "rate": 1.1
         },
         {
           "champion": "Lulu",
           "games": 2,
-          "rate": 1.3
+          "rate": 1.1
         },
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 1.3
+          "rate": 1.1
         },
         {
           "champion": "Yuumi",
           "games": 2,
-          "rate": 1.3
+          "rate": 1.1
         },
         {
           "champion": "Blitzcrank",
@@ -150,6 +181,16 @@
         },
         {
           "champion": "Rakan",
+          "games": 1,
+          "rate": 0.6
+        },
+        {
+          "champion": "Sona",
+          "games": 1,
+          "rate": 0.6
+        },
+        {
+          "champion": "Swain",
           "games": 1,
           "rate": 0.6
         }
@@ -179,8 +220,29 @@
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
+          "games": 19,
+          "picks": [
+            {
+              "champion": "MissFortune",
+              "games": 16,
+              "rate": 84.2
+            },
+            {
+              "champion": "Ashe",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Tristana",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Vayne",
+              "games": 1,
+              "rate": 5.3
+            }
+          ]
         }
       }
     },
