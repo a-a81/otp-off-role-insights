@@ -3,7 +3,7 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Talon",
-  "updatedAt": "2026-11-30T21:26:08.633608+00:00",
+  "updatedAt": "2026-12-01T21:25:08.083538+00:00",
   "mainLane": "MID",
   "players": 8,
   "mainLaneGames": 245,
@@ -69,7 +69,7 @@
       "games": 9,
       "picks": [
         {
-          "champion": "Renekton",
+          "champion": "Talon",
           "games": 2,
           "rate": 22.2
         },
@@ -99,7 +99,7 @@
           "rate": 11.1
         },
         {
-          "champion": "Talon",
+          "champion": "Renekton",
           "games": 1,
           "rate": 11.1
         }
@@ -272,7 +272,7 @@
           "games": 9,
           "picks": [
             {
-              "champion": "Renekton",
+              "champion": "Talon",
               "games": 2,
               "rate": 22.2
             },
@@ -302,7 +302,7 @@
               "rate": 11.1
             },
             {
-              "champion": "Talon",
+              "champion": "Renekton",
               "games": 1,
               "rate": 11.1
             }
@@ -412,38 +412,49 @@
     },
     "JUNGLE": {
       "players": 2,
-      "mainLaneGames": 55,
+      "mainLaneGames": 53,
       "mainLaneNext": [
         {
           "champion": "Chogath",
-          "games": 4,
-          "rate": 7.3
+          "games": 3,
+          "rate": 5.7
         },
         {
           "champion": "Khazix",
-          "games": 4,
-          "rate": 7.3
+          "games": 3,
+          "rate": 5.7
         },
         {
           "champion": "JarvanIV",
           "games": 1,
-          "rate": 1.8
+          "rate": 1.9
+        },
+        {
+          "champion": "Naafiri",
+          "games": 1,
+          "rate": 1.9
+        },
+        {
+          "champion": "Trundle",
+          "games": 1,
+          "rate": 1.9
         },
         {
           "champion": "Vi",
           "games": 1,
-          "rate": 1.8
-        },
-        {
-          "champion": "Viego",
-          "games": 1,
-          "rate": 1.8
+          "rate": 1.9
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "DrMundo",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "MID": {
           "games": 17,
@@ -470,23 +481,13 @@
           "picks": [
             {
               "champion": "Jhin",
-              "games": 4,
-              "rate": 50.0
-            },
-            {
-              "champion": "Aphelios",
-              "games": 1,
-              "rate": 12.5
+              "games": 5,
+              "rate": 62.5
             },
             {
               "champion": "Corki",
-              "games": 1,
-              "rate": 12.5
-            },
-            {
-              "champion": "Xayah",
-              "games": 1,
-              "rate": 12.5
+              "games": 2,
+              "rate": 25.0
             },
             {
               "champion": "Yunara",
@@ -496,8 +497,14 @@
           ]
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         }
       }
     }

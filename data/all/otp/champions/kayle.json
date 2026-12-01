@@ -3,74 +3,203 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Kayle",
-  "updatedAt": "2026-11-30T21:26:12.257797+00:00",
-  "mainLane": "MID",
+  "updatedAt": "2026-12-01T21:25:11.384441+00:00",
+  "mainLane": "TOP",
   "players": 3,
-  "mainLaneGames": 92,
+  "mainLaneGames": 95,
   "mainLaneNext": [
     {
-      "champion": "Nasus",
-      "games": 9,
-      "rate": 9.8
+      "champion": "Akali",
+      "games": 1,
+      "rate": 1.1
     },
     {
-      "champion": "Olaf",
-      "games": 2,
-      "rate": 2.2
+      "champion": "Galio",
+      "games": 1,
+      "rate": 1.1
     },
     {
-      "champion": "Akshan",
+      "champion": "Irelia",
+      "games": 1,
+      "rate": 1.1
+    },
+    {
+      "champion": "Jayce",
+      "games": 1,
+      "rate": 1.1
+    },
+    {
+      "champion": "Quinn",
+      "games": 1,
+      "rate": 1.1
+    },
+    {
+      "champion": "Varus",
       "games": 1,
       "rate": 1.1
     }
   ],
   "offLanes": {
-    "TOP": {
-      "games": 20,
+    "JUNGLE": {
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Camille",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 10,
       "picks": [
         {
           "champion": "Kayle",
-          "games": 18,
+          "games": 9,
           "rate": 90.0
         },
         {
-          "champion": "Nasus",
-          "games": 2,
+          "champion": "KogMaw",
+          "games": 1,
           "rate": 10.0
         }
       ]
     },
-    "JUNGLE": {
-      "games": 0,
-      "picks": []
-    },
     "BOTTOM": {
-      "games": 4,
+      "games": 6,
       "picks": [
         {
-          "champion": "Kayle",
-          "games": 3,
-          "rate": 75.0
+          "champion": "KogMaw",
+          "games": 4,
+          "rate": 66.7
         },
         {
-          "champion": "Zeri",
-          "games": 1,
-          "rate": 25.0
+          "champion": "Vayne",
+          "games": 2,
+          "rate": 33.3
         }
       ]
     },
     "UTILITY": {
-      "games": 3,
+      "games": 7,
       "picks": [
         {
-          "champion": "Yuumi",
-          "games": 3,
-          "rate": 100.0
+          "champion": "Leona",
+          "games": 4,
+          "rate": 57.1
+        },
+        {
+          "champion": "Galio",
+          "games": 2,
+          "rate": 28.6
+        },
+        {
+          "champion": "Milio",
+          "games": 1,
+          "rate": 14.3
         }
       ]
     }
   },
   "byMainLane": {
+    "TOP": {
+      "players": 3,
+      "mainLaneGames": 95,
+      "mainLaneNext": [
+        {
+          "champion": "Akali",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
+          "champion": "Galio",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
+          "champion": "Irelia",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
+          "champion": "Jayce",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
+          "champion": "Quinn",
+          "games": 1,
+          "rate": 1.1
+        },
+        {
+          "champion": "Varus",
+          "games": 1,
+          "rate": 1.1
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Kayle",
+              "games": 9,
+              "rate": 90.0
+            },
+            {
+              "champion": "KogMaw",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 6,
+          "picks": [
+            {
+              "champion": "KogMaw",
+              "games": 4,
+              "rate": 66.7
+            },
+            {
+              "champion": "Vayne",
+              "games": 2,
+              "rate": 33.3
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 7,
+          "picks": [
+            {
+              "champion": "Leona",
+              "games": 4,
+              "rate": 57.1
+            },
+            {
+              "champion": "Galio",
+              "games": 2,
+              "rate": 28.6
+            },
+            {
+              "champion": "Milio",
+              "games": 1,
+              "rate": 14.3
+            }
+          ]
+        }
+      }
+    },
     "MID": {
       "players": 3,
       "mainLaneGames": 92,
@@ -133,73 +262,6 @@
               "champion": "Yuumi",
               "games": 3,
               "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "TOP": {
-      "players": 2,
-      "mainLaneGames": 65,
-      "mainLaneNext": [
-        {
-          "champion": "Akali",
-          "games": 1,
-          "rate": 1.5
-        },
-        {
-          "champion": "Galio",
-          "games": 1,
-          "rate": 1.5
-        },
-        {
-          "champion": "Quinn",
-          "games": 1,
-          "rate": 1.5
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Camille",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 7,
-          "picks": [
-            {
-              "champion": "Kayle",
-              "games": 7,
-              "rate": 100.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 6,
-          "picks": [
-            {
-              "champion": "Leona",
-              "games": 3,
-              "rate": 50.0
-            },
-            {
-              "champion": "Galio",
-              "games": 2,
-              "rate": 33.3
-            },
-            {
-              "champion": "Milio",
-              "games": 1,
-              "rate": 16.7
             }
           ]
         }

@@ -3,25 +3,20 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "TahmKench",
-  "updatedAt": "2026-11-30T20:44:30.851525+00:00",
+  "updatedAt": "2026-12-01T20:43:44.015474+00:00",
   "mainLane": "UTILITY",
   "players": 4,
-  "mainLaneGames": 147,
+  "mainLaneGames": 146,
   "mainLaneNext": [
     {
       "champion": "Nautilus",
       "games": 3,
-      "rate": 2.0
-    },
-    {
-      "champion": "Sion",
-      "games": 3,
-      "rate": 2.0
+      "rate": 2.1
     },
     {
       "champion": "Thresh",
       "games": 3,
-      "rate": 2.0
+      "rate": 2.1
     },
     {
       "champion": "Braum",
@@ -30,6 +25,11 @@
     },
     {
       "champion": "Gragas",
+      "games": 1,
+      "rate": 0.7
+    },
+    {
+      "champion": "Nunu",
       "games": 1,
       "rate": 0.7
     },
@@ -44,7 +44,7 @@
       "rate": 0.7
     },
     {
-      "champion": "Trundle",
+      "champion": "Sion",
       "games": 1,
       "rate": 0.7
     },
@@ -91,12 +91,17 @@
       ]
     },
     "BOTTOM": {
-      "games": 4,
+      "games": 5,
       "picks": [
         {
           "champion": "TahmKench",
           "games": 4,
-          "rate": 100.0
+          "rate": 80.0
+        },
+        {
+          "champion": "Swain",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     }
@@ -104,22 +109,17 @@
   "byMainLane": {
     "UTILITY": {
       "players": 4,
-      "mainLaneGames": 147,
+      "mainLaneGames": 146,
       "mainLaneNext": [
         {
           "champion": "Nautilus",
           "games": 3,
-          "rate": 2.0
-        },
-        {
-          "champion": "Sion",
-          "games": 3,
-          "rate": 2.0
+          "rate": 2.1
         },
         {
           "champion": "Thresh",
           "games": 3,
-          "rate": 2.0
+          "rate": 2.1
         },
         {
           "champion": "Braum",
@@ -128,6 +128,11 @@
         },
         {
           "champion": "Gragas",
+          "games": 1,
+          "rate": 0.7
+        },
+        {
+          "champion": "Nunu",
           "games": 1,
           "rate": 0.7
         },
@@ -142,7 +147,7 @@
           "rate": 0.7
         },
         {
-          "champion": "Trundle",
+          "champion": "Sion",
           "games": 1,
           "rate": 0.7
         },
@@ -189,12 +194,17 @@
           ]
         },
         "BOTTOM": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "TahmKench",
               "games": 4,
-              "rate": 100.0
+              "rate": 80.0
+            },
+            {
+              "champion": "Swain",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         }
@@ -202,12 +212,12 @@
     },
     "BOTTOM": {
       "players": 2,
-      "mainLaneGames": 49,
+      "mainLaneGames": 50,
       "mainLaneNext": [
         {
           "champion": "Seraphine",
           "games": 3,
-          "rate": 6.1
+          "rate": 6.0
         },
         {
           "champion": "Malzahar",
@@ -222,22 +232,22 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 6,
+          "games": 3,
           "picks": [
-            {
-              "champion": "TahmKench",
-              "games": 4,
-              "rate": 66.7
-            },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 16.7
+              "rate": 33.3
+            },
+            {
+              "champion": "TahmKench",
+              "games": 1,
+              "rate": 33.3
             },
             {
               "champion": "Teemo",
               "games": 1,
-              "rate": 16.7
+              "rate": 33.3
             }
           ]
         },
@@ -257,37 +267,42 @@
           ]
         },
         "MID": {
-          "games": 12,
+          "games": 14,
           "picks": [
             {
               "champion": "Diana",
               "games": 7,
-              "rate": 58.3
+              "rate": 50.0
+            },
+            {
+              "champion": "TahmKench",
+              "games": 2,
+              "rate": 14.3
             },
             {
               "champion": "Briar",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.1
             },
             {
               "champion": "Galio",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.1
             },
             {
               "champion": "Irelia",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.1
             },
             {
               "champion": "Locke",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.1
             },
             {
               "champion": "Velkoz",
               "games": 1,
-              "rate": 8.3
+              "rate": 7.1
             }
           ]
         },

@@ -3,15 +3,15 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rengar",
-  "updatedAt": "2026-11-30T21:26:08.633608+00:00",
+  "updatedAt": "2026-12-01T21:25:08.083538+00:00",
   "mainLane": "JUNGLE",
   "players": 2,
-  "mainLaneGames": 64,
+  "mainLaneGames": 62,
   "mainLaneNext": [
     {
       "champion": "JarvanIV",
       "games": 4,
-      "rate": 6.2
+      "rate": 6.5
     },
     {
       "champion": "MonkeyKing",
@@ -35,17 +35,22 @@
       "picks": []
     },
     "MID": {
-      "games": 6,
+      "games": 8,
       "picks": [
         {
           "champion": "Lissandra",
-          "games": 5,
-          "rate": 83.3
+          "games": 6,
+          "rate": 75.0
+        },
+        {
+          "champion": "Galio",
+          "games": 1,
+          "rate": 12.5
         },
         {
           "champion": "Taliyah",
           "games": 1,
-          "rate": 16.7
+          "rate": 12.5
         }
       ]
     },
@@ -88,12 +93,12 @@
   "byMainLane": {
     "JUNGLE": {
       "players": 2,
-      "mainLaneGames": 64,
+      "mainLaneGames": 62,
       "mainLaneNext": [
         {
           "champion": "JarvanIV",
           "games": 4,
-          "rate": 6.2
+          "rate": 6.5
         },
         {
           "champion": "MonkeyKing",
@@ -117,17 +122,22 @@
           "picks": []
         },
         "MID": {
-          "games": 6,
+          "games": 8,
           "picks": [
             {
               "champion": "Lissandra",
-              "games": 5,
-              "rate": 83.3
+              "games": 6,
+              "rate": 75.0
+            },
+            {
+              "champion": "Galio",
+              "games": 1,
+              "rate": 12.5
             },
             {
               "champion": "Taliyah",
               "games": 1,
-              "rate": 16.7
+              "rate": 12.5
             }
           ]
         },
@@ -174,46 +184,63 @@
       "mainLaneNext": [
         {
           "champion": "KSante",
-          "games": 3,
-          "rate": 11.5
+          "games": 2,
+          "rate": 7.7
         },
         {
-          "champion": "Yone",
+          "champion": "Irelia",
           "games": 1,
           "rate": 3.8
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 11,
+          "games": 10,
           "picks": [
             {
               "champion": "Rengar",
               "games": 9,
-              "rate": 81.8
+              "rate": 90.0
             },
             {
               "champion": "Skarner",
-              "games": 2,
-              "rate": 18.2
+              "games": 1,
+              "rate": 10.0
             }
           ]
         },
         "MID": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 3,
+          "games": 1,
           "picks": [
             {
-              "champion": "Rengar",
-              "games": 3,
+              "champion": "Locke",
+              "games": 1,
               "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Kaisa",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Neeko",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Rengar",
+              "games": 1,
+              "rate": 50.0
             }
           ]
         }
