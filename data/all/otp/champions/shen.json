@@ -3,10 +3,10 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Shen",
-  "updatedAt": "2026-12-01T21:25:11.384441+00:00",
+  "updatedAt": "2026-12-02T21:33:14.010114+00:00",
   "mainLane": "TOP",
   "players": 9,
-  "mainLaneGames": 290,
+  "mainLaneGames": 291,
   "mainLaneNext": [
     {
       "champion": "KSante",
@@ -29,6 +29,11 @@
       "rate": 0.7
     },
     {
+      "champion": "Urgot",
+      "games": 2,
+      "rate": 0.7
+    },
+    {
       "champion": "Akali",
       "games": 1,
       "rate": 0.3
@@ -44,11 +49,6 @@
       "rate": 0.3
     },
     {
-      "champion": "Urgot",
-      "games": 1,
-      "rate": 0.3
-    },
-    {
       "champion": "Varus",
       "games": 1,
       "rate": 0.3
@@ -56,32 +56,32 @@
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 17,
+      "games": 16,
       "picks": [
         {
           "champion": "Shen",
           "games": 10,
-          "rate": 58.8
+          "rate": 62.5
         },
         {
           "champion": "MonkeyKing",
-          "games": 4,
-          "rate": 23.5
+          "games": 3,
+          "rate": 18.8
         },
         {
           "champion": "Diana",
           "games": 1,
-          "rate": 5.9
+          "rate": 6.2
         },
         {
           "champion": "Rammus",
           "games": 1,
-          "rate": 5.9
+          "rate": 6.2
         },
         {
           "champion": "Vi",
           "games": 1,
-          "rate": 5.9
+          "rate": 6.2
         }
       ]
     },
@@ -165,8 +165,13 @@
       "picks": [
         {
           "champion": "Shen",
-          "games": 10,
-          "rate": 45.5
+          "games": 9,
+          "rate": 40.9
+        },
+        {
+          "champion": "Blitzcrank",
+          "games": 2,
+          "rate": 9.1
         },
         {
           "champion": "Braum",
@@ -180,11 +185,6 @@
         },
         {
           "champion": "Alistar",
-          "games": 1,
-          "rate": 4.5
-        },
-        {
-          "champion": "Blitzcrank",
           "games": 1,
           "rate": 4.5
         },
@@ -224,7 +224,7 @@
   "byMainLane": {
     "TOP": {
       "players": 9,
-      "mainLaneGames": 290,
+      "mainLaneGames": 291,
       "mainLaneNext": [
         {
           "champion": "KSante",
@@ -247,6 +247,11 @@
           "rate": 0.7
         },
         {
+          "champion": "Urgot",
+          "games": 2,
+          "rate": 0.7
+        },
+        {
           "champion": "Akali",
           "games": 1,
           "rate": 0.3
@@ -262,11 +267,6 @@
           "rate": 0.3
         },
         {
-          "champion": "Urgot",
-          "games": 1,
-          "rate": 0.3
-        },
-        {
           "champion": "Varus",
           "games": 1,
           "rate": 0.3
@@ -274,32 +274,32 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 17,
+          "games": 16,
           "picks": [
             {
               "champion": "Shen",
               "games": 10,
-              "rate": 58.8
+              "rate": 62.5
             },
             {
               "champion": "MonkeyKing",
-              "games": 4,
-              "rate": 23.5
+              "games": 3,
+              "rate": 18.8
             },
             {
               "champion": "Diana",
               "games": 1,
-              "rate": 5.9
+              "rate": 6.2
             },
             {
               "champion": "Rammus",
               "games": 1,
-              "rate": 5.9
+              "rate": 6.2
             },
             {
               "champion": "Vi",
               "games": 1,
-              "rate": 5.9
+              "rate": 6.2
             }
           ]
         },
@@ -383,8 +383,13 @@
           "picks": [
             {
               "champion": "Shen",
-              "games": 10,
-              "rate": 45.5
+              "games": 9,
+              "rate": 40.9
+            },
+            {
+              "champion": "Blitzcrank",
+              "games": 2,
+              "rate": 9.1
             },
             {
               "champion": "Braum",
@@ -398,11 +403,6 @@
             },
             {
               "champion": "Alistar",
-              "games": 1,
-              "rate": 4.5
-            },
-            {
-              "champion": "Blitzcrank",
               "games": 1,
               "rate": 4.5
             },
@@ -435,6 +435,94 @@
               "champion": "Yuumi",
               "games": 1,
               "rate": 4.5
+            }
+          ]
+        }
+      }
+    },
+    "JUNGLE": {
+      "players": 1,
+      "mainLaneGames": 17,
+      "mainLaneNext": [
+        {
+          "champion": "Kayn",
+          "games": 3,
+          "rate": 17.6
+        },
+        {
+          "champion": "Vi",
+          "games": 1,
+          "rate": 5.9
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 12,
+          "picks": [
+            {
+              "champion": "Shen",
+              "games": 10,
+              "rate": 83.3
+            },
+            {
+              "champion": "Fiora",
+              "games": 1,
+              "rate": 8.3
+            },
+            {
+              "champion": "Kled",
+              "games": 1,
+              "rate": 8.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 4,
+          "picks": [
+            {
+              "champion": "TwistedFate",
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Lissandra",
+              "games": 1,
+              "rate": 25.0
+            },
+            {
+              "champion": "Shen",
+              "games": 1,
+              "rate": 25.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Azir",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Morgana",
+              "games": 3,
+              "rate": 60.0
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Nami",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         }

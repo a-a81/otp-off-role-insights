@@ -3,25 +3,46 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Aatrox",
-  "updatedAt": "2026-12-01T19:38:36.764853+00:00",
-  "mainLane": "JUNGLE",
+  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "mainLane": "TOP",
   "players": 1,
   "mainLaneGames": 35,
-  "mainLaneNext": [],
+  "mainLaneNext": [
+    {
+      "champion": "Camille",
+      "games": 4,
+      "rate": 11.4
+    },
+    {
+      "champion": "Zaahen",
+      "games": 2,
+      "rate": 5.7
+    },
+    {
+      "champion": "Chogath",
+      "games": 1,
+      "rate": 2.9
+    },
+    {
+      "champion": "Ornn",
+      "games": 1,
+      "rate": 2.9
+    }
+  ],
   "offLanes": {
-    "TOP": {
-      "games": 3,
+    "JUNGLE": {
+      "games": 0,
+      "picks": []
+    },
+    "MID": {
+      "games": 1,
       "picks": [
         {
           "champion": "Aatrox",
-          "games": 3,
+          "games": 1,
           "rate": 100.0
         }
       ]
-    },
-    "MID": {
-      "games": 0,
-      "picks": []
     },
     "BOTTOM": {
       "games": 1,
@@ -34,58 +55,22 @@
       ]
     },
     "UTILITY": {
-      "games": 1,
+      "games": 2,
       "picks": [
         {
           "champion": "Alistar",
           "games": 1,
-          "rate": 100.0
+          "rate": 50.0
+        },
+        {
+          "champion": "Senna",
+          "games": 1,
+          "rate": 50.0
         }
       ]
     }
   },
   "byMainLane": {
-    "JUNGLE": {
-      "players": 1,
-      "mainLaneGames": 35,
-      "mainLaneNext": [],
-      "offLanes": {
-        "TOP": {
-          "games": 3,
-          "picks": [
-            {
-              "champion": "Aatrox",
-              "games": 3,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Jhin",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Alistar",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
     "TOP": {
       "players": 1,
       "mainLaneGames": 35,
@@ -99,6 +84,11 @@
           "champion": "Zaahen",
           "games": 2,
           "rate": 5.7
+        },
+        {
+          "champion": "Chogath",
+          "games": 1,
+          "rate": 2.9
         },
         {
           "champion": "Ornn",
@@ -145,6 +135,56 @@
               "rate": 50.0
             }
           ]
+        }
+      }
+    },
+    "JUNGLE": {
+      "players": 1,
+      "mainLaneGames": 32,
+      "mainLaneNext": [],
+      "offLanes": {
+        "TOP": {
+          "games": 7,
+          "picks": [
+            {
+              "champion": "Aatrox",
+              "games": 4,
+              "rate": 57.1
+            },
+            {
+              "champion": "Chogath",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "KSante",
+              "games": 1,
+              "rate": 14.3
+            },
+            {
+              "champion": "Nasus",
+              "games": 1,
+              "rate": 14.3
+            }
+          ]
+        },
+        "MID": {
+          "games": 0,
+          "picks": []
+        },
+        "BOTTOM": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Jhin",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 0,
+          "picks": []
         }
       }
     }

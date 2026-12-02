@@ -3,7 +3,7 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Jayce",
-  "updatedAt": "2026-12-01T20:43:44.015474+00:00",
+  "updatedAt": "2026-12-02T20:50:28.218624+00:00",
   "mainLane": "TOP",
   "players": 3,
   "mainLaneGames": 87,
@@ -178,12 +178,120 @@
         }
       }
     },
+    "MID": {
+      "players": 2,
+      "mainLaneGames": 46,
+      "mainLaneNext": [
+        {
+          "champion": "Galio",
+          "games": 1,
+          "rate": 2.2
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 2.2
+        },
+        {
+          "champion": "Viktor",
+          "games": 1,
+          "rate": 2.2
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 24,
+          "picks": [
+            {
+              "champion": "Jayce",
+              "games": 21,
+              "rate": 87.5
+            },
+            {
+              "champion": "Malphite",
+              "games": 2,
+              "rate": 8.3
+            },
+            {
+              "champion": "Viktor",
+              "games": 1,
+              "rate": 4.2
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Jayce",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Caitlyn",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Jayce",
+              "games": 1,
+              "rate": 33.3
+            },
+            {
+              "champion": "Kaisa",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Jayce",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Karma",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Morgana",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Yuumi",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        }
+      }
+    },
     "JUNGLE": {
       "players": 1,
       "mainLaneGames": 35,
       "mainLaneNext": [
         {
           "champion": "Graves",
+          "games": 1,
+          "rate": 2.9
+        },
+        {
+          "champion": "Lillia",
           "games": 1,
           "rate": 2.9
         },
@@ -230,68 +338,6 @@
               "champion": "Nautilus",
               "games": 1,
               "rate": 100.0
-            }
-          ]
-        }
-      }
-    },
-    "MID": {
-      "players": 1,
-      "mainLaneGames": 20,
-      "mainLaneNext": [
-        {
-          "champion": "Viktor",
-          "games": 1,
-          "rate": 5.0
-        }
-      ],
-      "offLanes": {
-        "TOP": {
-          "games": 15,
-          "picks": [
-            {
-              "champion": "Jayce",
-              "games": 14,
-              "rate": 93.3
-            },
-            {
-              "champion": "Viktor",
-              "games": 1,
-              "rate": 6.7
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Caitlyn",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Kaisa",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Karma",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Nautilus",
-              "games": 1,
-              "rate": 50.0
             }
           ]
         }

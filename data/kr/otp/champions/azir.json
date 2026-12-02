@@ -3,35 +3,45 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Azir",
-  "updatedAt": "2026-12-01T21:25:08.083538+00:00",
+  "updatedAt": "2026-12-02T21:33:10.331931+00:00",
   "mainLane": "MID",
-  "players": 1,
-  "mainLaneGames": 22,
+  "players": 2,
+  "mainLaneGames": 48,
   "mainLaneNext": [
+    {
+      "champion": "Kassadin",
+      "games": 4,
+      "rate": 8.3
+    },
     {
       "champion": "Gragas",
       "games": 1,
-      "rate": 4.5
+      "rate": 2.1
+    },
+    {
+      "champion": "Orianna",
+      "games": 1,
+      "rate": 2.1
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 11,
+      "games": 14,
       "picks": [
         {
           "champion": "Gragas",
           "games": 9,
-          "rate": 81.8
+          "rate": 64.3
         },
         {
           "champion": "Azir",
-          "games": 1,
-          "rate": 9.1
+          "games": 4,
+          "rate": 28.6
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 9.1
+          "rate": 7.1
         }
       ]
     },
@@ -46,55 +56,85 @@
       ]
     },
     "BOTTOM": {
-      "games": 3,
+      "games": 9,
       "picks": [
         {
           "champion": "Azir",
-          "games": 3,
+          "games": 9,
           "rate": 100.0
         }
       ]
     },
     "UTILITY": {
-      "games": 3,
+      "games": 8,
       "picks": [
         {
           "champion": "Gragas",
           "games": 3,
-          "rate": 100.0
+          "rate": 37.5
+        },
+        {
+          "champion": "Neeko",
+          "games": 2,
+          "rate": 25.0
+        },
+        {
+          "champion": "Alistar",
+          "games": 1,
+          "rate": 12.5
+        },
+        {
+          "champion": "Lulu",
+          "games": 1,
+          "rate": 12.5
+        },
+        {
+          "champion": "Nami",
+          "games": 1,
+          "rate": 12.5
         }
       ]
     }
   },
   "byMainLane": {
     "MID": {
-      "players": 1,
-      "mainLaneGames": 22,
+      "players": 2,
+      "mainLaneGames": 48,
       "mainLaneNext": [
+        {
+          "champion": "Kassadin",
+          "games": 4,
+          "rate": 8.3
+        },
         {
           "champion": "Gragas",
           "games": 1,
-          "rate": 4.5
+          "rate": 2.1
+        },
+        {
+          "champion": "Orianna",
+          "games": 1,
+          "rate": 2.1
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 11,
+          "games": 14,
           "picks": [
             {
               "champion": "Gragas",
               "games": 9,
-              "rate": 81.8
+              "rate": 64.3
             },
             {
               "champion": "Azir",
-              "games": 1,
-              "rate": 9.1
+              "games": 4,
+              "rate": 28.6
             },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 9.1
+              "rate": 7.1
             }
           ]
         },
@@ -109,22 +149,42 @@
           ]
         },
         "BOTTOM": {
-          "games": 3,
+          "games": 9,
           "picks": [
             {
               "champion": "Azir",
-              "games": 3,
+              "games": 9,
               "rate": 100.0
             }
           ]
         },
         "UTILITY": {
-          "games": 3,
+          "games": 8,
           "picks": [
             {
               "champion": "Gragas",
               "games": 3,
-              "rate": 100.0
+              "rate": 37.5
+            },
+            {
+              "champion": "Neeko",
+              "games": 2,
+              "rate": 25.0
+            },
+            {
+              "champion": "Alistar",
+              "games": 1,
+              "rate": 12.5
+            },
+            {
+              "champion": "Lulu",
+              "games": 1,
+              "rate": 12.5
+            },
+            {
+              "champion": "Nami",
+              "games": 1,
+              "rate": 12.5
             }
           ]
         }

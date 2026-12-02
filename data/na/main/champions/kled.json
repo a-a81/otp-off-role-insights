@@ -3,15 +3,20 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Kled",
-  "updatedAt": "2026-12-01T19:38:36.764853+00:00",
+  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
   "mainLane": "TOP",
-  "players": 3,
-  "mainLaneGames": 103,
+  "players": 4,
+  "mainLaneGames": 123,
   "mainLaneNext": [
+    {
+      "champion": "Mordekaiser",
+      "games": 2,
+      "rate": 1.6
+    },
     {
       "champion": "Camille",
       "games": 1,
-      "rate": 1.0
+      "rate": 0.8
     }
   ],
   "offLanes": {
@@ -35,29 +40,50 @@
       ]
     },
     "BOTTOM": {
-      "games": 0,
-      "picks": []
-    },
-    "UTILITY": {
-      "games": 2,
+      "games": 18,
       "picks": [
         {
-          "champion": "Kled",
+          "champion": "Jhin",
+          "games": 17,
+          "rate": 94.4
+        },
+        {
+          "champion": "Yasuo",
+          "games": 1,
+          "rate": 5.6
+        }
+      ]
+    },
+    "UTILITY": {
+      "games": 3,
+      "picks": [
+        {
+          "champion": "Thresh",
           "games": 2,
-          "rate": 100.0
+          "rate": 66.7
+        },
+        {
+          "champion": "Kled",
+          "games": 1,
+          "rate": 33.3
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 3,
-      "mainLaneGames": 103,
+      "players": 4,
+      "mainLaneGames": 123,
       "mainLaneNext": [
+        {
+          "champion": "Mordekaiser",
+          "games": 2,
+          "rate": 1.6
+        },
         {
           "champion": "Camille",
           "games": 1,
-          "rate": 1.0
+          "rate": 0.8
         }
       ],
       "offLanes": {
@@ -81,16 +107,32 @@
           ]
         },
         "BOTTOM": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 2,
+          "games": 18,
           "picks": [
             {
-              "champion": "Kled",
+              "champion": "Jhin",
+              "games": 17,
+              "rate": 94.4
+            },
+            {
+              "champion": "Yasuo",
+              "games": 1,
+              "rate": 5.6
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Thresh",
               "games": 2,
-              "rate": 100.0
+              "rate": 66.7
+            },
+            {
+              "champion": "Kled",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         }

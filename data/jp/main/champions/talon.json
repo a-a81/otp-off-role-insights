@@ -3,29 +3,29 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Talon",
-  "updatedAt": "2026-12-01T20:43:44.015474+00:00",
+  "updatedAt": "2026-12-02T20:50:28.218624+00:00",
   "mainLane": "JUNGLE",
-  "players": 42,
-  "mainLaneGames": 1199,
+  "players": 43,
+  "mainLaneGames": 1229,
   "mainLaneNext": [
     {
+      "champion": "Graves",
+      "games": 37,
+      "rate": 3.0
+    },
+    {
       "champion": "Khazix",
-      "games": 35,
+      "games": 36,
       "rate": 2.9
     },
     {
       "champion": "LeeSin",
-      "games": 33,
+      "games": 35,
       "rate": 2.8
     },
     {
       "champion": "Lillia",
       "games": 31,
-      "rate": 2.6
-    },
-    {
-      "champion": "Graves",
-      "games": 30,
       "rate": 2.5
     },
     {
@@ -35,8 +35,13 @@
     },
     {
       "champion": "Ekko",
-      "games": 24,
-      "rate": 2.0
+      "games": 27,
+      "rate": 2.2
+    },
+    {
+      "champion": "Sylas",
+      "games": 27,
+      "rate": 2.2
     },
     {
       "champion": "Kayn",
@@ -44,34 +49,39 @@
       "rate": 2.0
     },
     {
-      "champion": "Sylas",
-      "games": 24,
-      "rate": 2.0
-    },
-    {
       "champion": "Hecarim",
-      "games": 20,
-      "rate": 1.7
+      "games": 23,
+      "rate": 1.9
     },
     {
       "champion": "Jayce",
       "games": 20,
-      "rate": 1.7
+      "rate": 1.6
     },
     {
       "champion": "Belveth",
+      "games": 18,
+      "rate": 1.5
+    },
+    {
+      "champion": "Taliyah",
       "games": 17,
       "rate": 1.4
     },
     {
-      "champion": "JarvanIV",
-      "games": 16,
-      "rate": 1.3
-    },
-    {
       "champion": "Gwen",
       "games": 14,
-      "rate": 1.2
+      "rate": 1.1
+    },
+    {
+      "champion": "JarvanIV",
+      "games": 14,
+      "rate": 1.1
+    },
+    {
+      "champion": "Qiyana",
+      "games": 13,
+      "rate": 1.1
     },
     {
       "champion": "Shyvana",
@@ -79,17 +89,12 @@
       "rate": 1.1
     },
     {
-      "champion": "Qiyana",
+      "champion": "Kindred",
       "games": 12,
       "rate": 1.0
     },
     {
       "champion": "Chogath",
-      "games": 11,
-      "rate": 0.9
-    },
-    {
-      "champion": "Kindred",
       "games": 11,
       "rate": 0.9
     },
@@ -106,12 +111,7 @@
     {
       "champion": "Diana",
       "games": 9,
-      "rate": 0.8
-    },
-    {
-      "champion": "Taliyah",
-      "games": 9,
-      "rate": 0.8
+      "rate": 0.7
     },
     {
       "champion": "Elise",
@@ -129,19 +129,9 @@
       "rate": 0.6
     },
     {
-      "champion": "Nocturne",
+      "champion": "Locke",
       "games": 6,
       "rate": 0.5
-    },
-    {
-      "champion": "Ambessa",
-      "games": 5,
-      "rate": 0.4
-    },
-    {
-      "champion": "Locke",
-      "games": 5,
-      "rate": 0.4
     },
     {
       "champion": "Malphite",
@@ -154,9 +144,19 @@
       "rate": 0.4
     },
     {
-      "champion": "Zac",
+      "champion": "Nidalee",
       "games": 5,
       "rate": 0.4
+    },
+    {
+      "champion": "Nocturne",
+      "games": 5,
+      "rate": 0.4
+    },
+    {
+      "champion": "Ambessa",
+      "games": 4,
+      "rate": 0.3
     },
     {
       "champion": "Rengar",
@@ -171,12 +171,7 @@
     {
       "champion": "Ivern",
       "games": 3,
-      "rate": 0.3
-    },
-    {
-      "champion": "Nidalee",
-      "games": 3,
-      "rate": 0.3
+      "rate": 0.2
     },
     {
       "champion": "XinZhao",
@@ -185,6 +180,11 @@
     },
     {
       "champion": "Zaahen",
+      "games": 2,
+      "rate": 0.2
+    },
+    {
+      "champion": "Zac",
       "games": 2,
       "rate": 0.2
     },
@@ -209,11 +209,6 @@
       "rate": 0.1
     },
     {
-      "champion": "Nunu",
-      "games": 1,
-      "rate": 0.1
-    },
-    {
       "champion": "RekSai",
       "games": 1,
       "rate": 0.1
@@ -226,205 +221,230 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 68,
+      "games": 72,
       "picks": [
         {
           "champion": "Ambessa",
-          "games": 6,
-          "rate": 8.8
+          "games": 7,
+          "rate": 9.7
         },
         {
           "champion": "Talon",
           "games": 5,
-          "rate": 7.4
-        },
-        {
-          "champion": "Yasuo",
-          "games": 5,
-          "rate": 7.4
+          "rate": 6.9
         },
         {
           "champion": "Aatrox",
           "games": 4,
-          "rate": 5.9
+          "rate": 5.6
         },
         {
           "champion": "Camille",
           "games": 4,
-          "rate": 5.9
+          "rate": 5.6
         },
         {
           "champion": "Malphite",
           "games": 4,
-          "rate": 5.9
+          "rate": 5.6
+        },
+        {
+          "champion": "Yasuo",
+          "games": 4,
+          "rate": 5.6
         },
         {
           "champion": "DrMundo",
           "games": 3,
-          "rate": 4.4
+          "rate": 4.2
         },
         {
           "champion": "Jax",
           "games": 3,
-          "rate": 4.4
+          "rate": 4.2
+        },
+        {
+          "champion": "Jayce",
+          "games": 3,
+          "rate": 4.2
         },
         {
           "champion": "Renekton",
           "games": 3,
-          "rate": 4.4
+          "rate": 4.2
         },
         {
           "champion": "Tryndamere",
           "games": 3,
-          "rate": 4.4
+          "rate": 4.2
+        },
+        {
+          "champion": "Vladimir",
+          "games": 3,
+          "rate": 4.2
         },
         {
           "champion": "Garen",
           "games": 2,
-          "rate": 2.9
+          "rate": 2.8
         },
         {
           "champion": "Mordekaiser",
           "games": 2,
-          "rate": 2.9
+          "rate": 2.8
         },
         {
           "champion": "Nasus",
           "games": 2,
-          "rate": 2.9
+          "rate": 2.8
         },
         {
           "champion": "Ornn",
           "games": 2,
-          "rate": 2.9
+          "rate": 2.8
         },
         {
           "champion": "Pantheon",
           "games": 2,
-          "rate": 2.9
-        },
-        {
-          "champion": "Vladimir",
-          "games": 2,
-          "rate": 2.9
+          "rate": 2.8
         },
         {
           "champion": "Yone",
           "games": 2,
-          "rate": 2.9
-        },
-        {
-          "champion": "Zaahen",
-          "games": 2,
-          "rate": 2.9
+          "rate": 2.8
         },
         {
           "champion": "Akali",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
+        },
+        {
+          "champion": "Fiora",
+          "games": 1,
+          "rate": 1.4
         },
         {
           "champion": "Gangplank",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "Gragas",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "Irelia",
           "games": 1,
-          "rate": 1.5
-        },
-        {
-          "champion": "Jayce",
-          "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "KSante",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "Kayle",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
+        },
+        {
+          "champion": "LeeSin",
+          "games": 1,
+          "rate": 1.4
         },
         {
           "champion": "Olaf",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "Sett",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "Vayne",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
         },
         {
           "champion": "Volibear",
           "games": 1,
-          "rate": 1.5
+          "rate": 1.4
+        },
+        {
+          "champion": "Zaahen",
+          "games": 1,
+          "rate": 1.4
         }
       ]
     },
     "MID": {
-      "games": 192,
+      "games": 196,
       "picks": [
         {
           "champion": "Talon",
-          "games": 33,
-          "rate": 17.2
+          "games": 32,
+          "rate": 16.3
         },
         {
           "champion": "Ekko",
-          "games": 14,
-          "rate": 7.3
+          "games": 15,
+          "rate": 7.7
         },
         {
           "champion": "Viktor",
-          "games": 13,
-          "rate": 6.8
+          "games": 14,
+          "rate": 7.1
+        },
+        {
+          "champion": "Akali",
+          "games": 10,
+          "rate": 5.1
         },
         {
           "champion": "Leblanc",
           "games": 9,
-          "rate": 4.7
-        },
-        {
-          "champion": "Zed",
-          "games": 9,
-          "rate": 4.7
+          "rate": 4.6
         },
         {
           "champion": "Galio",
           "games": 8,
-          "rate": 4.2
+          "rate": 4.1
         },
         {
-          "champion": "Kassadin",
+          "champion": "Zed",
           "games": 8,
-          "rate": 4.2
+          "rate": 4.1
         },
         {
-          "champion": "Akali",
+          "champion": "Taliyah",
+          "games": 7,
+          "rate": 3.6
+        },
+        {
+          "champion": "TwistedFate",
+          "games": 7,
+          "rate": 3.6
+        },
+        {
+          "champion": "Vladimir",
           "games": 7,
           "rate": 3.6
         },
         {
           "champion": "Ahri",
+          "games": 6,
+          "rate": 3.1
+        },
+        {
+          "champion": "Aurora",
           "games": 6,
           "rate": 3.1
         },
@@ -439,57 +459,42 @@
           "rate": 3.1
         },
         {
-          "champion": "TwistedFate",
-          "games": 6,
-          "rate": 3.1
-        },
-        {
-          "champion": "Vladimir",
-          "games": 6,
-          "rate": 3.1
-        },
-        {
           "champion": "Yone",
-          "games": 5,
-          "rate": 2.6
+          "games": 6,
+          "rate": 3.1
         },
         {
-          "champion": "Aurora",
+          "champion": "Hwei",
           "games": 4,
-          "rate": 2.1
+          "rate": 2.0
         },
         {
-          "champion": "Sylas",
+          "champion": "Xerath",
           "games": 4,
-          "rate": 2.1
+          "rate": 2.0
         },
         {
           "champion": "Yasuo",
           "games": 4,
-          "rate": 2.1
-        },
-        {
-          "champion": "Aatrox",
-          "games": 3,
-          "rate": 1.6
-        },
-        {
-          "champion": "Hwei",
-          "games": 3,
-          "rate": 1.6
+          "rate": 2.0
         },
         {
           "champion": "Malzahar",
           "games": 3,
-          "rate": 1.6
+          "rate": 1.5
         },
         {
-          "champion": "Xerath",
+          "champion": "Sylas",
           "games": 3,
-          "rate": 1.6
+          "rate": 1.5
         },
         {
           "champion": "Irelia",
+          "games": 2,
+          "rate": 1.0
+        },
+        {
+          "champion": "Jayce",
           "games": 2,
           "rate": 1.0
         },
@@ -509,12 +514,12 @@
           "rate": 1.0
         },
         {
-          "champion": "Syndra",
+          "champion": "Qiyana",
           "games": 2,
           "rate": 1.0
         },
         {
-          "champion": "Taliyah",
+          "champion": "Syndra",
           "games": 2,
           "rate": 1.0
         },
@@ -534,27 +539,12 @@
           "rate": 0.5
         },
         {
-          "champion": "Azir",
-          "games": 1,
-          "rate": 0.5
-        },
-        {
-          "champion": "Corki",
-          "games": 1,
-          "rate": 0.5
-        },
-        {
           "champion": "Diana",
           "games": 1,
           "rate": 0.5
         },
         {
           "champion": "Gangplank",
-          "games": 1,
-          "rate": 0.5
-        },
-        {
-          "champion": "Jayce",
           "games": 1,
           "rate": 0.5
         },
@@ -584,17 +574,17 @@
           "rate": 0.5
         },
         {
-          "champion": "Qiyana",
-          "games": 1,
-          "rate": 0.5
-        },
-        {
           "champion": "Shyvana",
           "games": 1,
           "rate": 0.5
         },
         {
           "champion": "Sion",
+          "games": 1,
+          "rate": 0.5
+        },
+        {
+          "champion": "Tristana",
           "games": 1,
           "rate": 0.5
         },
@@ -616,82 +606,82 @@
       ]
     },
     "BOTTOM": {
-      "games": 84,
+      "games": 86,
       "picks": [
+        {
+          "champion": "Kaisa",
+          "games": 14,
+          "rate": 16.3
+        },
         {
           "champion": "Yunara",
           "games": 14,
-          "rate": 16.7
-        },
-        {
-          "champion": "Kaisa",
-          "games": 13,
-          "rate": 15.5
+          "rate": 16.3
         },
         {
           "champion": "Jhin",
           "games": 10,
-          "rate": 11.9
+          "rate": 11.6
         },
         {
           "champion": "Ezreal",
-          "games": 6,
-          "rate": 7.1
+          "games": 7,
+          "rate": 8.1
         },
         {
           "champion": "Aphelios",
           "games": 5,
-          "rate": 6.0
+          "rate": 5.8
         },
         {
           "champion": "Varus",
           "games": 3,
-          "rate": 3.6
+          "rate": 3.5
+        },
+        {
+          "champion": "Xayah",
+          "games": 3,
+          "rate": 3.5
         },
         {
           "champion": "Zeri",
           "games": 3,
-          "rate": 3.6
+          "rate": 3.5
         },
         {
           "champion": "Ashe",
           "games": 2,
-          "rate": 2.4
+          "rate": 2.3
         },
         {
           "champion": "Draven",
           "games": 2,
-          "rate": 2.4
+          "rate": 2.3
         },
         {
           "champion": "Jinx",
           "games": 2,
-          "rate": 2.4
+          "rate": 2.3
         },
         {
           "champion": "Karthus",
           "games": 2,
-          "rate": 2.4
+          "rate": 2.3
         },
         {
           "champion": "Lucian",
           "games": 2,
-          "rate": 2.4
+          "rate": 2.3
         },
         {
           "champion": "Smolder",
           "games": 2,
-          "rate": 2.4
+          "rate": 2.3
         },
         {
           "champion": "Viktor",
           "games": 2,
-          "rate": 2.4
-        },
-        {
-          "champion": "Xayah",
-          "games": 2,
-          "rate": 2.4
+          "rate": 2.3
         },
         {
           "champion": "Caitlyn",
@@ -749,11 +739,6 @@
           "rate": 1.2
         },
         {
-          "champion": "Xerath",
-          "games": 1,
-          "rate": 1.2
-        },
-        {
           "champion": "Yasuo",
           "games": 1,
           "rate": 1.2
@@ -770,8 +755,8 @@
       "picks": [
         {
           "champion": "Nautilus",
-          "games": 17,
-          "rate": 15.5
+          "games": 18,
+          "rate": 16.4
         },
         {
           "champion": "Bard",
@@ -779,14 +764,14 @@
           "rate": 13.6
         },
         {
-          "champion": "Alistar",
+          "champion": "Lulu",
           "games": 9,
           "rate": 8.2
         },
         {
-          "champion": "Lulu",
-          "games": 9,
-          "rate": 8.2
+          "champion": "Alistar",
+          "games": 8,
+          "rate": 7.3
         },
         {
           "champion": "Karma",
@@ -938,27 +923,27 @@
   },
   "byMainLane": {
     "JUNGLE": {
-      "players": 42,
-      "mainLaneGames": 1199,
+      "players": 43,
+      "mainLaneGames": 1229,
       "mainLaneNext": [
         {
+          "champion": "Graves",
+          "games": 37,
+          "rate": 3.0
+        },
+        {
           "champion": "Khazix",
-          "games": 35,
+          "games": 36,
           "rate": 2.9
         },
         {
           "champion": "LeeSin",
-          "games": 33,
+          "games": 35,
           "rate": 2.8
         },
         {
           "champion": "Lillia",
           "games": 31,
-          "rate": 2.6
-        },
-        {
-          "champion": "Graves",
-          "games": 30,
           "rate": 2.5
         },
         {
@@ -968,8 +953,13 @@
         },
         {
           "champion": "Ekko",
-          "games": 24,
-          "rate": 2.0
+          "games": 27,
+          "rate": 2.2
+        },
+        {
+          "champion": "Sylas",
+          "games": 27,
+          "rate": 2.2
         },
         {
           "champion": "Kayn",
@@ -977,34 +967,39 @@
           "rate": 2.0
         },
         {
-          "champion": "Sylas",
-          "games": 24,
-          "rate": 2.0
-        },
-        {
           "champion": "Hecarim",
-          "games": 20,
-          "rate": 1.7
+          "games": 23,
+          "rate": 1.9
         },
         {
           "champion": "Jayce",
           "games": 20,
-          "rate": 1.7
+          "rate": 1.6
         },
         {
           "champion": "Belveth",
+          "games": 18,
+          "rate": 1.5
+        },
+        {
+          "champion": "Taliyah",
           "games": 17,
           "rate": 1.4
         },
         {
-          "champion": "JarvanIV",
-          "games": 16,
-          "rate": 1.3
-        },
-        {
           "champion": "Gwen",
           "games": 14,
-          "rate": 1.2
+          "rate": 1.1
+        },
+        {
+          "champion": "JarvanIV",
+          "games": 14,
+          "rate": 1.1
+        },
+        {
+          "champion": "Qiyana",
+          "games": 13,
+          "rate": 1.1
         },
         {
           "champion": "Shyvana",
@@ -1012,17 +1007,12 @@
           "rate": 1.1
         },
         {
-          "champion": "Qiyana",
+          "champion": "Kindred",
           "games": 12,
           "rate": 1.0
         },
         {
           "champion": "Chogath",
-          "games": 11,
-          "rate": 0.9
-        },
-        {
-          "champion": "Kindred",
           "games": 11,
           "rate": 0.9
         },
@@ -1039,12 +1029,7 @@
         {
           "champion": "Diana",
           "games": 9,
-          "rate": 0.8
-        },
-        {
-          "champion": "Taliyah",
-          "games": 9,
-          "rate": 0.8
+          "rate": 0.7
         },
         {
           "champion": "Elise",
@@ -1062,19 +1047,9 @@
           "rate": 0.6
         },
         {
-          "champion": "Nocturne",
+          "champion": "Locke",
           "games": 6,
           "rate": 0.5
-        },
-        {
-          "champion": "Ambessa",
-          "games": 5,
-          "rate": 0.4
-        },
-        {
-          "champion": "Locke",
-          "games": 5,
-          "rate": 0.4
         },
         {
           "champion": "Malphite",
@@ -1087,9 +1062,19 @@
           "rate": 0.4
         },
         {
-          "champion": "Zac",
+          "champion": "Nidalee",
           "games": 5,
           "rate": 0.4
+        },
+        {
+          "champion": "Nocturne",
+          "games": 5,
+          "rate": 0.4
+        },
+        {
+          "champion": "Ambessa",
+          "games": 4,
+          "rate": 0.3
         },
         {
           "champion": "Rengar",
@@ -1104,12 +1089,7 @@
         {
           "champion": "Ivern",
           "games": 3,
-          "rate": 0.3
-        },
-        {
-          "champion": "Nidalee",
-          "games": 3,
-          "rate": 0.3
+          "rate": 0.2
         },
         {
           "champion": "XinZhao",
@@ -1118,6 +1098,11 @@
         },
         {
           "champion": "Zaahen",
+          "games": 2,
+          "rate": 0.2
+        },
+        {
+          "champion": "Zac",
           "games": 2,
           "rate": 0.2
         },
@@ -1142,11 +1127,6 @@
           "rate": 0.1
         },
         {
-          "champion": "Nunu",
-          "games": 1,
-          "rate": 0.1
-        },
-        {
           "champion": "RekSai",
           "games": 1,
           "rate": 0.1
@@ -1159,205 +1139,230 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 68,
+          "games": 72,
           "picks": [
             {
               "champion": "Ambessa",
-              "games": 6,
-              "rate": 8.8
+              "games": 7,
+              "rate": 9.7
             },
             {
               "champion": "Talon",
               "games": 5,
-              "rate": 7.4
-            },
-            {
-              "champion": "Yasuo",
-              "games": 5,
-              "rate": 7.4
+              "rate": 6.9
             },
             {
               "champion": "Aatrox",
               "games": 4,
-              "rate": 5.9
+              "rate": 5.6
             },
             {
               "champion": "Camille",
               "games": 4,
-              "rate": 5.9
+              "rate": 5.6
             },
             {
               "champion": "Malphite",
               "games": 4,
-              "rate": 5.9
+              "rate": 5.6
+            },
+            {
+              "champion": "Yasuo",
+              "games": 4,
+              "rate": 5.6
             },
             {
               "champion": "DrMundo",
               "games": 3,
-              "rate": 4.4
+              "rate": 4.2
             },
             {
               "champion": "Jax",
               "games": 3,
-              "rate": 4.4
+              "rate": 4.2
+            },
+            {
+              "champion": "Jayce",
+              "games": 3,
+              "rate": 4.2
             },
             {
               "champion": "Renekton",
               "games": 3,
-              "rate": 4.4
+              "rate": 4.2
             },
             {
               "champion": "Tryndamere",
               "games": 3,
-              "rate": 4.4
+              "rate": 4.2
+            },
+            {
+              "champion": "Vladimir",
+              "games": 3,
+              "rate": 4.2
             },
             {
               "champion": "Garen",
               "games": 2,
-              "rate": 2.9
+              "rate": 2.8
             },
             {
               "champion": "Mordekaiser",
               "games": 2,
-              "rate": 2.9
+              "rate": 2.8
             },
             {
               "champion": "Nasus",
               "games": 2,
-              "rate": 2.9
+              "rate": 2.8
             },
             {
               "champion": "Ornn",
               "games": 2,
-              "rate": 2.9
+              "rate": 2.8
             },
             {
               "champion": "Pantheon",
               "games": 2,
-              "rate": 2.9
-            },
-            {
-              "champion": "Vladimir",
-              "games": 2,
-              "rate": 2.9
+              "rate": 2.8
             },
             {
               "champion": "Yone",
               "games": 2,
-              "rate": 2.9
-            },
-            {
-              "champion": "Zaahen",
-              "games": 2,
-              "rate": 2.9
+              "rate": 2.8
             },
             {
               "champion": "Akali",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
+            },
+            {
+              "champion": "Fiora",
+              "games": 1,
+              "rate": 1.4
             },
             {
               "champion": "Gangplank",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "Gragas",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "Irelia",
               "games": 1,
-              "rate": 1.5
-            },
-            {
-              "champion": "Jayce",
-              "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "KSante",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "Kayle",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
+            },
+            {
+              "champion": "LeeSin",
+              "games": 1,
+              "rate": 1.4
             },
             {
               "champion": "Olaf",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "Sett",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "Sion",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "Vayne",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
             },
             {
               "champion": "Volibear",
               "games": 1,
-              "rate": 1.5
+              "rate": 1.4
+            },
+            {
+              "champion": "Zaahen",
+              "games": 1,
+              "rate": 1.4
             }
           ]
         },
         "MID": {
-          "games": 192,
+          "games": 196,
           "picks": [
             {
               "champion": "Talon",
-              "games": 33,
-              "rate": 17.2
+              "games": 32,
+              "rate": 16.3
             },
             {
               "champion": "Ekko",
-              "games": 14,
-              "rate": 7.3
+              "games": 15,
+              "rate": 7.7
             },
             {
               "champion": "Viktor",
-              "games": 13,
-              "rate": 6.8
+              "games": 14,
+              "rate": 7.1
+            },
+            {
+              "champion": "Akali",
+              "games": 10,
+              "rate": 5.1
             },
             {
               "champion": "Leblanc",
               "games": 9,
-              "rate": 4.7
-            },
-            {
-              "champion": "Zed",
-              "games": 9,
-              "rate": 4.7
+              "rate": 4.6
             },
             {
               "champion": "Galio",
               "games": 8,
-              "rate": 4.2
+              "rate": 4.1
             },
             {
-              "champion": "Kassadin",
+              "champion": "Zed",
               "games": 8,
-              "rate": 4.2
+              "rate": 4.1
             },
             {
-              "champion": "Akali",
+              "champion": "Taliyah",
+              "games": 7,
+              "rate": 3.6
+            },
+            {
+              "champion": "TwistedFate",
+              "games": 7,
+              "rate": 3.6
+            },
+            {
+              "champion": "Vladimir",
               "games": 7,
               "rate": 3.6
             },
             {
               "champion": "Ahri",
+              "games": 6,
+              "rate": 3.1
+            },
+            {
+              "champion": "Aurora",
               "games": 6,
               "rate": 3.1
             },
@@ -1372,57 +1377,42 @@
               "rate": 3.1
             },
             {
-              "champion": "TwistedFate",
-              "games": 6,
-              "rate": 3.1
-            },
-            {
-              "champion": "Vladimir",
-              "games": 6,
-              "rate": 3.1
-            },
-            {
               "champion": "Yone",
-              "games": 5,
-              "rate": 2.6
+              "games": 6,
+              "rate": 3.1
             },
             {
-              "champion": "Aurora",
+              "champion": "Hwei",
               "games": 4,
-              "rate": 2.1
+              "rate": 2.0
             },
             {
-              "champion": "Sylas",
+              "champion": "Xerath",
               "games": 4,
-              "rate": 2.1
+              "rate": 2.0
             },
             {
               "champion": "Yasuo",
               "games": 4,
-              "rate": 2.1
-            },
-            {
-              "champion": "Aatrox",
-              "games": 3,
-              "rate": 1.6
-            },
-            {
-              "champion": "Hwei",
-              "games": 3,
-              "rate": 1.6
+              "rate": 2.0
             },
             {
               "champion": "Malzahar",
               "games": 3,
-              "rate": 1.6
+              "rate": 1.5
             },
             {
-              "champion": "Xerath",
+              "champion": "Sylas",
               "games": 3,
-              "rate": 1.6
+              "rate": 1.5
             },
             {
               "champion": "Irelia",
+              "games": 2,
+              "rate": 1.0
+            },
+            {
+              "champion": "Jayce",
               "games": 2,
               "rate": 1.0
             },
@@ -1442,12 +1432,12 @@
               "rate": 1.0
             },
             {
-              "champion": "Syndra",
+              "champion": "Qiyana",
               "games": 2,
               "rate": 1.0
             },
             {
-              "champion": "Taliyah",
+              "champion": "Syndra",
               "games": 2,
               "rate": 1.0
             },
@@ -1467,27 +1457,12 @@
               "rate": 0.5
             },
             {
-              "champion": "Azir",
-              "games": 1,
-              "rate": 0.5
-            },
-            {
-              "champion": "Corki",
-              "games": 1,
-              "rate": 0.5
-            },
-            {
               "champion": "Diana",
               "games": 1,
               "rate": 0.5
             },
             {
               "champion": "Gangplank",
-              "games": 1,
-              "rate": 0.5
-            },
-            {
-              "champion": "Jayce",
               "games": 1,
               "rate": 0.5
             },
@@ -1517,17 +1492,17 @@
               "rate": 0.5
             },
             {
-              "champion": "Qiyana",
-              "games": 1,
-              "rate": 0.5
-            },
-            {
               "champion": "Shyvana",
               "games": 1,
               "rate": 0.5
             },
             {
               "champion": "Sion",
+              "games": 1,
+              "rate": 0.5
+            },
+            {
+              "champion": "Tristana",
               "games": 1,
               "rate": 0.5
             },
@@ -1549,82 +1524,82 @@
           ]
         },
         "BOTTOM": {
-          "games": 84,
+          "games": 86,
           "picks": [
+            {
+              "champion": "Kaisa",
+              "games": 14,
+              "rate": 16.3
+            },
             {
               "champion": "Yunara",
               "games": 14,
-              "rate": 16.7
-            },
-            {
-              "champion": "Kaisa",
-              "games": 13,
-              "rate": 15.5
+              "rate": 16.3
             },
             {
               "champion": "Jhin",
               "games": 10,
-              "rate": 11.9
+              "rate": 11.6
             },
             {
               "champion": "Ezreal",
-              "games": 6,
-              "rate": 7.1
+              "games": 7,
+              "rate": 8.1
             },
             {
               "champion": "Aphelios",
               "games": 5,
-              "rate": 6.0
+              "rate": 5.8
             },
             {
               "champion": "Varus",
               "games": 3,
-              "rate": 3.6
+              "rate": 3.5
+            },
+            {
+              "champion": "Xayah",
+              "games": 3,
+              "rate": 3.5
             },
             {
               "champion": "Zeri",
               "games": 3,
-              "rate": 3.6
+              "rate": 3.5
             },
             {
               "champion": "Ashe",
               "games": 2,
-              "rate": 2.4
+              "rate": 2.3
             },
             {
               "champion": "Draven",
               "games": 2,
-              "rate": 2.4
+              "rate": 2.3
             },
             {
               "champion": "Jinx",
               "games": 2,
-              "rate": 2.4
+              "rate": 2.3
             },
             {
               "champion": "Karthus",
               "games": 2,
-              "rate": 2.4
+              "rate": 2.3
             },
             {
               "champion": "Lucian",
               "games": 2,
-              "rate": 2.4
+              "rate": 2.3
             },
             {
               "champion": "Smolder",
               "games": 2,
-              "rate": 2.4
+              "rate": 2.3
             },
             {
               "champion": "Viktor",
               "games": 2,
-              "rate": 2.4
-            },
-            {
-              "champion": "Xayah",
-              "games": 2,
-              "rate": 2.4
+              "rate": 2.3
             },
             {
               "champion": "Caitlyn",
@@ -1682,11 +1657,6 @@
               "rate": 1.2
             },
             {
-              "champion": "Xerath",
-              "games": 1,
-              "rate": 1.2
-            },
-            {
               "champion": "Yasuo",
               "games": 1,
               "rate": 1.2
@@ -1703,8 +1673,8 @@
           "picks": [
             {
               "champion": "Nautilus",
-              "games": 17,
-              "rate": 15.5
+              "games": 18,
+              "rate": 16.4
             },
             {
               "champion": "Bard",
@@ -1712,14 +1682,14 @@
               "rate": 13.6
             },
             {
-              "champion": "Alistar",
+              "champion": "Lulu",
               "games": 9,
               "rate": 8.2
             },
             {
-              "champion": "Lulu",
-              "games": 9,
-              "rate": 8.2
+              "champion": "Alistar",
+              "games": 8,
+              "rate": 7.3
             },
             {
               "champion": "Karma",
@@ -1872,7 +1842,7 @@
     },
     "MID": {
       "players": 6,
-      "mainLaneGames": 165,
+      "mainLaneGames": 166,
       "mainLaneNext": [
         {
           "champion": "Ekko",
@@ -1890,14 +1860,14 @@
           "rate": 2.4
         },
         {
-          "champion": "Fizz",
+          "champion": "Syndra",
           "games": 3,
           "rate": 1.8
         },
         {
-          "champion": "Syndra",
-          "games": 3,
-          "rate": 1.8
+          "champion": "Fizz",
+          "games": 2,
+          "rate": 1.2
         },
         {
           "champion": "Katarina",
@@ -1997,77 +1967,77 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 24,
+          "games": 23,
           "picks": [
             {
               "champion": "Malphite",
               "games": 5,
-              "rate": 20.8
+              "rate": 21.7
             },
             {
               "champion": "Talon",
               "games": 4,
-              "rate": 16.7
+              "rate": 17.4
             },
             {
               "champion": "Garen",
               "games": 2,
-              "rate": 8.3
+              "rate": 8.7
             },
             {
               "champion": "Jax",
               "games": 2,
-              "rate": 8.3
-            },
-            {
-              "champion": "Naafiri",
-              "games": 2,
-              "rate": 8.3
+              "rate": 8.7
             },
             {
               "champion": "Chogath",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             },
             {
               "champion": "DrMundo",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             },
             {
               "champion": "Karthus",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             },
             {
               "champion": "Kayle",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
+            },
+            {
+              "champion": "Naafiri",
+              "games": 1,
+              "rate": 4.3
             },
             {
               "champion": "Olaf",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             },
             {
               "champion": "Sett",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             },
             {
               "champion": "Tryndamere",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             },
             {
               "champion": "Volibear",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             },
             {
               "champion": "Zaahen",
               "games": 1,
-              "rate": 4.2
+              "rate": 4.3
             }
           ]
         },

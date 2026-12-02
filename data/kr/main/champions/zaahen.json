@@ -3,69 +3,34 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zaahen",
-  "updatedAt": "2026-12-01T21:25:08.083538+00:00",
-  "mainLane": "JUNGLE",
+  "updatedAt": "2026-12-02T21:33:10.331931+00:00",
+  "mainLane": "TOP",
   "players": 1,
-  "mainLaneGames": 30,
+  "mainLaneGames": 33,
   "mainLaneNext": [
     {
-      "champion": "XinZhao",
-      "games": 5,
-      "rate": 16.7
+      "champion": "Fiora",
+      "games": 10,
+      "rate": 30.3
     },
     {
-      "champion": "Shen",
-      "games": 3,
-      "rate": 10.0
+      "champion": "Camille",
+      "games": 7,
+      "rate": 21.2
     },
     {
-      "champion": "Ekko",
+      "champion": "Gwen",
       "games": 2,
-      "rate": 6.7
+      "rate": 6.1
     },
     {
-      "champion": "Graves",
+      "champion": "Jax",
       "games": 2,
-      "rate": 6.7
-    },
-    {
-      "champion": "Kindred",
-      "games": 2,
-      "rate": 6.7
-    },
-    {
-      "champion": "Vi",
-      "games": 2,
-      "rate": 6.7
-    },
-    {
-      "champion": "Chogath",
-      "games": 1,
-      "rate": 3.3
-    },
-    {
-      "champion": "Diana",
-      "games": 1,
-      "rate": 3.3
-    },
-    {
-      "champion": "Elise",
-      "games": 1,
-      "rate": 3.3
-    },
-    {
-      "champion": "Qiyana",
-      "games": 1,
-      "rate": 3.3
-    },
-    {
-      "champion": "Taliyah",
-      "games": 1,
-      "rate": 3.3
+      "rate": 6.1
     }
   ],
   "offLanes": {
-    "TOP": {
+    "JUNGLE": {
       "games": 0,
       "picks": []
     },
@@ -73,38 +38,84 @@
       "games": 2,
       "picks": [
         {
-          "champion": "Locke",
-          "games": 1,
-          "rate": 50.0
-        },
-        {
-          "champion": "Ryze",
-          "games": 1,
-          "rate": 50.0
+          "champion": "Gwen",
+          "games": 2,
+          "rate": 100.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 8,
-      "picks": [
-        {
-          "champion": "Varus",
-          "games": 6,
-          "rate": 75.0
-        },
-        {
-          "champion": "Ziggs",
-          "games": 2,
-          "rate": 25.0
-        }
-      ]
-    },
-    "UTILITY": {
       "games": 0,
       "picks": []
+    },
+    "UTILITY": {
+      "games": 5,
+      "picks": [
+        {
+          "champion": "Camille",
+          "games": 5,
+          "rate": 100.0
+        }
+      ]
     }
   },
   "byMainLane": {
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 33,
+      "mainLaneNext": [
+        {
+          "champion": "Fiora",
+          "games": 10,
+          "rate": 30.3
+        },
+        {
+          "champion": "Camille",
+          "games": 7,
+          "rate": 21.2
+        },
+        {
+          "champion": "Gwen",
+          "games": 2,
+          "rate": 6.1
+        },
+        {
+          "champion": "Jax",
+          "games": 2,
+          "rate": 6.1
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 0,
+          "picks": []
+        },
+        "MID": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Gwen",
+              "games": 2,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Camille",
+              "games": 5,
+              "rate": 100.0
+            }
+          ]
+        }
+      }
+    },
     "JUNGLE": {
       "players": 1,
       "mainLaneGames": 30,

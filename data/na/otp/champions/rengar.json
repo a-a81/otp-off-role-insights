@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rengar",
-  "updatedAt": "2026-12-01T19:38:36.764853+00:00",
+  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
   "mainLane": "JUNGLE",
   "players": 3,
   "mainLaneGames": 111,
@@ -180,37 +180,27 @@
     },
     "UTILITY": {
       "players": 1,
-      "mainLaneGames": 35,
+      "mainLaneGames": 38,
       "mainLaneNext": [
+        {
+          "champion": "Shen",
+          "games": 5,
+          "rate": 13.2
+        },
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 5.7
-        },
-        {
-          "champion": "Shen",
-          "games": 2,
-          "rate": 5.7
+          "rate": 5.3
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 5,
+          "games": 1,
           "picks": [
             {
               "champion": "RekSai",
-              "games": 3,
-              "rate": 60.0
-            },
-            {
-              "champion": "Rengar",
               "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Shen",
-              "games": 1,
-              "rate": 20.0
+              "rate": 100.0
             }
           ]
         },
@@ -219,8 +209,14 @@
           "picks": []
         },
         "MID": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Yasuo",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "BOTTOM": {
           "games": 0,

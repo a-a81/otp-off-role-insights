@@ -3,25 +3,30 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Morgana",
-  "updatedAt": "2026-12-01T21:25:11.384441+00:00",
+  "updatedAt": "2026-12-02T21:33:14.010114+00:00",
   "mainLane": "UTILITY",
   "players": 5,
-  "mainLaneGames": 142,
+  "mainLaneGames": 141,
   "mainLaneNext": [
+    {
+      "champion": "Blitzcrank",
+      "games": 7,
+      "rate": 5.0
+    },
     {
       "champion": "Nami",
       "games": 7,
-      "rate": 4.9
+      "rate": 5.0
     },
     {
       "champion": "Rell",
       "games": 7,
-      "rate": 4.9
+      "rate": 5.0
     },
     {
       "champion": "Lulu",
       "games": 6,
-      "rate": 4.2
+      "rate": 4.3
     },
     {
       "champion": "Leona",
@@ -30,16 +35,6 @@
     },
     {
       "champion": "Braum",
-      "games": 4,
-      "rate": 2.8
-    },
-    {
-      "champion": "Blitzcrank",
-      "games": 3,
-      "rate": 2.1
-    },
-    {
-      "champion": "Pantheon",
       "games": 3,
       "rate": 2.1
     },
@@ -49,22 +44,12 @@
       "rate": 1.4
     },
     {
-      "champion": "Milio",
-      "games": 2,
-      "rate": 1.4
-    },
-    {
       "champion": "Nautilus",
       "games": 2,
       "rate": 1.4
     },
     {
-      "champion": "Soraka",
-      "games": 2,
-      "rate": 1.4
-    },
-    {
-      "champion": "Velkoz",
+      "champion": "TahmKench",
       "games": 2,
       "rate": 1.4
     },
@@ -99,7 +84,17 @@
       "rate": 0.7
     },
     {
+      "champion": "Milio",
+      "games": 1,
+      "rate": 0.7
+    },
+    {
       "champion": "Neeko",
+      "games": 1,
+      "rate": 0.7
+    },
+    {
+      "champion": "Pantheon",
       "games": 1,
       "rate": 0.7
     },
@@ -114,12 +109,12 @@
       "rate": 0.7
     },
     {
-      "champion": "Renata",
+      "champion": "Seraphine",
       "games": 1,
       "rate": 0.7
     },
     {
-      "champion": "Seraphine",
+      "champion": "Soraka",
       "games": 1,
       "rate": 0.7
     },
@@ -127,16 +122,31 @@
       "champion": "Thresh",
       "games": 1,
       "rate": 0.7
+    },
+    {
+      "champion": "Velkoz",
+      "games": 1,
+      "rate": 0.7
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 3,
+      "games": 5,
       "picks": [
         {
           "champion": "Ambessa",
           "games": 3,
-          "rate": 100.0
+          "rate": 60.0
+        },
+        {
+          "champion": "Graves",
+          "games": 1,
+          "rate": 20.0
+        },
+        {
+          "champion": "Jax",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     },
@@ -161,37 +171,37 @@
       ]
     },
     "MID": {
-      "games": 16,
+      "games": 18,
       "picks": [
         {
           "champion": "Ahri",
           "games": 9,
-          "rate": 56.2
+          "rate": 50.0
         },
         {
           "champion": "Morgana",
-          "games": 3,
-          "rate": 18.8
-        },
-        {
-          "champion": "Corki",
-          "games": 1,
-          "rate": 6.2
+          "games": 5,
+          "rate": 27.8
         },
         {
           "champion": "Ekko",
           "games": 1,
-          "rate": 6.2
+          "rate": 5.6
+        },
+        {
+          "champion": "Jax",
+          "games": 1,
+          "rate": 5.6
         },
         {
           "champion": "Vex",
           "games": 1,
-          "rate": 6.2
+          "rate": 5.6
         },
         {
           "champion": "Viktor",
           "games": 1,
-          "rate": 6.2
+          "rate": 5.6
         }
       ]
     },
@@ -239,22 +249,27 @@
   "byMainLane": {
     "UTILITY": {
       "players": 5,
-      "mainLaneGames": 142,
+      "mainLaneGames": 141,
       "mainLaneNext": [
+        {
+          "champion": "Blitzcrank",
+          "games": 7,
+          "rate": 5.0
+        },
         {
           "champion": "Nami",
           "games": 7,
-          "rate": 4.9
+          "rate": 5.0
         },
         {
           "champion": "Rell",
           "games": 7,
-          "rate": 4.9
+          "rate": 5.0
         },
         {
           "champion": "Lulu",
           "games": 6,
-          "rate": 4.2
+          "rate": 4.3
         },
         {
           "champion": "Leona",
@@ -263,16 +278,6 @@
         },
         {
           "champion": "Braum",
-          "games": 4,
-          "rate": 2.8
-        },
-        {
-          "champion": "Blitzcrank",
-          "games": 3,
-          "rate": 2.1
-        },
-        {
-          "champion": "Pantheon",
           "games": 3,
           "rate": 2.1
         },
@@ -282,22 +287,12 @@
           "rate": 1.4
         },
         {
-          "champion": "Milio",
-          "games": 2,
-          "rate": 1.4
-        },
-        {
           "champion": "Nautilus",
           "games": 2,
           "rate": 1.4
         },
         {
-          "champion": "Soraka",
-          "games": 2,
-          "rate": 1.4
-        },
-        {
-          "champion": "Velkoz",
+          "champion": "TahmKench",
           "games": 2,
           "rate": 1.4
         },
@@ -332,7 +327,17 @@
           "rate": 0.7
         },
         {
+          "champion": "Milio",
+          "games": 1,
+          "rate": 0.7
+        },
+        {
           "champion": "Neeko",
+          "games": 1,
+          "rate": 0.7
+        },
+        {
+          "champion": "Pantheon",
           "games": 1,
           "rate": 0.7
         },
@@ -347,12 +352,12 @@
           "rate": 0.7
         },
         {
-          "champion": "Renata",
+          "champion": "Seraphine",
           "games": 1,
           "rate": 0.7
         },
         {
-          "champion": "Seraphine",
+          "champion": "Soraka",
           "games": 1,
           "rate": 0.7
         },
@@ -360,16 +365,31 @@
           "champion": "Thresh",
           "games": 1,
           "rate": 0.7
+        },
+        {
+          "champion": "Velkoz",
+          "games": 1,
+          "rate": 0.7
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 3,
+          "games": 5,
           "picks": [
             {
               "champion": "Ambessa",
               "games": 3,
-              "rate": 100.0
+              "rate": 60.0
+            },
+            {
+              "champion": "Graves",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Jax",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         },
@@ -394,37 +414,37 @@
           ]
         },
         "MID": {
-          "games": 16,
+          "games": 18,
           "picks": [
             {
               "champion": "Ahri",
               "games": 9,
-              "rate": 56.2
+              "rate": 50.0
             },
             {
               "champion": "Morgana",
-              "games": 3,
-              "rate": 18.8
-            },
-            {
-              "champion": "Corki",
-              "games": 1,
-              "rate": 6.2
+              "games": 5,
+              "rate": 27.8
             },
             {
               "champion": "Ekko",
               "games": 1,
-              "rate": 6.2
+              "rate": 5.6
+            },
+            {
+              "champion": "Jax",
+              "games": 1,
+              "rate": 5.6
             },
             {
               "champion": "Vex",
               "games": 1,
-              "rate": 6.2
+              "rate": 5.6
             },
             {
               "champion": "Viktor",
               "games": 1,
-              "rate": 6.2
+              "rate": 5.6
             }
           ]
         },

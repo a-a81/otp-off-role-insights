@@ -3,106 +3,276 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lux",
-  "updatedAt": "2026-12-01T19:38:36.764853+00:00",
-  "mainLane": "UTILITY",
+  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "mainLane": "BOTTOM",
   "players": 2,
-  "mainLaneGames": 48,
+  "mainLaneGames": 54,
   "mainLaneNext": [
     {
-      "champion": "Lulu",
+      "champion": "Lucian",
+      "games": 8,
+      "rate": 14.8
+    },
+    {
+      "champion": "Jinx",
+      "games": 4,
+      "rate": 7.4
+    },
+    {
+      "champion": "Corki",
       "games": 3,
-      "rate": 6.2
+      "rate": 5.6
     },
     {
-      "champion": "Seraphine",
-      "games": 2,
-      "rate": 4.2
+      "champion": "Ezreal",
+      "games": 3,
+      "rate": 5.6
     },
     {
-      "champion": "Janna",
+      "champion": "Caitlyn",
       "games": 1,
-      "rate": 2.1
+      "rate": 1.9
     },
     {
-      "champion": "Orianna",
+      "champion": "Kaisa",
       "games": 1,
-      "rate": 2.1
+      "rate": 1.9
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 0,
-      "picks": []
-    },
-    "JUNGLE": {
-      "games": 0,
-      "picks": []
-    },
-    "MID": {
-      "games": 4,
+      "games": 5,
       "picks": [
         {
-          "champion": "Lux",
-          "games": 3,
-          "rate": 75.0
+          "champion": "Camille",
+          "games": 1,
+          "rate": 20.0
         },
         {
-          "champion": "Ezreal",
+          "champion": "Lucian",
           "games": 1,
-          "rate": 25.0
+          "rate": 20.0
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 20.0
+        },
+        {
+          "champion": "Pantheon",
+          "games": 1,
+          "rate": 20.0
+        },
+        {
+          "champion": "Quinn",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     },
-    "BOTTOM": {
-      "games": 27,
+    "JUNGLE": {
+      "games": 2,
       "picks": [
         {
+          "champion": "Diana",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
+          "champion": "Graves",
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
+    },
+    "MID": {
+      "games": 2,
+      "picks": [
+        {
+          "champion": "Ahri",
+          "games": 1,
+          "rate": 50.0
+        },
+        {
           "champion": "Lux",
-          "games": 23,
-          "rate": 85.2
+          "games": 1,
+          "rate": 50.0
+        }
+      ]
+    },
+    "UTILITY": {
+      "games": 15,
+      "picks": [
+        {
+          "champion": "Seraphine",
+          "games": 11,
+          "rate": 73.3
         },
         {
-          "champion": "Ziggs",
+          "champion": "Lux",
           "games": 2,
-          "rate": 7.4
+          "rate": 13.3
         },
         {
-          "champion": "Jhin",
+          "champion": "Karma",
           "games": 1,
-          "rate": 3.7
+          "rate": 6.7
         },
         {
-          "champion": "Mel",
+          "champion": "Sona",
           "games": 1,
-          "rate": 3.7
+          "rate": 6.7
         }
       ]
     }
   },
   "byMainLane": {
+    "BOTTOM": {
+      "players": 2,
+      "mainLaneGames": 54,
+      "mainLaneNext": [
+        {
+          "champion": "Lucian",
+          "games": 8,
+          "rate": 14.8
+        },
+        {
+          "champion": "Jinx",
+          "games": 4,
+          "rate": 7.4
+        },
+        {
+          "champion": "Corki",
+          "games": 3,
+          "rate": 5.6
+        },
+        {
+          "champion": "Ezreal",
+          "games": 3,
+          "rate": 5.6
+        },
+        {
+          "champion": "Caitlyn",
+          "games": 1,
+          "rate": 1.9
+        },
+        {
+          "champion": "Kaisa",
+          "games": 1,
+          "rate": 1.9
+        }
+      ],
+      "offLanes": {
+        "TOP": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Camille",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Lucian",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Pantheon",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Quinn",
+              "games": 1,
+              "rate": 20.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Diana",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Graves",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 2,
+          "picks": [
+            {
+              "champion": "Ahri",
+              "games": 1,
+              "rate": 50.0
+            },
+            {
+              "champion": "Lux",
+              "games": 1,
+              "rate": 50.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 15,
+          "picks": [
+            {
+              "champion": "Seraphine",
+              "games": 11,
+              "rate": 73.3
+            },
+            {
+              "champion": "Lux",
+              "games": 2,
+              "rate": 13.3
+            },
+            {
+              "champion": "Karma",
+              "games": 1,
+              "rate": 6.7
+            },
+            {
+              "champion": "Sona",
+              "games": 1,
+              "rate": 6.7
+            }
+          ]
+        }
+      }
+    },
     "UTILITY": {
       "players": 2,
-      "mainLaneGames": 48,
+      "mainLaneGames": 50,
       "mainLaneNext": [
         {
           "champion": "Lulu",
           "games": 3,
-          "rate": 6.2
+          "rate": 6.0
         },
         {
           "champion": "Seraphine",
           "games": 2,
-          "rate": 4.2
+          "rate": 4.0
         },
         {
           "champion": "Janna",
           "games": 1,
-          "rate": 2.1
+          "rate": 2.0
         },
         {
           "champion": "Orianna",
           "games": 1,
-          "rate": 2.1
+          "rate": 2.0
         }
       ],
       "offLanes": {
@@ -130,72 +300,27 @@
           ]
         },
         "BOTTOM": {
-          "games": 27,
+          "games": 25,
           "picks": [
             {
               "champion": "Lux",
-              "games": 23,
-              "rate": 85.2
+              "games": 21,
+              "rate": 84.0
             },
             {
               "champion": "Ziggs",
               "games": 2,
-              "rate": 7.4
+              "rate": 8.0
             },
             {
               "champion": "Jhin",
               "games": 1,
-              "rate": 3.7
+              "rate": 4.0
             },
             {
               "champion": "Mel",
               "games": 1,
-              "rate": 3.7
-            }
-          ]
-        }
-      }
-    },
-    "BOTTOM": {
-      "players": 1,
-      "mainLaneGames": 23,
-      "mainLaneNext": [],
-      "offLanes": {
-        "TOP": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Camille",
-              "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 50.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 0,
-          "picks": []
-        },
-        "MID": {
-          "games": 0,
-          "picks": []
-        },
-        "UTILITY": {
-          "games": 14,
-          "picks": [
-            {
-              "champion": "Seraphine",
-              "games": 11,
-              "rate": 78.6
-            },
-            {
-              "champion": "Lux",
-              "games": 3,
-              "rate": 21.4
+              "rate": 4.0
             }
           ]
         }

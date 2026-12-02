@@ -3,40 +3,55 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "DrMundo",
-  "updatedAt": "2026-12-01T19:38:36.764853+00:00",
+  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
   "mainLane": "TOP",
-  "players": 2,
-  "mainLaneGames": 54,
+  "players": 3,
+  "mainLaneGames": 85,
   "mainLaneNext": [
     {
       "champion": "Darius",
-      "games": 10,
-      "rate": 18.5
+      "games": 21,
+      "rate": 24.7
+    },
+    {
+      "champion": "Garen",
+      "games": 6,
+      "rate": 7.1
     },
     {
       "champion": "Kayle",
       "games": 2,
-      "rate": 3.7
+      "rate": 2.4
     },
     {
       "champion": "Chogath",
       "games": 1,
-      "rate": 1.9
+      "rate": 1.2
     },
     {
       "champion": "Gragas",
       "games": 1,
-      "rate": 1.9
+      "rate": 1.2
     },
     {
       "champion": "Malphite",
       "games": 1,
-      "rate": 1.9
+      "rate": 1.2
+    },
+    {
+      "champion": "Ornn",
+      "games": 1,
+      "rate": 1.2
     },
     {
       "champion": "Vayne",
       "games": 1,
-      "rate": 1.9
+      "rate": 1.2
+    },
+    {
+      "champion": "Yorick",
+      "games": 1,
+      "rate": 1.2
     }
   ],
   "offLanes": {
@@ -66,75 +81,115 @@
       ]
     },
     "MID": {
-      "games": 5,
+      "games": 10,
       "picks": [
         {
           "champion": "DrMundo",
-          "games": 5,
-          "rate": 100.0
+          "games": 6,
+          "rate": 60.0
+        },
+        {
+          "champion": "Garen",
+          "games": 2,
+          "rate": 20.0
+        },
+        {
+          "champion": "Malphite",
+          "games": 1,
+          "rate": 10.0
+        },
+        {
+          "champion": "Sett",
+          "games": 1,
+          "rate": 10.0
         }
       ]
     },
     "BOTTOM": {
-      "games": 1,
-      "picks": [
-        {
-          "champion": "Viktor",
-          "games": 1,
-          "rate": 100.0
-        }
-      ]
-    },
-    "UTILITY": {
       "games": 2,
       "picks": [
         {
-          "champion": "Blitzcrank",
+          "champion": "AurelionSol",
           "games": 1,
           "rate": 50.0
         },
         {
-          "champion": "Taric",
+          "champion": "Viktor",
           "games": 1,
           "rate": 50.0
+        }
+      ]
+    },
+    "UTILITY": {
+      "games": 5,
+      "picks": [
+        {
+          "champion": "DrMundo",
+          "games": 3,
+          "rate": 60.0
+        },
+        {
+          "champion": "Blitzcrank",
+          "games": 1,
+          "rate": 20.0
+        },
+        {
+          "champion": "Taric",
+          "games": 1,
+          "rate": 20.0
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 2,
-      "mainLaneGames": 54,
+      "players": 3,
+      "mainLaneGames": 85,
       "mainLaneNext": [
         {
           "champion": "Darius",
-          "games": 10,
-          "rate": 18.5
+          "games": 21,
+          "rate": 24.7
+        },
+        {
+          "champion": "Garen",
+          "games": 6,
+          "rate": 7.1
         },
         {
           "champion": "Kayle",
           "games": 2,
-          "rate": 3.7
+          "rate": 2.4
         },
         {
           "champion": "Chogath",
           "games": 1,
-          "rate": 1.9
+          "rate": 1.2
         },
         {
           "champion": "Gragas",
           "games": 1,
-          "rate": 1.9
+          "rate": 1.2
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 1.9
+          "rate": 1.2
+        },
+        {
+          "champion": "Ornn",
+          "games": 1,
+          "rate": 1.2
         },
         {
           "champion": "Vayne",
           "games": 1,
-          "rate": 1.9
+          "rate": 1.2
+        },
+        {
+          "champion": "Yorick",
+          "games": 1,
+          "rate": 1.2
         }
       ],
       "offLanes": {
@@ -164,37 +219,62 @@
           ]
         },
         "MID": {
-          "games": 5,
+          "games": 10,
           "picks": [
             {
               "champion": "DrMundo",
-              "games": 5,
-              "rate": 100.0
+              "games": 6,
+              "rate": 60.0
+            },
+            {
+              "champion": "Garen",
+              "games": 2,
+              "rate": 20.0
+            },
+            {
+              "champion": "Malphite",
+              "games": 1,
+              "rate": 10.0
+            },
+            {
+              "champion": "Sett",
+              "games": 1,
+              "rate": 10.0
             }
           ]
         },
         "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Viktor",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
           "games": 2,
           "picks": [
             {
-              "champion": "Blitzcrank",
+              "champion": "AurelionSol",
               "games": 1,
               "rate": 50.0
             },
             {
-              "champion": "Taric",
+              "champion": "Viktor",
               "games": 1,
               "rate": 50.0
+            }
+          ]
+        },
+        "UTILITY": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "DrMundo",
+              "games": 3,
+              "rate": 60.0
+            },
+            {
+              "champion": "Blitzcrank",
+              "games": 1,
+              "rate": 20.0
+            },
+            {
+              "champion": "Taric",
+              "games": 1,
+              "rate": 20.0
             }
           ]
         }

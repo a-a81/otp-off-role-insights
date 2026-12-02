@@ -3,26 +3,31 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Sona",
-  "updatedAt": "2026-12-01T19:38:36.764853+00:00",
+  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
   "mainLane": "UTILITY",
   "players": 5,
-  "mainLaneGames": 150,
+  "mainLaneGames": 155,
   "mainLaneNext": [
     {
       "champion": "Seraphine",
       "games": 1,
-      "rate": 0.7
+      "rate": 0.6
     },
     {
       "champion": "Soraka",
       "games": 1,
-      "rate": 0.7
+      "rate": 0.6
     }
   ],
   "offLanes": {
     "TOP": {
       "games": 5,
       "picks": [
+        {
+          "champion": "Aurora",
+          "games": 1,
+          "rate": 20.0
+        },
         {
           "champion": "Lulu",
           "games": 1,
@@ -40,11 +45,6 @@
         },
         {
           "champion": "Vladimir",
-          "games": 1,
-          "rate": 20.0
-        },
-        {
-          "champion": "Zeri",
           "games": 1,
           "rate": 20.0
         }
@@ -81,77 +81,77 @@
       ]
     },
     "MID": {
-      "games": 8,
+      "games": 6,
       "picks": [
-        {
-          "champion": "Quinn",
-          "games": 3,
-          "rate": 37.5
-        },
         {
           "champion": "TwistedFate",
           "games": 2,
-          "rate": 25.0
+          "rate": 33.3
+        },
+        {
+          "champion": "Quinn",
+          "games": 1,
+          "rate": 16.7
         },
         {
           "champion": "Seraphine",
           "games": 1,
-          "rate": 12.5
+          "rate": 16.7
         },
         {
           "champion": "Sona",
           "games": 1,
-          "rate": 12.5
+          "rate": 16.7
         },
         {
           "champion": "Vladimir",
           "games": 1,
-          "rate": 12.5
+          "rate": 16.7
         }
       ]
     },
     "BOTTOM": {
-      "games": 18,
+      "games": 15,
       "picks": [
         {
           "champion": "Sona",
           "games": 4,
-          "rate": 22.2
+          "rate": 26.7
         },
         {
           "champion": "Aurora",
           "games": 3,
-          "rate": 16.7
+          "rate": 20.0
         },
         {
           "champion": "Mel",
-          "games": 3,
-          "rate": 16.7
-        },
-        {
-          "champion": "Morgana",
           "games": 2,
-          "rate": 11.1
-        },
-        {
-          "champion": "Quinn",
-          "games": 2,
-          "rate": 11.1
+          "rate": 13.3
         },
         {
           "champion": "Zeri",
           "games": 2,
-          "rate": 11.1
+          "rate": 13.3
         },
         {
           "champion": "Hwei",
           "games": 1,
-          "rate": 5.6
+          "rate": 6.7
+        },
+        {
+          "champion": "Morgana",
+          "games": 1,
+          "rate": 6.7
+        },
+        {
+          "champion": "Quinn",
+          "games": 1,
+          "rate": 6.7
         },
         {
           "champion": "Seraphine",
           "games": 1,
-          "rate": 5.6
+          "rate": 6.7
         }
       ]
     }
@@ -159,23 +159,28 @@
   "byMainLane": {
     "UTILITY": {
       "players": 5,
-      "mainLaneGames": 150,
+      "mainLaneGames": 155,
       "mainLaneNext": [
         {
           "champion": "Seraphine",
           "games": 1,
-          "rate": 0.7
+          "rate": 0.6
         },
         {
           "champion": "Soraka",
           "games": 1,
-          "rate": 0.7
+          "rate": 0.6
         }
       ],
       "offLanes": {
         "TOP": {
           "games": 5,
           "picks": [
+            {
+              "champion": "Aurora",
+              "games": 1,
+              "rate": 20.0
+            },
             {
               "champion": "Lulu",
               "games": 1,
@@ -193,11 +198,6 @@
             },
             {
               "champion": "Vladimir",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Zeri",
               "games": 1,
               "rate": 20.0
             }
@@ -234,77 +234,77 @@
           ]
         },
         "MID": {
-          "games": 8,
+          "games": 6,
           "picks": [
-            {
-              "champion": "Quinn",
-              "games": 3,
-              "rate": 37.5
-            },
             {
               "champion": "TwistedFate",
               "games": 2,
-              "rate": 25.0
+              "rate": 33.3
+            },
+            {
+              "champion": "Quinn",
+              "games": 1,
+              "rate": 16.7
             },
             {
               "champion": "Seraphine",
               "games": 1,
-              "rate": 12.5
+              "rate": 16.7
             },
             {
               "champion": "Sona",
               "games": 1,
-              "rate": 12.5
+              "rate": 16.7
             },
             {
               "champion": "Vladimir",
               "games": 1,
-              "rate": 12.5
+              "rate": 16.7
             }
           ]
         },
         "BOTTOM": {
-          "games": 18,
+          "games": 15,
           "picks": [
             {
               "champion": "Sona",
               "games": 4,
-              "rate": 22.2
+              "rate": 26.7
             },
             {
               "champion": "Aurora",
               "games": 3,
-              "rate": 16.7
+              "rate": 20.0
             },
             {
               "champion": "Mel",
-              "games": 3,
-              "rate": 16.7
-            },
-            {
-              "champion": "Morgana",
               "games": 2,
-              "rate": 11.1
-            },
-            {
-              "champion": "Quinn",
-              "games": 2,
-              "rate": 11.1
+              "rate": 13.3
             },
             {
               "champion": "Zeri",
               "games": 2,
-              "rate": 11.1
+              "rate": 13.3
             },
             {
               "champion": "Hwei",
               "games": 1,
-              "rate": 5.6
+              "rate": 6.7
+            },
+            {
+              "champion": "Morgana",
+              "games": 1,
+              "rate": 6.7
+            },
+            {
+              "champion": "Quinn",
+              "games": 1,
+              "rate": 6.7
             },
             {
               "champion": "Seraphine",
               "games": 1,
-              "rate": 5.6
+              "rate": 6.7
             }
           ]
         }

@@ -3,25 +3,30 @@
   "platform": "JP1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Singed",
-  "updatedAt": "2026-12-01T20:43:44.015474+00:00",
+  "updatedAt": "2026-12-02T20:50:28.218624+00:00",
   "mainLane": "TOP",
-  "players": 11,
-  "mainLaneGames": 338,
+  "players": 12,
+  "mainLaneGames": 363,
   "mainLaneNext": [
     {
       "champion": "Malphite",
-      "games": 5,
-      "rate": 1.5
+      "games": 8,
+      "rate": 2.2
     },
     {
       "champion": "Ornn",
       "games": 5,
-      "rate": 1.5
+      "rate": 1.4
+    },
+    {
+      "champion": "Sion",
+      "games": 4,
+      "rate": 1.1
     },
     {
       "champion": "Shen",
       "games": 3,
-      "rate": 0.9
+      "rate": 0.8
     },
     {
       "champion": "Nasus",
@@ -34,17 +39,7 @@
       "rate": 0.6
     },
     {
-      "champion": "Sion",
-      "games": 2,
-      "rate": 0.6
-    },
-    {
       "champion": "Ambessa",
-      "games": 1,
-      "rate": 0.3
-    },
-    {
-      "champion": "DrMundo",
       "games": 1,
       "rate": 0.3
     },
@@ -67,71 +62,91 @@
       "champion": "Trundle",
       "games": 1,
       "rate": 0.3
+    },
+    {
+      "champion": "Urgot",
+      "games": 1,
+      "rate": 0.3
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 6,
+      "games": 19,
       "picks": [
+        {
+          "champion": "Zyra",
+          "games": 10,
+          "rate": 52.6
+        },
         {
           "champion": "Singed",
           "games": 3,
-          "rate": 50.0
+          "rate": 15.8
         },
         {
           "champion": "Chogath",
           "games": 2,
-          "rate": 33.3
+          "rate": 10.5
         },
         {
           "champion": "Evelynn",
           "games": 1,
-          "rate": 16.7
+          "rate": 5.3
+        },
+        {
+          "champion": "Ivern",
+          "games": 1,
+          "rate": 5.3
+        },
+        {
+          "champion": "Nocturne",
+          "games": 1,
+          "rate": 5.3
+        },
+        {
+          "champion": "Shyvana",
+          "games": 1,
+          "rate": 5.3
         }
       ]
     },
     "MID": {
-      "games": 43,
+      "games": 42,
       "picks": [
         {
           "champion": "Singed",
           "games": 32,
-          "rate": 74.4
+          "rate": 76.2
         },
         {
           "champion": "Swain",
           "games": 3,
-          "rate": 7.0
+          "rate": 7.1
         },
         {
           "champion": "Vex",
           "games": 3,
-          "rate": 7.0
+          "rate": 7.1
         },
         {
           "champion": "Ekko",
           "games": 1,
-          "rate": 2.3
+          "rate": 2.4
         },
         {
           "champion": "Fizz",
           "games": 1,
-          "rate": 2.3
+          "rate": 2.4
         },
         {
           "champion": "Galio",
           "games": 1,
-          "rate": 2.3
-        },
-        {
-          "champion": "Hwei",
-          "games": 1,
-          "rate": 2.3
+          "rate": 2.4
         },
         {
           "champion": "Sion",
           "games": 1,
-          "rate": 2.3
+          "rate": 2.4
         }
       ]
     },
@@ -166,80 +181,85 @@
       ]
     },
     "UTILITY": {
-      "games": 28,
+      "games": 29,
       "picks": [
         {
           "champion": "Singed",
           "games": 9,
-          "rate": 32.1
+          "rate": 31.0
+        },
+        {
+          "champion": "Nautilus",
+          "games": 4,
+          "rate": 13.8
         },
         {
           "champion": "Thresh",
           "games": 4,
-          "rate": 14.3
+          "rate": 13.8
         },
         {
           "champion": "JarvanIV",
           "games": 3,
-          "rate": 10.7
-        },
-        {
-          "champion": "Nautilus",
-          "games": 3,
-          "rate": 10.7
+          "rate": 10.3
         },
         {
           "champion": "Yuumi",
           "games": 3,
-          "rate": 10.7
+          "rate": 10.3
         },
         {
           "champion": "Swain",
           "games": 2,
-          "rate": 7.1
+          "rate": 6.9
         },
         {
           "champion": "Amumu",
           "games": 1,
-          "rate": 3.6
+          "rate": 3.4
         },
         {
           "champion": "Blitzcrank",
           "games": 1,
-          "rate": 3.6
+          "rate": 3.4
         },
         {
           "champion": "Nunu",
           "games": 1,
-          "rate": 3.6
+          "rate": 3.4
         },
         {
           "champion": "Rakan",
           "games": 1,
-          "rate": 3.6
+          "rate": 3.4
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 11,
-      "mainLaneGames": 338,
+      "players": 12,
+      "mainLaneGames": 363,
       "mainLaneNext": [
         {
           "champion": "Malphite",
-          "games": 5,
-          "rate": 1.5
+          "games": 8,
+          "rate": 2.2
         },
         {
           "champion": "Ornn",
           "games": 5,
-          "rate": 1.5
+          "rate": 1.4
+        },
+        {
+          "champion": "Sion",
+          "games": 4,
+          "rate": 1.1
         },
         {
           "champion": "Shen",
           "games": 3,
-          "rate": 0.9
+          "rate": 0.8
         },
         {
           "champion": "Nasus",
@@ -252,17 +272,7 @@
           "rate": 0.6
         },
         {
-          "champion": "Sion",
-          "games": 2,
-          "rate": 0.6
-        },
-        {
           "champion": "Ambessa",
-          "games": 1,
-          "rate": 0.3
-        },
-        {
-          "champion": "DrMundo",
           "games": 1,
           "rate": 0.3
         },
@@ -285,71 +295,91 @@
           "champion": "Trundle",
           "games": 1,
           "rate": 0.3
+        },
+        {
+          "champion": "Urgot",
+          "games": 1,
+          "rate": 0.3
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 6,
+          "games": 19,
           "picks": [
+            {
+              "champion": "Zyra",
+              "games": 10,
+              "rate": 52.6
+            },
             {
               "champion": "Singed",
               "games": 3,
-              "rate": 50.0
+              "rate": 15.8
             },
             {
               "champion": "Chogath",
               "games": 2,
-              "rate": 33.3
+              "rate": 10.5
             },
             {
               "champion": "Evelynn",
               "games": 1,
-              "rate": 16.7
+              "rate": 5.3
+            },
+            {
+              "champion": "Ivern",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Nocturne",
+              "games": 1,
+              "rate": 5.3
+            },
+            {
+              "champion": "Shyvana",
+              "games": 1,
+              "rate": 5.3
             }
           ]
         },
         "MID": {
-          "games": 43,
+          "games": 42,
           "picks": [
             {
               "champion": "Singed",
               "games": 32,
-              "rate": 74.4
+              "rate": 76.2
             },
             {
               "champion": "Swain",
               "games": 3,
-              "rate": 7.0
+              "rate": 7.1
             },
             {
               "champion": "Vex",
               "games": 3,
-              "rate": 7.0
+              "rate": 7.1
             },
             {
               "champion": "Ekko",
               "games": 1,
-              "rate": 2.3
+              "rate": 2.4
             },
             {
               "champion": "Fizz",
               "games": 1,
-              "rate": 2.3
+              "rate": 2.4
             },
             {
               "champion": "Galio",
               "games": 1,
-              "rate": 2.3
-            },
-            {
-              "champion": "Hwei",
-              "games": 1,
-              "rate": 2.3
+              "rate": 2.4
             },
             {
               "champion": "Sion",
               "games": 1,
-              "rate": 2.3
+              "rate": 2.4
             }
           ]
         },
@@ -384,57 +414,57 @@
           ]
         },
         "UTILITY": {
-          "games": 28,
+          "games": 29,
           "picks": [
             {
               "champion": "Singed",
               "games": 9,
-              "rate": 32.1
+              "rate": 31.0
+            },
+            {
+              "champion": "Nautilus",
+              "games": 4,
+              "rate": 13.8
             },
             {
               "champion": "Thresh",
               "games": 4,
-              "rate": 14.3
+              "rate": 13.8
             },
             {
               "champion": "JarvanIV",
               "games": 3,
-              "rate": 10.7
-            },
-            {
-              "champion": "Nautilus",
-              "games": 3,
-              "rate": 10.7
+              "rate": 10.3
             },
             {
               "champion": "Yuumi",
               "games": 3,
-              "rate": 10.7
+              "rate": 10.3
             },
             {
               "champion": "Swain",
               "games": 2,
-              "rate": 7.1
+              "rate": 6.9
             },
             {
               "champion": "Amumu",
               "games": 1,
-              "rate": 3.6
+              "rate": 3.4
             },
             {
               "champion": "Blitzcrank",
               "games": 1,
-              "rate": 3.6
+              "rate": 3.4
             },
             {
               "champion": "Nunu",
               "games": 1,
-              "rate": 3.6
+              "rate": 3.4
             },
             {
               "champion": "Rakan",
               "games": 1,
-              "rate": 3.6
+              "rate": 3.4
             }
           ]
         }
@@ -442,15 +472,15 @@
     },
     "MID": {
       "players": 2,
-      "mainLaneGames": 61,
+      "mainLaneGames": 60,
       "mainLaneNext": [],
       "offLanes": {
         "TOP": {
-          "games": 11,
+          "games": 12,
           "picks": [
             {
               "champion": "Singed",
-              "games": 11,
+              "games": 12,
               "rate": 100.0
             }
           ]
@@ -560,17 +590,22 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 18,
+          "games": 19,
           "picks": [
             {
               "champion": "Singed",
               "games": 17,
-              "rate": 94.4
+              "rate": 89.5
             },
             {
               "champion": "Olaf",
               "games": 1,
-              "rate": 5.6
+              "rate": 5.3
+            },
+            {
+              "champion": "Teemo",
+              "games": 1,
+              "rate": 5.3
             }
           ]
         },
@@ -579,14 +614,8 @@
           "picks": []
         },
         "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Singed",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         },
         "UTILITY": {
           "games": 1,

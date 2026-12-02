@@ -3,40 +3,55 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Teemo",
-  "updatedAt": "2026-12-01T21:25:08.083538+00:00",
+  "updatedAt": "2026-12-02T21:33:10.331931+00:00",
   "mainLane": "TOP",
-  "players": 5,
-  "mainLaneGames": 166,
+  "players": 6,
+  "mainLaneGames": 199,
   "mainLaneNext": [
+    {
+      "champion": "Corki",
+      "games": 3,
+      "rate": 1.5
+    },
     {
       "champion": "Maokai",
       "games": 3,
-      "rate": 1.8
-    },
-    {
-      "champion": "Corki",
-      "games": 2,
-      "rate": 1.2
+      "rate": 1.5
     },
     {
       "champion": "Malphite",
       "games": 2,
-      "rate": 1.2
+      "rate": 1.0
+    },
+    {
+      "champion": "Cassiopeia",
+      "games": 1,
+      "rate": 0.5
     },
     {
       "champion": "Jayce",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.5
     },
     {
       "champion": "Kennen",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.5
     },
     {
       "champion": "Quinn",
       "games": 1,
-      "rate": 0.6
+      "rate": 0.5
+    },
+    {
+      "champion": "Senna",
+      "games": 1,
+      "rate": 0.5
+    },
+    {
+      "champion": "Soraka",
+      "games": 1,
+      "rate": 0.5
     }
   ],
   "offLanes": {
@@ -56,11 +71,11 @@
       ]
     },
     "MID": {
-      "games": 9,
+      "games": 11,
       "picks": [
         {
           "champion": "Teemo",
-          "games": 9,
+          "games": 11,
           "rate": 100.0
         }
       ]
@@ -81,70 +96,85 @@
       ]
     },
     "UTILITY": {
-      "games": 17,
+      "games": 22,
       "picks": [
         {
           "champion": "Maokai",
-          "games": 11,
-          "rate": 64.7
+          "games": 12,
+          "rate": 54.5
+        },
+        {
+          "champion": "Teemo",
+          "games": 6,
+          "rate": 27.3
         },
         {
           "champion": "Camille",
           "games": 2,
-          "rate": 11.8
-        },
-        {
-          "champion": "Teemo",
-          "games": 2,
-          "rate": 11.8
+          "rate": 9.1
         },
         {
           "champion": "Karma",
           "games": 1,
-          "rate": 5.9
+          "rate": 4.5
         },
         {
           "champion": "Lulu",
           "games": 1,
-          "rate": 5.9
+          "rate": 4.5
         }
       ]
     }
   },
   "byMainLane": {
     "TOP": {
-      "players": 5,
-      "mainLaneGames": 166,
+      "players": 6,
+      "mainLaneGames": 199,
       "mainLaneNext": [
+        {
+          "champion": "Corki",
+          "games": 3,
+          "rate": 1.5
+        },
         {
           "champion": "Maokai",
           "games": 3,
-          "rate": 1.8
-        },
-        {
-          "champion": "Corki",
-          "games": 2,
-          "rate": 1.2
+          "rate": 1.5
         },
         {
           "champion": "Malphite",
           "games": 2,
-          "rate": 1.2
+          "rate": 1.0
+        },
+        {
+          "champion": "Cassiopeia",
+          "games": 1,
+          "rate": 0.5
         },
         {
           "champion": "Jayce",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.5
         },
         {
           "champion": "Kennen",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.5
         },
         {
           "champion": "Quinn",
           "games": 1,
-          "rate": 0.6
+          "rate": 0.5
+        },
+        {
+          "champion": "Senna",
+          "games": 1,
+          "rate": 0.5
+        },
+        {
+          "champion": "Soraka",
+          "games": 1,
+          "rate": 0.5
         }
       ],
       "offLanes": {
@@ -164,11 +194,11 @@
           ]
         },
         "MID": {
-          "games": 9,
+          "games": 11,
           "picks": [
             {
               "champion": "Teemo",
-              "games": 9,
+              "games": 11,
               "rate": 100.0
             }
           ]
@@ -189,32 +219,32 @@
           ]
         },
         "UTILITY": {
-          "games": 17,
+          "games": 22,
           "picks": [
             {
               "champion": "Maokai",
-              "games": 11,
-              "rate": 64.7
+              "games": 12,
+              "rate": 54.5
+            },
+            {
+              "champion": "Teemo",
+              "games": 6,
+              "rate": 27.3
             },
             {
               "champion": "Camille",
               "games": 2,
-              "rate": 11.8
-            },
-            {
-              "champion": "Teemo",
-              "games": 2,
-              "rate": 11.8
+              "rate": 9.1
             },
             {
               "champion": "Karma",
               "games": 1,
-              "rate": 5.9
+              "rate": 4.5
             },
             {
               "champion": "Lulu",
               "games": 1,
-              "rate": 5.9
+              "rate": 4.5
             }
           ]
         }
