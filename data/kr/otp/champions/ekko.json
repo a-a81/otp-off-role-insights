@@ -3,10 +3,10 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Ekko",
-  "updatedAt": "2026-12-02T21:33:10.331931+00:00",
+  "updatedAt": "2026-12-04T05:10:17.151196+00:00",
   "mainLane": "MID",
   "players": 4,
-  "mainLaneGames": 126,
+  "mainLaneGames": 125,
   "mainLaneNext": [
     {
       "champion": "Galio",
@@ -31,17 +31,17 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 2,
+      "games": 3,
       "picks": [
         {
           "champion": "Ekko",
-          "games": 1,
-          "rate": 50.0
+          "games": 2,
+          "rate": 66.7
         },
         {
           "champion": "Pantheon",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
         }
       ]
     },
@@ -71,47 +71,42 @@
       ]
     },
     "BOTTOM": {
-      "games": 10,
+      "games": 11,
       "picks": [
         {
           "champion": "Ekko",
-          "games": 9,
-          "rate": 90.0
+          "games": 10,
+          "rate": 90.9
         },
         {
           "champion": "Yunara",
           "games": 1,
-          "rate": 10.0
+          "rate": 9.1
         }
       ]
     },
     "UTILITY": {
-      "games": 15,
+      "games": 14,
       "picks": [
         {
           "champion": "Braum",
           "games": 5,
-          "rate": 33.3
+          "rate": 35.7
         },
         {
           "champion": "Ekko",
           "games": 5,
-          "rate": 33.3
+          "rate": 35.7
         },
         {
           "champion": "Pantheon",
           "games": 3,
-          "rate": 20.0
+          "rate": 21.4
         },
         {
           "champion": "Maokai",
           "games": 1,
-          "rate": 6.7
-        },
-        {
-          "champion": "Yuumi",
-          "games": 1,
-          "rate": 6.7
+          "rate": 7.1
         }
       ]
     }
@@ -119,7 +114,7 @@
   "byMainLane": {
     "MID": {
       "players": 4,
-      "mainLaneGames": 126,
+      "mainLaneGames": 125,
       "mainLaneNext": [
         {
           "champion": "Galio",
@@ -144,17 +139,17 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 2,
+          "games": 3,
           "picks": [
             {
               "champion": "Ekko",
-              "games": 1,
-              "rate": 50.0
+              "games": 2,
+              "rate": 66.7
             },
             {
               "champion": "Pantheon",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             }
           ]
         },
@@ -184,47 +179,42 @@
           ]
         },
         "BOTTOM": {
-          "games": 10,
+          "games": 11,
           "picks": [
             {
               "champion": "Ekko",
-              "games": 9,
-              "rate": 90.0
+              "games": 10,
+              "rate": 90.9
             },
             {
               "champion": "Yunara",
               "games": 1,
-              "rate": 10.0
+              "rate": 9.1
             }
           ]
         },
         "UTILITY": {
-          "games": 15,
+          "games": 14,
           "picks": [
             {
               "champion": "Braum",
               "games": 5,
-              "rate": 33.3
+              "rate": 35.7
             },
             {
               "champion": "Ekko",
               "games": 5,
-              "rate": 33.3
+              "rate": 35.7
             },
             {
               "champion": "Pantheon",
               "games": 3,
-              "rate": 20.0
+              "rate": 21.4
             },
             {
               "champion": "Maokai",
               "games": 1,
-              "rate": 6.7
-            },
-            {
-              "champion": "Yuumi",
-              "games": 1,
-              "rate": 6.7
+              "rate": 7.1
             }
           ]
         }
@@ -232,12 +222,17 @@
     },
     "JUNGLE": {
       "players": 2,
-      "mainLaneGames": 71,
+      "mainLaneGames": 70,
       "mainLaneNext": [
         {
           "champion": "Qiyana",
           "games": 3,
-          "rate": 4.2
+          "rate": 4.3
+        },
+        {
+          "champion": "Viego",
+          "games": 1,
+          "rate": 1.4
         }
       ],
       "offLanes": {
@@ -255,12 +250,12 @@
           "games": 6,
           "picks": [
             {
-              "champion": "Ekko",
+              "champion": "Yone",
               "games": 3,
               "rate": 50.0
             },
             {
-              "champion": "Yone",
+              "champion": "Ekko",
               "games": 2,
               "rate": 33.3
             },
@@ -276,8 +271,14 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Braum",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         }
       }
     }

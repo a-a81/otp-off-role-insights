@@ -3,20 +3,15 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Aatrox",
-  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "updatedAt": "2026-12-04T05:07:49.217207+00:00",
   "mainLane": "TOP",
   "players": 1,
-  "mainLaneGames": 35,
+  "mainLaneGames": 34,
   "mainLaneNext": [
     {
       "champion": "Camille",
       "games": 4,
-      "rate": 11.4
-    },
-    {
-      "champion": "Zaahen",
-      "games": 2,
-      "rate": 5.7
+      "rate": 11.8
     },
     {
       "champion": "Chogath",
@@ -27,12 +22,23 @@
       "champion": "Ornn",
       "games": 1,
       "rate": 2.9
+    },
+    {
+      "champion": "Zaahen",
+      "games": 1,
+      "rate": 2.9
     }
   ],
   "offLanes": {
     "JUNGLE": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Aatrox",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "MID": {
       "games": 1,
@@ -73,17 +79,12 @@
   "byMainLane": {
     "TOP": {
       "players": 1,
-      "mainLaneGames": 35,
+      "mainLaneGames": 34,
       "mainLaneNext": [
         {
           "champion": "Camille",
           "games": 4,
-          "rate": 11.4
-        },
-        {
-          "champion": "Zaahen",
-          "games": 2,
-          "rate": 5.7
+          "rate": 11.8
         },
         {
           "champion": "Chogath",
@@ -94,12 +95,23 @@
           "champion": "Ornn",
           "games": 1,
           "rate": 2.9
+        },
+        {
+          "champion": "Zaahen",
+          "games": 1,
+          "rate": 2.9
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Aatrox",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "MID": {
           "games": 1,
@@ -140,7 +152,7 @@
     },
     "JUNGLE": {
       "players": 1,
-      "mainLaneGames": 32,
+      "mainLaneGames": 33,
       "mainLaneNext": [],
       "offLanes": {
         "TOP": {
@@ -173,14 +185,8 @@
           "picks": []
         },
         "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Jhin",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
+          "games": 0,
+          "picks": []
         },
         "UTILITY": {
           "games": 0,

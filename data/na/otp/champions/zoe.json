@@ -3,20 +3,20 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Zoe",
-  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "updatedAt": "2026-12-04T05:07:49.217207+00:00",
   "mainLane": "MID",
   "players": 5,
-  "mainLaneGames": 130,
+  "mainLaneGames": 129,
   "mainLaneNext": [
-    {
-      "champion": "Viktor",
-      "games": 7,
-      "rate": 5.4
-    },
     {
       "champion": "Mel",
       "games": 6,
-      "rate": 4.6
+      "rate": 4.7
+    },
+    {
+      "champion": "Viktor",
+      "games": 3,
+      "rate": 2.3
     },
     {
       "champion": "Yone",
@@ -26,10 +26,20 @@
     {
       "champion": "Azir",
       "games": 2,
-      "rate": 1.5
+      "rate": 1.6
     },
     {
       "champion": "Anivia",
+      "games": 1,
+      "rate": 0.8
+    },
+    {
+      "champion": "Aurora",
+      "games": 1,
+      "rate": 0.8
+    },
+    {
+      "champion": "Sylas",
       "games": 1,
       "rate": 0.8
     },
@@ -41,37 +51,47 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 32,
+      "games": 33,
       "picks": [
         {
           "champion": "Sett",
           "games": 15,
-          "rate": 46.9
+          "rate": 45.5
         },
         {
           "champion": "Zoe",
           "games": 12,
-          "rate": 37.5
+          "rate": 36.4
         },
         {
           "champion": "Fiora",
           "games": 3,
-          "rate": 9.4
+          "rate": 9.1
         },
         {
           "champion": "Sion",
           "games": 2,
-          "rate": 6.2
+          "rate": 6.1
+        },
+        {
+          "champion": "Yone",
+          "games": 1,
+          "rate": 3.0
         }
       ]
     },
     "JUNGLE": {
-      "games": 2,
+      "games": 3,
       "picks": [
         {
           "champion": "XinZhao",
           "games": 2,
-          "rate": 100.0
+          "rate": 66.7
+        },
+        {
+          "champion": "Karthus",
+          "games": 1,
+          "rate": 33.3
         }
       ]
     },
@@ -111,22 +131,22 @@
       ]
     },
     "UTILITY": {
-      "games": 21,
+      "games": 20,
       "picks": [
         {
           "champion": "Anivia",
           "games": 12,
-          "rate": 57.1
+          "rate": 60.0
         },
         {
           "champion": "Zoe",
-          "games": 7,
-          "rate": 33.3
+          "games": 6,
+          "rate": 30.0
         },
         {
           "champion": "Yuumi",
           "games": 2,
-          "rate": 9.5
+          "rate": 10.0
         }
       ]
     }
@@ -134,17 +154,17 @@
   "byMainLane": {
     "MID": {
       "players": 5,
-      "mainLaneGames": 130,
+      "mainLaneGames": 129,
       "mainLaneNext": [
-        {
-          "champion": "Viktor",
-          "games": 7,
-          "rate": 5.4
-        },
         {
           "champion": "Mel",
           "games": 6,
-          "rate": 4.6
+          "rate": 4.7
+        },
+        {
+          "champion": "Viktor",
+          "games": 3,
+          "rate": 2.3
         },
         {
           "champion": "Yone",
@@ -154,10 +174,20 @@
         {
           "champion": "Azir",
           "games": 2,
-          "rate": 1.5
+          "rate": 1.6
         },
         {
           "champion": "Anivia",
+          "games": 1,
+          "rate": 0.8
+        },
+        {
+          "champion": "Aurora",
+          "games": 1,
+          "rate": 0.8
+        },
+        {
+          "champion": "Sylas",
           "games": 1,
           "rate": 0.8
         },
@@ -169,37 +199,47 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 32,
+          "games": 33,
           "picks": [
             {
               "champion": "Sett",
               "games": 15,
-              "rate": 46.9
+              "rate": 45.5
             },
             {
               "champion": "Zoe",
               "games": 12,
-              "rate": 37.5
+              "rate": 36.4
             },
             {
               "champion": "Fiora",
               "games": 3,
-              "rate": 9.4
+              "rate": 9.1
             },
             {
               "champion": "Sion",
               "games": 2,
-              "rate": 6.2
+              "rate": 6.1
+            },
+            {
+              "champion": "Yone",
+              "games": 1,
+              "rate": 3.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 2,
+          "games": 3,
           "picks": [
             {
               "champion": "XinZhao",
               "games": 2,
-              "rate": 100.0
+              "rate": 66.7
+            },
+            {
+              "champion": "Karthus",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         },
@@ -239,22 +279,22 @@
           ]
         },
         "UTILITY": {
-          "games": 21,
+          "games": 20,
           "picks": [
             {
               "champion": "Anivia",
               "games": 12,
-              "rate": 57.1
+              "rate": 60.0
             },
             {
               "champion": "Zoe",
-              "games": 7,
-              "rate": 33.3
+              "games": 6,
+              "rate": 30.0
             },
             {
               "champion": "Yuumi",
               "games": 2,
-              "rate": 9.5
+              "rate": 10.0
             }
           ]
         }
@@ -262,20 +302,10 @@
     },
     "TOP": {
       "players": 2,
-      "mainLaneGames": 58,
+      "mainLaneGames": 59,
       "mainLaneNext": [
         {
-          "champion": "Ambessa",
-          "games": 3,
-          "rate": 5.2
-        },
-        {
           "champion": "Ahri",
-          "games": 1,
-          "rate": 1.7
-        },
-        {
-          "champion": "Akali",
           "games": 1,
           "rate": 1.7
         },
@@ -285,12 +315,12 @@
           "rate": 1.7
         },
         {
-          "champion": "Malphite",
+          "champion": "Malzahar",
           "games": 1,
           "rate": 1.7
         },
         {
-          "champion": "Malzahar",
+          "champion": "Mel",
           "games": 1,
           "rate": 1.7
         },
@@ -302,32 +332,27 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 4,
+          "games": 3,
           "picks": [
             {
               "champion": "Evelynn",
               "games": 3,
-              "rate": 75.0
-            },
-            {
-              "champion": "Sylas",
-              "games": 1,
-              "rate": 25.0
+              "rate": 100.0
             }
           ]
         },
         "MID": {
-          "games": 15,
+          "games": 14,
           "picks": [
             {
               "champion": "Zoe",
-              "games": 13,
-              "rate": 86.7
+              "games": 12,
+              "rate": 85.7
             },
             {
               "champion": "Orianna",
               "games": 2,
-              "rate": 13.3
+              "rate": 14.3
             }
           ]
         },
@@ -336,11 +361,11 @@
           "picks": []
         },
         "UTILITY": {
-          "games": 2,
+          "games": 3,
           "picks": [
             {
               "champion": "Zoe",
-              "games": 2,
+              "games": 3,
               "rate": 100.0
             }
           ]

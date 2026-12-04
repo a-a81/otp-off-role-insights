@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Neeko",
-  "updatedAt": "2026-12-02T21:33:14.010114+00:00",
+  "updatedAt": "2026-12-04T05:10:20.158598+00:00",
   "mainLane": "UTILITY",
   "players": 6,
   "mainLaneGames": 210,
@@ -27,6 +27,11 @@
       "champion": "Nautilus",
       "games": 2,
       "rate": 1.0
+    },
+    {
+      "champion": "Alistar",
+      "games": 1,
+      "rate": 0.5
     },
     {
       "champion": "Morgana",
@@ -119,6 +124,11 @@
           "champion": "Nautilus",
           "games": 2,
           "rate": 1.0
+        },
+        {
+          "champion": "Alistar",
+          "games": 1,
+          "rate": 0.5
         },
         {
           "champion": "Morgana",
@@ -252,32 +262,27 @@
     },
     "TOP": {
       "players": 1,
-      "mainLaneGames": 22,
+      "mainLaneGames": 24,
       "mainLaneNext": [
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 4.5
+          "rate": 4.2
         },
         {
           "champion": "Vayne",
           "games": 1,
-          "rate": 4.5
+          "rate": 4.2
         }
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 2,
+          "games": 1,
           "picks": [
-            {
-              "champion": "Karthus",
-              "games": 1,
-              "rate": 50.0
-            },
             {
               "champion": "Neeko",
               "games": 1,
-              "rate": 50.0
+              "rate": 100.0
             }
           ]
         },
@@ -292,17 +297,17 @@
           ]
         },
         "BOTTOM": {
-          "games": 11,
+          "games": 10,
           "picks": [
             {
               "champion": "Neeko",
-              "games": 10,
-              "rate": 90.9
+              "games": 9,
+              "rate": 90.0
             },
             {
               "champion": "Vayne",
               "games": 1,
-              "rate": 9.1
+              "rate": 10.0
             }
           ]
         },

@@ -3,25 +3,25 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Nasus",
-  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "updatedAt": "2026-12-04T05:07:49.217207+00:00",
   "mainLane": "MID",
   "players": 2,
-  "mainLaneGames": 49,
+  "mainLaneGames": 48,
   "mainLaneNext": [
     {
       "champion": "Viktor",
       "games": 4,
-      "rate": 8.2
+      "rate": 8.3
     },
     {
       "champion": "Veigar",
       "games": 3,
-      "rate": 6.1
+      "rate": 6.2
     },
     {
       "champion": "Xerath",
       "games": 1,
-      "rate": 2.0
+      "rate": 2.1
     }
   ],
   "offLanes": {
@@ -70,17 +70,17 @@
       ]
     },
     "UTILITY": {
-      "games": 4,
+      "games": 5,
       "picks": [
         {
           "champion": "Thresh",
-          "games": 3,
-          "rate": 75.0
+          "games": 4,
+          "rate": 80.0
         },
         {
           "champion": "Karma",
           "games": 1,
-          "rate": 25.0
+          "rate": 20.0
         }
       ]
     }
@@ -88,22 +88,22 @@
   "byMainLane": {
     "MID": {
       "players": 2,
-      "mainLaneGames": 49,
+      "mainLaneGames": 48,
       "mainLaneNext": [
         {
           "champion": "Viktor",
           "games": 4,
-          "rate": 8.2
+          "rate": 8.3
         },
         {
           "champion": "Veigar",
           "games": 3,
-          "rate": 6.1
+          "rate": 6.2
         },
         {
           "champion": "Xerath",
           "games": 1,
-          "rate": 2.0
+          "rate": 2.1
         }
       ],
       "offLanes": {
@@ -152,19 +152,65 @@
           ]
         },
         "UTILITY": {
-          "games": 4,
+          "games": 5,
           "picks": [
             {
               "champion": "Thresh",
-              "games": 3,
-              "rate": 75.0
+              "games": 4,
+              "rate": 80.0
             },
             {
               "champion": "Karma",
               "games": 1,
-              "rate": 25.0
+              "rate": 20.0
             }
           ]
+        }
+      }
+    },
+    "TOP": {
+      "players": 1,
+      "mainLaneGames": 34,
+      "mainLaneNext": [
+        {
+          "champion": "DrMundo",
+          "games": 1,
+          "rate": 2.9
+        },
+        {
+          "champion": "Maokai",
+          "games": 1,
+          "rate": 2.9
+        }
+      ],
+      "offLanes": {
+        "JUNGLE": {
+          "games": 5,
+          "picks": [
+            {
+              "champion": "Shyvana",
+              "games": 5,
+              "rate": 100.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Nasus",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 0,
+          "picks": []
+        },
+        "UTILITY": {
+          "games": 0,
+          "picks": []
         }
       }
     }

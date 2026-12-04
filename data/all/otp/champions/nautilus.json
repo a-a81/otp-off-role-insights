@@ -3,60 +3,70 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Nautilus",
-  "updatedAt": "2026-12-02T21:33:14.010114+00:00",
+  "updatedAt": "2026-12-04T05:10:20.158598+00:00",
   "mainLane": "UTILITY",
-  "players": 2,
-  "mainLaneGames": 76,
+  "players": 3,
+  "mainLaneGames": 105,
   "mainLaneNext": [
     {
       "champion": "Renata",
       "games": 8,
-      "rate": 10.5
+      "rate": 7.6
     },
     {
       "champion": "Leona",
-      "games": 3,
-      "rate": 3.9
+      "games": 6,
+      "rate": 5.7
     },
     {
       "champion": "Alistar",
-      "games": 1,
-      "rate": 1.3
+      "games": 3,
+      "rate": 2.9
+    },
+    {
+      "champion": "Karma",
+      "games": 2,
+      "rate": 1.9
     },
     {
       "champion": "Braum",
       "games": 1,
-      "rate": 1.3
+      "rate": 1.0
     },
     {
       "champion": "Morgana",
       "games": 1,
-      "rate": 1.3
+      "rate": 1.0
     },
     {
       "champion": "Rell",
       "games": 1,
-      "rate": 1.3
+      "rate": 1.0
     },
     {
       "champion": "Zyra",
       "games": 1,
-      "rate": 1.3
+      "rate": 1.0
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 2,
+      "games": 3,
       "picks": [
         {
           "champion": "Garen",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
         },
         {
           "champion": "Malphite",
           "games": 1,
-          "rate": 50.0
+          "rate": 33.3
+        },
+        {
+          "champion": "Poppy",
+          "games": 1,
+          "rate": 33.3
         }
       ]
     },
@@ -71,74 +81,105 @@
       ]
     },
     "MID": {
-      "games": 0,
-      "picks": []
-    },
-    "BOTTOM": {
       "games": 1,
       "picks": [
         {
-          "champion": "MissFortune",
+          "champion": "Ahri",
           "games": 1,
           "rate": 100.0
+        }
+      ]
+    },
+    "BOTTOM": {
+      "games": 10,
+      "picks": [
+        {
+          "champion": "Caitlyn",
+          "games": 4,
+          "rate": 40.0
+        },
+        {
+          "champion": "Corki",
+          "games": 4,
+          "rate": 40.0
+        },
+        {
+          "champion": "Jinx",
+          "games": 1,
+          "rate": 10.0
+        },
+        {
+          "champion": "MissFortune",
+          "games": 1,
+          "rate": 10.0
         }
       ]
     }
   },
   "byMainLane": {
     "UTILITY": {
-      "players": 2,
-      "mainLaneGames": 76,
+      "players": 3,
+      "mainLaneGames": 105,
       "mainLaneNext": [
         {
           "champion": "Renata",
           "games": 8,
-          "rate": 10.5
+          "rate": 7.6
         },
         {
           "champion": "Leona",
-          "games": 3,
-          "rate": 3.9
+          "games": 6,
+          "rate": 5.7
         },
         {
           "champion": "Alistar",
-          "games": 1,
-          "rate": 1.3
+          "games": 3,
+          "rate": 2.9
+        },
+        {
+          "champion": "Karma",
+          "games": 2,
+          "rate": 1.9
         },
         {
           "champion": "Braum",
           "games": 1,
-          "rate": 1.3
+          "rate": 1.0
         },
         {
           "champion": "Morgana",
           "games": 1,
-          "rate": 1.3
+          "rate": 1.0
         },
         {
           "champion": "Rell",
           "games": 1,
-          "rate": 1.3
+          "rate": 1.0
         },
         {
           "champion": "Zyra",
           "games": 1,
-          "rate": 1.3
+          "rate": 1.0
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 2,
+          "games": 3,
           "picks": [
             {
               "champion": "Garen",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
             },
             {
               "champion": "Malphite",
               "games": 1,
-              "rate": 50.0
+              "rate": 33.3
+            },
+            {
+              "champion": "Poppy",
+              "games": 1,
+              "rate": 33.3
             }
           ]
         },
@@ -153,16 +194,37 @@
           ]
         },
         "MID": {
-          "games": 0,
-          "picks": []
-        },
-        "BOTTOM": {
           "games": 1,
           "picks": [
             {
-              "champion": "MissFortune",
+              "champion": "Ahri",
               "games": 1,
               "rate": 100.0
+            }
+          ]
+        },
+        "BOTTOM": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Caitlyn",
+              "games": 4,
+              "rate": 40.0
+            },
+            {
+              "champion": "Corki",
+              "games": 4,
+              "rate": 40.0
+            },
+            {
+              "champion": "Jinx",
+              "games": 1,
+              "rate": 10.0
+            },
+            {
+              "champion": "MissFortune",
+              "games": 1,
+              "rate": 10.0
             }
           ]
         }

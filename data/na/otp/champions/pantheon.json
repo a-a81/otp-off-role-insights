@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Pantheon",
-  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "updatedAt": "2026-12-04T05:07:49.217207+00:00",
   "mainLane": "TOP",
   "players": 1,
   "mainLaneGames": 37,
@@ -89,20 +89,26 @@
     "MID": {
       "players": 1,
       "mainLaneGames": 26,
-      "mainLaneNext": [],
+      "mainLaneNext": [
+        {
+          "champion": "Ahri",
+          "games": 1,
+          "rate": 3.8
+        }
+      ],
       "offLanes": {
         "TOP": {
-          "games": 6,
+          "games": 5,
           "picks": [
             {
               "champion": "Pantheon",
-              "games": 5,
-              "rate": 83.3
+              "games": 4,
+              "rate": 80.0
             },
             {
               "champion": "Ahri",
               "games": 1,
-              "rate": 16.7
+              "rate": 20.0
             }
           ]
         },
@@ -117,17 +123,17 @@
           ]
         },
         "BOTTOM": {
-          "games": 3,
+          "games": 4,
           "picks": [
             {
               "champion": "Pantheon",
-              "games": 2,
-              "rate": 66.7
+              "games": 3,
+              "rate": 75.0
             },
             {
               "champion": "Yasuo",
               "games": 1,
-              "rate": 33.3
+              "rate": 25.0
             }
           ]
         },

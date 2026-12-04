@@ -3,20 +3,20 @@
   "platform": "KR",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Lulu",
-  "updatedAt": "2026-12-02T21:33:10.331931+00:00",
+  "updatedAt": "2026-12-04T05:10:17.151196+00:00",
   "mainLane": "UTILITY",
   "players": 3,
-  "mainLaneGames": 115,
+  "mainLaneGames": 114,
   "mainLaneNext": [
     {
       "champion": "Rakan",
-      "games": 10,
-      "rate": 8.7
+      "games": 8,
+      "rate": 7.0
     },
     {
       "champion": "Karma",
-      "games": 5,
-      "rate": 4.3
+      "games": 4,
+      "rate": 3.5
     },
     {
       "champion": "Nami",
@@ -26,13 +26,19 @@
     {
       "champion": "Seraphine",
       "games": 2,
-      "rate": 1.7
+      "rate": 1.8
     }
   ],
   "offLanes": {
     "TOP": {
-      "games": 0,
-      "picks": []
+      "games": 1,
+      "picks": [
+        {
+          "champion": "Jayce",
+          "games": 1,
+          "rate": 100.0
+        }
+      ]
     },
     "JUNGLE": {
       "games": 0,
@@ -71,17 +77,17 @@
   "byMainLane": {
     "UTILITY": {
       "players": 3,
-      "mainLaneGames": 115,
+      "mainLaneGames": 114,
       "mainLaneNext": [
         {
           "champion": "Rakan",
-          "games": 10,
-          "rate": 8.7
+          "games": 8,
+          "rate": 7.0
         },
         {
           "champion": "Karma",
-          "games": 5,
-          "rate": 4.3
+          "games": 4,
+          "rate": 3.5
         },
         {
           "champion": "Nami",
@@ -91,13 +97,19 @@
         {
           "champion": "Seraphine",
           "games": 2,
-          "rate": 1.7
+          "rate": 1.8
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 0,
-          "picks": []
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Jayce",
+              "games": 1,
+              "rate": 100.0
+            }
+          ]
         },
         "JUNGLE": {
           "games": 0,
@@ -129,84 +141,6 @@
               "champion": "Zeri",
               "games": 1,
               "rate": 20.0
-            }
-          ]
-        }
-      }
-    },
-    "TOP": {
-      "players": 1,
-      "mainLaneGames": 29,
-      "mainLaneNext": [
-        {
-          "champion": "Corki",
-          "games": 3,
-          "rate": 10.3
-        },
-        {
-          "champion": "Quinn",
-          "games": 2,
-          "rate": 6.9
-        },
-        {
-          "champion": "Vayne",
-          "games": 1,
-          "rate": 3.4
-        }
-      ],
-      "offLanes": {
-        "JUNGLE": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Nocturne",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 5,
-          "picks": [
-            {
-              "champion": "Lulu",
-              "games": 3,
-              "rate": 60.0
-            },
-            {
-              "champion": "Leblanc",
-              "games": 1,
-              "rate": 20.0
-            },
-            {
-              "champion": "Viktor",
-              "games": 1,
-              "rate": 20.0
-            }
-          ]
-        },
-        "BOTTOM": {
-          "games": 1,
-          "picks": [
-            {
-              "champion": "Corki",
-              "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "UTILITY": {
-          "games": 4,
-          "picks": [
-            {
-              "champion": "Lulu",
-              "games": 3,
-              "rate": 75.0
-            },
-            {
-              "champion": "Karma",
-              "games": 1,
-              "rate": 25.0
             }
           ]
         }

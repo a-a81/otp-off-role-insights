@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Veigar",
-  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "updatedAt": "2026-12-04T05:07:49.217207+00:00",
   "mainLane": "MID",
   "players": 3,
   "mainLaneGames": 82,
@@ -312,28 +312,33 @@
     },
     "BOTTOM": {
       "players": 1,
-      "mainLaneGames": 28,
-      "mainLaneNext": [
-        {
-          "champion": "Lux",
-          "games": 1,
-          "rate": 3.6
-        }
-      ],
+      "mainLaneGames": 29,
+      "mainLaneNext": [],
       "offLanes": {
         "TOP": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
               "champion": "Veigar",
-              "games": 2,
+              "games": 1,
               "rate": 100.0
             }
           ]
         },
         "JUNGLE": {
-          "games": 0,
-          "picks": []
+          "games": 3,
+          "picks": [
+            {
+              "champion": "Locke",
+              "games": 2,
+              "rate": 66.7
+            },
+            {
+              "champion": "Graves",
+              "games": 1,
+              "rate": 33.3
+            }
+          ]
         },
         "MID": {
           "games": 5,
@@ -346,17 +351,12 @@
           ]
         },
         "UTILITY": {
-          "games": 4,
+          "games": 1,
           "picks": [
             {
-              "champion": "Lux",
-              "games": 2,
-              "rate": 50.0
-            },
-            {
               "champion": "Nautilus",
-              "games": 2,
-              "rate": 50.0
+              "games": 1,
+              "rate": 100.0
             }
           ]
         }

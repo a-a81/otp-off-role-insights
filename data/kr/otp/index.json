@@ -3,11 +3,11 @@
   "platform": "KR",
   "profile": "otp",
   "queue": "RANKED_SOLO_5x5",
-  "updatedAt": "2026-12-02T21:33:10.331931+00:00",
+  "updatedAt": "2026-12-04T05:10:17.151196+00:00",
   "matchesPerPlayer": 40,
   "minMainGames": 15,
   "minRate": 0.75,
-  "qualifiedPlayers": 341,
+  "qualifiedPlayers": 340,
   "champions": [
     {
       "champion": "Jax",
@@ -28,10 +28,10 @@
       "file": "champions/cassiopeia.json"
     },
     {
-      "champion": "Zoe",
-      "mainLane": "MID",
+      "champion": "Kindred",
+      "mainLane": "JUNGLE",
       "players": 8,
-      "file": "champions/zoe.json"
+      "file": "champions/kindred.json"
     },
     {
       "champion": "KSante",
@@ -52,16 +52,22 @@
       "file": "champions/zed.json"
     },
     {
-      "champion": "Kindred",
-      "mainLane": "JUNGLE",
-      "players": 6,
-      "file": "champions/kindred.json"
-    },
-    {
       "champion": "Teemo",
       "mainLane": "TOP",
       "players": 6,
       "file": "champions/teemo.json"
+    },
+    {
+      "champion": "Vladimir",
+      "mainLane": "MID",
+      "players": 6,
+      "file": "champions/vladimir.json"
+    },
+    {
+      "champion": "Zoe",
+      "mainLane": "MID",
+      "players": 6,
+      "file": "champions/zoe.json"
     },
     {
       "champion": "Fizz",
@@ -76,22 +82,10 @@
       "file": "champions/galio.json"
     },
     {
-      "champion": "Gangplank",
-      "mainLane": "TOP",
-      "players": 5,
-      "file": "champions/gangplank.json"
-    },
-    {
       "champion": "Hwei",
       "mainLane": "BOTTOM",
       "players": 5,
       "file": "champions/hwei.json"
-    },
-    {
-      "champion": "Lux",
-      "mainLane": "MID",
-      "players": 5,
-      "file": "champions/lux.json"
     },
     {
       "champion": "Maokai",
@@ -124,6 +118,18 @@
       "file": "champions/evelynn.json"
     },
     {
+      "champion": "Gangplank",
+      "mainLane": "TOP",
+      "players": 4,
+      "file": "champions/gangplank.json"
+    },
+    {
+      "champion": "Lux",
+      "mainLane": "MID",
+      "players": 4,
+      "file": "champions/lux.json"
+    },
+    {
       "champion": "Olaf",
       "mainLane": "TOP",
       "players": 4,
@@ -146,12 +152,6 @@
       "mainLane": "BOTTOM",
       "players": 4,
       "file": "champions/velkoz.json"
-    },
-    {
-      "champion": "Vladimir",
-      "mainLane": "MID",
-      "players": 4,
-      "file": "champions/vladimir.json"
     },
     {
       "champion": "Volibear",
@@ -202,10 +202,10 @@
       "file": "champions/fiddlesticks.json"
     },
     {
-      "champion": "Fiora",
-      "mainLane": "TOP",
+      "champion": "Hecarim",
+      "mainLane": "JUNGLE",
       "players": 3,
-      "file": "champions/fiora.json"
+      "file": "champions/hecarim.json"
     },
     {
       "champion": "Ivern",
@@ -340,10 +340,10 @@
       "file": "champions/azir.json"
     },
     {
-      "champion": "Hecarim",
-      "mainLane": "JUNGLE",
+      "champion": "Fiora",
+      "mainLane": "TOP",
       "players": 2,
-      "file": "champions/hecarim.json"
+      "file": "champions/fiora.json"
     },
     {
       "champion": "Heimerdinger",
@@ -548,6 +548,12 @@
       "mainLane": "UTILITY",
       "players": 1,
       "file": "champions/janna.json"
+    },
+    {
+      "champion": "Kalista",
+      "mainLane": "BOTTOM",
+      "players": 1,
+      "file": "champions/kalista.json"
     },
     {
       "champion": "Kassadin",

@@ -3,7 +3,7 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Poppy",
-  "updatedAt": "2026-12-02T21:33:14.010114+00:00",
+  "updatedAt": "2026-12-04T05:10:20.158598+00:00",
   "mainLane": "TOP",
   "players": 14,
   "mainLaneGames": 400,
@@ -94,11 +94,6 @@
       "rate": 0.5
     },
     {
-      "champion": "Illaoi",
-      "games": 2,
-      "rate": 0.5
-    },
-    {
       "champion": "Kaisa",
       "games": 2,
       "rate": 0.5
@@ -124,17 +119,17 @@
       "rate": 0.5
     },
     {
-      "champion": "Yorick",
-      "games": 2,
-      "rate": 0.5
-    },
-    {
       "champion": "Ambessa",
       "games": 1,
       "rate": 0.2
     },
     {
       "champion": "Corki",
+      "games": 1,
+      "rate": 0.2
+    },
+    {
+      "champion": "Illaoi",
       "games": 1,
       "rate": 0.2
     },
@@ -175,6 +170,11 @@
     },
     {
       "champion": "Viktor",
+      "games": 1,
+      "rate": 0.2
+    },
+    {
+      "champion": "Yorick",
       "games": 1,
       "rate": 0.2
     }
@@ -537,11 +537,6 @@
           "rate": 0.5
         },
         {
-          "champion": "Illaoi",
-          "games": 2,
-          "rate": 0.5
-        },
-        {
           "champion": "Kaisa",
           "games": 2,
           "rate": 0.5
@@ -567,17 +562,17 @@
           "rate": 0.5
         },
         {
-          "champion": "Yorick",
-          "games": 2,
-          "rate": 0.5
-        },
-        {
           "champion": "Ambessa",
           "games": 1,
           "rate": 0.2
         },
         {
           "champion": "Corki",
+          "games": 1,
+          "rate": 0.2
+        },
+        {
+          "champion": "Illaoi",
           "games": 1,
           "rate": 0.2
         },
@@ -618,6 +613,11 @@
         },
         {
           "champion": "Viktor",
+          "games": 1,
+          "rate": 0.2
+        },
+        {
+          "champion": "Yorick",
           "games": 1,
           "rate": 0.2
         }
@@ -891,103 +891,113 @@
       }
     },
     "UTILITY": {
-      "players": 3,
-      "mainLaneGames": 105,
+      "players": 4,
+      "mainLaneGames": 146,
       "mainLaneNext": [
         {
-          "champion": "Thresh",
-          "games": 9,
-          "rate": 8.6
-        },
-        {
           "champion": "Alistar",
-          "games": 8,
-          "rate": 7.6
+          "games": 15,
+          "rate": 10.3
         },
         {
-          "champion": "Karma",
-          "games": 4,
-          "rate": 3.8
-        },
-        {
-          "champion": "Rell",
-          "games": 4,
-          "rate": 3.8
+          "champion": "Thresh",
+          "games": 7,
+          "rate": 4.8
         },
         {
           "champion": "Blitzcrank",
-          "games": 3,
-          "rate": 2.9
+          "games": 4,
+          "rate": 2.7
         },
         {
           "champion": "Galio",
           "games": 3,
-          "rate": 2.9
+          "rate": 2.1
+        },
+        {
+          "champion": "Karma",
+          "games": 3,
+          "rate": 2.1
+        },
+        {
+          "champion": "Rell",
+          "games": 3,
+          "rate": 2.1
+        },
+        {
+          "champion": "Leona",
+          "games": 2,
+          "rate": 1.4
         },
         {
           "champion": "Lulu",
           "games": 2,
-          "rate": 1.9
+          "rate": 1.4
         },
         {
           "champion": "Maokai",
           "games": 2,
-          "rate": 1.9
-        },
-        {
-          "champion": "Milio",
-          "games": 2,
-          "rate": 1.9
+          "rate": 1.4
         },
         {
           "champion": "Braum",
           "games": 1,
-          "rate": 1.0
+          "rate": 0.7
         },
         {
-          "champion": "Leona",
+          "champion": "Milio",
           "games": 1,
-          "rate": 1.0
+          "rate": 0.7
         },
         {
           "champion": "Renata",
           "games": 1,
-          "rate": 1.0
+          "rate": 0.7
         },
         {
           "champion": "Seraphine",
           "games": 1,
-          "rate": 1.0
+          "rate": 0.7
+        },
+        {
+          "champion": "TahmKench",
+          "games": 1,
+          "rate": 0.7
+        },
+        {
+          "champion": "Zilean",
+          "games": 1,
+          "rate": 0.7
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 10,
+          "games": 6,
           "picks": [
-            {
-              "champion": "Trundle",
-              "games": 4,
-              "rate": 40.0
-            },
             {
               "champion": "Poppy",
               "games": 2,
-              "rate": 20.0
+              "rate": 33.3
+            },
+            {
+              "champion": "DrMundo",
+              "games": 1,
+              "rate": 16.7
+            },
+            {
+              "champion": "Neeko",
+              "games": 1,
+              "rate": 16.7
             },
             {
               "champion": "Sion",
-              "games": 2,
-              "rate": 20.0
+              "games": 1,
+              "rate": 16.7
             },
             {
-              "champion": "Malphite",
+              "champion": "Trundle",
               "games": 1,
-              "rate": 10.0
-            },
-            {
-              "champion": "Renekton",
-              "games": 1,
-              "rate": 10.0
+              "rate": 16.7
             }
           ]
         },
@@ -995,7 +1005,7 @@
           "games": 1,
           "picks": [
             {
-              "champion": "Poppy",
+              "champion": "Rammus",
               "games": 1,
               "rate": 100.0
             }
@@ -1022,12 +1032,17 @@
           ]
         },
         "BOTTOM": {
-          "games": 1,
+          "games": 4,
           "picks": [
             {
               "champion": "Ezreal",
-              "games": 1,
-              "rate": 100.0
+              "games": 2,
+              "rate": 50.0
+            },
+            {
+              "champion": "Neeko",
+              "games": 2,
+              "rate": 50.0
             }
           ]
         }

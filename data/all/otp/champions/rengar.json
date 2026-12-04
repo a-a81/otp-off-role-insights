@@ -3,10 +3,10 @@
   "platform": "ALL",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Rengar",
-  "updatedAt": "2026-12-02T21:33:14.010114+00:00",
+  "updatedAt": "2026-12-04T05:10:20.158598+00:00",
   "mainLane": "JUNGLE",
   "players": 9,
-  "mainLaneGames": 294,
+  "mainLaneGames": 293,
   "mainLaneNext": [
     {
       "champion": "Viego",
@@ -60,11 +60,6 @@
     },
     {
       "champion": "MonkeyKing",
-      "games": 1,
-      "rate": 0.3
-    },
-    {
-      "champion": "Nidalee",
       "games": 1,
       "rate": 0.3
     },
@@ -234,7 +229,7 @@
   "byMainLane": {
     "JUNGLE": {
       "players": 9,
-      "mainLaneGames": 294,
+      "mainLaneGames": 293,
       "mainLaneNext": [
         {
           "champion": "Viego",
@@ -288,11 +283,6 @@
         },
         {
           "champion": "MonkeyKing",
-          "games": 1,
-          "rate": 0.3
-        },
-        {
-          "champion": "Nidalee",
           "games": 1,
           "rate": 0.3
         },
@@ -492,32 +482,32 @@
       ],
       "offLanes": {
         "JUNGLE": {
-          "games": 9,
+          "games": 8,
           "picks": [
             {
               "champion": "Rengar",
-              "games": 8,
-              "rate": 88.9
+              "games": 7,
+              "rate": 87.5
             },
             {
               "champion": "Skarner",
               "games": 1,
-              "rate": 11.1
+              "rate": 12.5
             }
           ]
         },
         "MID": {
-          "games": 3,
+          "games": 4,
           "picks": [
+            {
+              "champion": "Locke",
+              "games": 2,
+              "rate": 50.0
+            },
             {
               "champion": "Rengar",
               "games": 2,
-              "rate": 66.7
-            },
-            {
-              "champion": "Locke",
-              "games": 1,
-              "rate": 33.3
+              "rate": 50.0
             }
           ]
         },
@@ -565,52 +555,77 @@
     },
     "UTILITY": {
       "players": 2,
-      "mainLaneGames": 68,
+      "mainLaneGames": 59,
       "mainLaneNext": [
         {
           "champion": "Shen",
-          "games": 5,
-          "rate": 7.4
+          "games": 4,
+          "rate": 6.8
         },
         {
           "champion": "Nautilus",
           "games": 2,
-          "rate": 2.9
+          "rate": 3.4
         }
       ],
       "offLanes": {
         "TOP": {
-          "games": 1,
+          "games": 10,
           "picks": [
             {
               "champion": "RekSai",
+              "games": 4,
+              "rate": 40.0
+            },
+            {
+              "champion": "Shen",
+              "games": 2,
+              "rate": 20.0
+            },
+            {
+              "champion": "Jayce",
               "games": 1,
-              "rate": 100.0
-            }
-          ]
-        },
-        "JUNGLE": {
-          "games": 9,
-          "picks": [
+              "rate": 10.0
+            },
             {
               "champion": "Rengar",
-              "games": 9,
-              "rate": 100.0
-            }
-          ]
-        },
-        "MID": {
-          "games": 2,
-          "picks": [
-            {
-              "champion": "Ekko",
               "games": 1,
-              "rate": 50.0
+              "rate": 10.0
             },
             {
               "champion": "Yasuo",
               "games": 1,
-              "rate": 50.0
+              "rate": 10.0
+            },
+            {
+              "champion": "Yone",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "JUNGLE": {
+          "games": 10,
+          "picks": [
+            {
+              "champion": "Rengar",
+              "games": 9,
+              "rate": 90.0
+            },
+            {
+              "champion": "RekSai",
+              "games": 1,
+              "rate": 10.0
+            }
+          ]
+        },
+        "MID": {
+          "games": 1,
+          "picks": [
+            {
+              "champion": "Ekko",
+              "games": 1,
+              "rate": 100.0
             }
           ]
         },

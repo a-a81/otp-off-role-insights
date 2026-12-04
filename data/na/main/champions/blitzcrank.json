@@ -3,7 +3,7 @@
   "platform": "NA1",
   "queue": "RANKED_SOLO_5x5",
   "champion": "Blitzcrank",
-  "updatedAt": "2026-12-02T19:43:27.351734+00:00",
+  "updatedAt": "2026-12-04T05:07:49.217207+00:00",
   "mainLane": "UTILITY",
   "players": 6,
   "mainLaneGames": 223,
@@ -29,12 +29,17 @@
       "rate": 1.8
     },
     {
-      "champion": "Pyke",
-      "games": 4,
-      "rate": 1.8
+      "champion": "Leblanc",
+      "games": 3,
+      "rate": 1.3
     },
     {
-      "champion": "Leblanc",
+      "champion": "Pyke",
+      "games": 3,
+      "rate": 1.3
+    },
+    {
+      "champion": "Yuumi",
       "games": 3,
       "rate": 1.3
     },
@@ -50,11 +55,6 @@
     },
     {
       "champion": "Velkoz",
-      "games": 2,
-      "rate": 0.9
-    },
-    {
-      "champion": "Yuumi",
       "games": 2,
       "rate": 0.9
     },
@@ -89,11 +89,6 @@
       "rate": 0.4
     },
     {
-      "champion": "Rell",
-      "games": 1,
-      "rate": 0.4
-    },
-    {
       "champion": "Senna",
       "games": 1,
       "rate": 0.4
@@ -106,17 +101,12 @@
   ],
   "offLanes": {
     "TOP": {
-      "games": 2,
+      "games": 1,
       "picks": [
         {
           "champion": "Gragas",
           "games": 1,
-          "rate": 50.0
-        },
-        {
-          "champion": "Malphite",
-          "games": 1,
-          "rate": 50.0
+          "rate": 100.0
         }
       ]
     },
@@ -146,22 +136,22 @@
       ]
     },
     "BOTTOM": {
-      "games": 7,
+      "games": 8,
       "picks": [
         {
           "champion": "Velkoz",
           "games": 4,
-          "rate": 57.1
+          "rate": 50.0
+        },
+        {
+          "champion": "Viktor",
+          "games": 2,
+          "rate": 25.0
         },
         {
           "champion": "Ziggs",
           "games": 2,
-          "rate": 28.6
-        },
-        {
-          "champion": "Viktor",
-          "games": 1,
-          "rate": 14.3
+          "rate": 25.0
         }
       ]
     }
@@ -192,12 +182,17 @@
           "rate": 1.8
         },
         {
-          "champion": "Pyke",
-          "games": 4,
-          "rate": 1.8
+          "champion": "Leblanc",
+          "games": 3,
+          "rate": 1.3
         },
         {
-          "champion": "Leblanc",
+          "champion": "Pyke",
+          "games": 3,
+          "rate": 1.3
+        },
+        {
+          "champion": "Yuumi",
           "games": 3,
           "rate": 1.3
         },
@@ -213,11 +208,6 @@
         },
         {
           "champion": "Velkoz",
-          "games": 2,
-          "rate": 0.9
-        },
-        {
-          "champion": "Yuumi",
           "games": 2,
           "rate": 0.9
         },
@@ -252,11 +242,6 @@
           "rate": 0.4
         },
         {
-          "champion": "Rell",
-          "games": 1,
-          "rate": 0.4
-        },
-        {
           "champion": "Senna",
           "games": 1,
           "rate": 0.4
@@ -269,17 +254,12 @@
       ],
       "offLanes": {
         "TOP": {
-          "games": 2,
+          "games": 1,
           "picks": [
             {
               "champion": "Gragas",
               "games": 1,
-              "rate": 50.0
-            },
-            {
-              "champion": "Malphite",
-              "games": 1,
-              "rate": 50.0
+              "rate": 100.0
             }
           ]
         },
@@ -309,22 +289,22 @@
           ]
         },
         "BOTTOM": {
-          "games": 7,
+          "games": 8,
           "picks": [
             {
               "champion": "Velkoz",
               "games": 4,
-              "rate": 57.1
+              "rate": 50.0
+            },
+            {
+              "champion": "Viktor",
+              "games": 2,
+              "rate": 25.0
             },
             {
               "champion": "Ziggs",
               "games": 2,
-              "rate": 28.6
-            },
-            {
-              "champion": "Viktor",
-              "games": 1,
-              "rate": 14.3
+              "rate": 25.0
             }
           ]
         }
